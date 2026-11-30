@@ -165,6 +165,8 @@ const marketOf = (item) => {
   return { m, s: item.snkrdunkPrice, mNet: m ? Math.floor(m * 0.9) : null };
 };
 const storeCount = (item) => new Set(buyOffers(item).map((o) => o.storeId)).size;
+const storeCountCond = (item, cond) => new Set(buyOffers(item)
+  .filter((o) => !cond || (o.cond || 'sealed') === cond).map((o) => o.storeId)).size;
 const boxCond = () => (state.game === 'pokeca' ? state.boxCond : 'sealed');
 
 /* 価格帯フィルタ（最高買取価格で絞り込み） */
@@ -482,7 +484,7 @@ function homeRankingHtml() {
         ${thumb(b, 'box')}
         <span class="rank-name">${esc(b.name)}</span>
         <span><span class="price">${yen(p.price)}</span></span>
-        <span class="sub">買取最高・${storeCount(b)}店舗</span>
+        <span class="sub">買取最高・${storeCountCond(b, cond)}店舗</span>
       </button>`).join('')}</div>
   </section>`;
 }
@@ -580,7 +582,7 @@ function gapRowHtml({ kind, item, g, p }) {
 }
 
 function listMeta(kind, item) {
-  if (kind === 'box') return ['BOX', `${storeCount(item)}店舗`].join('・');
+  if (kind === 'box') return ['BOX', `${storeCountCond(item, boxCond())}店舗`].join('・');
   return [item.rarity, item.code]
     .filter((v) => v && String(v).trim() && v !== '—')
     .map((v) => String(v).trim())
@@ -903,25 +905,29 @@ function storeItemRow(kind, item, o, best, sp) {
   </button>`;
 }
 
-function guaranteeBlock(storeId) {
+function guaranteeBlock(storeId, withHead) {
   const list = guaranteesFor(storeId);
   if (!list.length) return '';
   const s = storeById(storeId);
   if (!s) return '';
   const sorted = list.slice().sort((a, b) => b.amount - a.amount);
   const src = sorted[0].sourceUrl || `https://x.com/${s.x}`;
+  const shown = new Set();
   return `<section class="section">
-    ${sectionHead('最低保証', 'verify')}
+    ${withHead === false ? '' : sectionHead('最低保証', 'verify')}
     <div class="panel">
       <div class="g-head">
         ${avatar(s)}
         <div class="g-head-main"><div class="g-store">${esc(s.name)}</div><div class="g-src">${esc(md(sorted[0].asOf))}時点・店の公式告知${sorted[0].note ? '・' + esc(sorted[0].note) : ''}</div></div>
         <a class="mini x" style="flex:none;padding:7px 10px" href="${esc(src)}" target="_blank" rel="noopener noreferrer">告知</a>
       </div>
-      ${sorted.map((g) => `<div class="g-tier">
+      ${sorted.map((g) => {
+    const conds = (g.conditions || []).filter((c) => { if (shown.has(c)) return false; shown.add(c); return true; });
+    return `<div class="g-tier">
         <div class="g-tier-top"><span class="g-tier-label">${esc(g.label)}</span><span class="g-tier-amt">${g.amount == null ? '実施中' : yen(g.amount) + '〜'}</span></div>
-        ${(g.conditions || []).length ? `<ul class="g-cond">${g.conditions.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
-      </div>`).join('')}
+        ${conds.length ? `<ul class="g-cond">${conds.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+      </div>`;
+  }).join('')}
     </div>
   </section>`;
 }
@@ -1007,7 +1013,7 @@ function screenGuaranteePage() {
   const ids = guaranteeStoreIds();
   return `<div class="page-wrap">
     <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証です。条件外・傷あり・上限枚数で対象外になることがあります。</p>
-    ${ids.length ? ids.map((id) => guaranteeBlock(id)).join('') : '<div class="empty">確認できた最低保証はまだありません。</div>'}
+    ${ids.length ? ids.map((id) => guaranteeBlock(id, false)).join('') : '<div class="empty">確認できた最低保証はまだありません。</div>'}
     <p class="hint">掲載は店のX・公式サイトで内容を確認できた店だけです（推測は載せていません）。未掲載の店は店頭でご確認ください。</p>
   </div>`;
 }
