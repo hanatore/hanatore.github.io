@@ -416,7 +416,7 @@ function homeGapHtml() {
   return `<section class="section">
     ${head}
     <div class="rail">${rows.map(({ kind, item, g, p }, i) => `
-      <button class="rank-card" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
+      <button class="rank-card gap-card" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
         <span class="rank-num">${i + 1}</span>
         ${thumb(item, kind)}
         <span class="rank-name">${esc(item.name)} ${esc(item.rarity || '')}</span>

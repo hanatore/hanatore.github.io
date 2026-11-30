@@ -642,6 +642,10 @@ input, select { font-family: inherit; }
 }
 .list-right .gap-pill { margin-top: 3px; font-size: 10px; padding: 1px 7px; }
 
+/* 価格差ランキングはカード（紙）とBOXが混ざるので、画像の高さをそろえて価格・ピルの行を水平に保つ */
+.rank-card.gap-card .thumb,
+.rank-card.gap-card .thumb.has-photo.is-card { height: 170px; aspect-ratio: auto; }
+
 .gap-banner {
   display: flex;
   gap: 10px;
