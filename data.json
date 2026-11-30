@@ -1,8 +1,8 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.4.2",
-    "updatedAt": "2026-11-30T13:29:40+09:00",
+    "version": "0.4.3",
+    "updatedAt": "2026-11-30T13:52:06+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -13,7 +13,7 @@
       "トレカキャンプ 状態A 販売価格（2026-11-28 時点）",
       "トレカ抽選ナビ tcg-chusen.com スニダンBOX相場（2026-11-29）",
       "メルカリ売り切れ中央値メモ（ハドウシーカー BOX 2026-11-27）",
-      "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-11-30 10:58 JST（ポケカBOX18種・ワンピBOX10種、OP-01/OP-05はBOX買取締切）",
+      "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-11-30 13:49 JST（追跡18種のポケカBOXはシュリンク有無、ワンピBOXはOP-01含む11種。インフェルノX・テラスタルフェスはシュリンク有、EB-05はBOX買取締切）",
       "買取サムライ X @kaitori_samurai 11/29買取表（BOX画像）＋同日18:30ハドウシーカー6,500円への変更投稿",
       "アムタフ X @AMTAF_SHOP_2 11/29 12時オープン買取表＋14:46の価格変更（ハドウシーカー6,500/アビスアイ6,200/メガブレイブ6,200）",
       "プレイズ（お宝創庫グループ）買取価格検索 本部POS価格（2026-11-30 11:22 時点・状態A）",
@@ -34,6 +34,22 @@
       "シンソク公式サイト 店舗一覧・秋葉原本店（営業時間12:30-20:30／買取13:00-19:45）https://shinsoku-tcg.com/stores"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "買取EXPO 大須店",
+        "storeId": "expo",
+        "game": "pokeca",
+        "title": "13:49更新：ハドウシーカー6,500へ／インフェルノX・テラスタルフェスはシュリ有が買取締切",
+        "body": "ハドウシーカー シュリ有¥6,500（-¥300）・無¥6,000（-¥500）、30th CELEBRATION ¥14,500／¥14,000、151 ¥40,000／¥38,000、ブラックボルト ¥21,500（-¥500）、MEGAドリームex ¥10,000（-¥500）、ムニキスゼロ ¥6,800／¥6,300。インフェルノX・テラスタルフェスのシュリンク有は買取締切（シュリ無のみ受付）。大須店は本日19:00まで受付中（残枠あり）。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "買取EXPO 大須店",
+        "storeId": "expo",
+        "game": "onepiece",
+        "title": "13:49更新：OP-01が¥25,000で受付再開／EB-05・OP-05は買取締切",
+        "body": "OP-01 ROMANCE DAWN ¥25,000（10:58時点は締切→再開）、OP-18 ¥6,400、OP-17 ¥6,500（-¥200）、EB-04 ¥13,200（-¥1,000）、EB-02 ¥20,500（-¥1,000）、EB-01 ¥18,500（-¥1,000）、PRB-01 ¥18,000（-¥1,500）、PRB-02 ¥9,400（-¥200）。EB-05・OP-05はBOX買取締切。"
+      },
       {
         "date": "2026-11-30",
         "shop": "シンソク",
@@ -2277,7 +2293,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6800,
+          "price": 6500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -2286,7 +2302,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 6500,
+          "price": 6000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -2415,7 +2431,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 15000,
+          "price": 14500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -2424,7 +2440,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 14500,
+          "price": 14000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -2592,7 +2608,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6500,
+          "price": 6300,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -2748,15 +2764,6 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "cond": "sealed",
-          "price": 14800,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-        },
-        {
-          "storeId": "expo",
-          "type": "buy",
           "cond": "opened",
           "price": 12200,
           "asOf": "2026-11-30",
@@ -2895,17 +2902,8 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "cond": "sealed",
-          "price": 14500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-        },
-        {
-          "storeId": "expo",
-          "type": "buy",
           "cond": "opened",
-          "price": 14000,
+          "price": 14500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -3034,7 +3032,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 41000,
+          "price": 40000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -3459,7 +3457,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 22000,
+          "price": 21500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4012,7 +4010,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 7000,
+          "price": 6800,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4021,7 +4019,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 6500,
+          "price": 6300,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4326,7 +4324,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6200,
+          "price": 6000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4483,7 +4481,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6300,
+          "price": 6400,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4630,7 +4628,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6500,
+          "price": 6600,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4639,7 +4637,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 5400,
+          "price": 5500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -4787,7 +4785,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 10500,
+          "price": 10000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5107,15 +5105,6 @@
           "source": "actual"
         },
         {
-          "storeId": "expo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-        },
-        {
           "storeId": "samurai",
           "type": "buy",
           "cond": "sealed",
@@ -5218,7 +5207,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6700,
+          "price": 6500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5372,7 +5361,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 14200,
+          "price": 13200,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5444,7 +5433,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 21500,
+          "price": 20500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5516,7 +5505,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 19500,
+          "price": 18500,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5684,6 +5673,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127216669793931486",
           "note": "シンソク 11/30 ワンピ未開封BOX買取表（無制限・減額なし）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
         }
       ]
     },
@@ -5714,7 +5712,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 19500,
+          "price": 18000,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
@@ -5786,7 +5784,7 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 9600,
+          "price": 9400,
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
