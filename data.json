@@ -2,7 +2,7 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.4.0",
-    "updatedAt": "2026-11-30T12:05:00+09:00",
+    "updatedAt": "2026-11-30T12:10:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -20,9 +20,28 @@
       "カードショップらいおん X @raion_card ポケカBOX買取価格表（11/8更新・11/29投稿）",
       "カードショップらいおん X @raion_card OP-18（11/29）・EB-05（11/26）買取投稿",
       "買取番長 X @KaitoriBancho 11/29 ハドウシーカー・30th CELEBRATION・OP-18・OP-17 買取投稿",
-      "モバイル一番（海峡通信）名古屋大須店 公式買取価格表（2026-11-30 更新）"
+      "モバイル一番（海峡通信）名古屋大須店 公式買取価格表（2026-11-30 更新）",
+      "トレカキャンプ大須 X @Torecacamp_buy ハドウシーカー シングル買取表（2026-11-29 13:18・MUR/SR/SAR/AR全種）",
+      "アムタフ名古屋大須 X @AMTAF_SHOP_2 ハドウシーカー シングル買取表画像（2026-11-29 11:54・MUR/SAR/SR/AR）",
+      "プレイズ（お宝創庫グループ）シングル買取価格検索 本部POS価格（2026-11-30 11:52 生成・状態A・ハドウシーカー46種）"
     ],
     "notices": [
+      {
+        "date": "2026-11-29",
+        "shop": "トレカキャンプ 大須店",
+        "game": "pokeca",
+        "storeId": "torecamp",
+        "title": "ハドウシーカーのシングル買取表を公開（11/29）",
+        "body": "MUR メガルカリオZ ex ¥35,000／SAR メガルカリオZ ex ¥8,000／SR メガルカリオZ ex ¥1,100／AR カメックス ¥700。ARは¥150〜、SRは¥30〜のものも。"
+      },
+      {
+        "date": "2026-11-29",
+        "shop": "アムタフ 名古屋大須店",
+        "game": "pokeca",
+        "storeId": "amtaf",
+        "title": "ハドウシーカーのシングル買取表を公開（11/29）",
+        "body": "MUR メガルカリオZ ex ¥40,000／SAR メガルカリオZ ex ¥8,000／SR メガルカリオZ ex ¥1,500／AR全種 ¥300買取保証（数量限定・美品）。11/30は月曜定休。"
+      },
       {
         "date": "2026-11-30",
         "shop": "海峡通信 名古屋大須店",
@@ -112,7 +131,7 @@
       "games": [
         "pokeca"
       ],
-      "lastChecked": "2026-11-28",
+      "lastChecked": "2026-11-30",
       "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。",
       "sourceType": "actual",
       "methods": [
@@ -1088,7 +1107,7 @@
       "id": "mega-lucario-mur",
       "game": "pokeca",
       "name": "メガルカリオZ ex",
-      "set": "ハドウシーカー",
+      "set": "M7 ハドウシーカー",
       "code": "114/078",
       "rarity": "MUR",
       "image": "./assets/cards/mega-lucario-mur.jpg",
@@ -1108,7 +1127,7 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／MUR 114/078 メガルカリオZ ex ハドウシーカー"
         },
         {
           "storeId": "playze_horita",
@@ -1118,7 +1137,7 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／MUR 114/078 メガルカリオZ ex ハドウシーカー"
         },
         {
           "storeId": "playze_meieki",
@@ -1128,7 +1147,27 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／MUR 114/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 35000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／MUR 114/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 40000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／MUR 114/078 メガルカリオZ ex ハドウシーカー"
         }
       ]
     },
@@ -1136,8 +1175,8 @@
       "id": "mega-lucario-sar",
       "game": "pokeca",
       "name": "メガルカリオZ ex",
-      "set": "ハドウシーカー",
-      "code": "—",
+      "set": "M7 ハドウシーカー",
+      "code": "110/078",
       "rarity": "SAR",
       "image": "./assets/cards/mega-lucario-sar.jpg",
       "mercariPrice": 9000,
@@ -1156,7 +1195,7 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 110/078 メガルカリオZ ex ハドウシーカー"
         },
         {
           "storeId": "playze_horita",
@@ -1166,7 +1205,7 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 110/078 メガルカリオZ ex ハドウシーカー"
         },
         {
           "storeId": "playze_meieki",
@@ -1176,7 +1215,899 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 110/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 8000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 110/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 8000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／SAR 110/078 メガルカリオZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "mega-absol-sar",
+      "game": "pokeca",
+      "name": "メガアブソルZ ex",
+      "set": "M7 ハドウシーカー",
+      "code": "108/078",
+      "rarity": "SAR",
+      "image": "./assets/cards/mega-absol-sar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 108/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 108/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 108/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 3000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 108/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 4000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／SAR 108/078 メガアブソルZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "mega-garchomp-sar",
+      "game": "pokeca",
+      "name": "メガガブリアスZ ex",
+      "set": "M7 ハドウシーカー",
+      "code": "111/078",
+      "rarity": "SAR",
+      "image": "./assets/cards/mega-garchomp-sar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 111/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 111/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 2500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 111/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 3200,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 111/078 メガガブリアスZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "koruni-sar",
+      "game": "pokeca",
+      "name": "コルニの本気",
+      "set": "M7 ハドウシーカー",
+      "code": "112/078",
+      "rarity": "SAR",
+      "image": "./assets/cards/koruni-sar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 112/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 112/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 112/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 2400,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 112/078 コルニの本気 ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "maxi-sar",
+      "game": "pokeca",
+      "name": "マキシの熱血",
+      "set": "M7 ハドウシーカー",
+      "code": "113/078",
+      "rarity": "SAR",
+      "image": "./assets/cards/maxi-sar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 1200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 113/078 マキシの熱血 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 1200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 113/078 マキシの熱血 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 1200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 113/078 マキシの熱血 ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 1500,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 113/078 マキシの熱血 ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "symbola-sar",
+      "game": "pokeca",
+      "name": "シンボラーex",
+      "set": "M7 ハドウシーカー",
+      "code": "109/078",
+      "rarity": "SAR",
+      "image": "./assets/cards/symbola-sar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 600,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 109/078 シンボラーex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 600,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 109/078 シンボラーex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 600,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SAR 109/078 シンボラーex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 800,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SAR 109/078 シンボラーex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "mega-lucario-sr",
+      "game": "pokeca",
+      "name": "メガルカリオZ ex",
+      "set": "M7 ハドウシーカー",
+      "code": "096/078",
+      "rarity": "SR",
+      "image": "./assets/cards/mega-lucario-sr.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 800,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 096/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 800,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 096/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 800,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 096/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 1100,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SR 096/078 メガルカリオZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 1500,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／SR 096/078 メガルカリオZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "telepath-energy-sr",
+      "game": "pokeca",
+      "name": "テレパス超エネルギー",
+      "set": "M7 ハドウシーカー",
+      "code": "105/078",
+      "rarity": "SR",
+      "image": "./assets/cards/telepath-energy-sr.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 105/078 テレパス超エネルギー ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 105/078 テレパス超エネルギー ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 105/078 テレパス超エネルギー ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SR 105/078 テレパス超エネルギー ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "koruni-sr",
+      "game": "pokeca",
+      "name": "コルニの本気",
+      "set": "M7 ハドウシーカー",
+      "code": "101/078",
+      "rarity": "SR",
+      "image": "./assets/cards/koruni-sr.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 101/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 101/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 101/078 コルニの本気 ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SR 101/078 コルニの本気 ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "mega-absol-sr",
+      "game": "pokeca",
+      "name": "メガアブソルZ ex",
+      "set": "M7 ハドウシーカー",
+      "code": "093/078",
+      "rarity": "SR",
+      "image": "./assets/cards/mega-absol-sr.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 093/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 093/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 093/078 メガアブソルZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 600,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SR 093/078 メガアブソルZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "mega-garchomp-sr",
+      "game": "pokeca",
+      "name": "メガガブリアスZ ex",
+      "set": "M7 ハドウシーカー",
+      "code": "098/078",
+      "rarity": "SR",
+      "image": "./assets/cards/mega-garchomp-sr.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 098/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 098/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／SR 098/078 メガガブリアスZ ex ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 600,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／SR 098/078 メガガブリアスZ ex ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "blastoise-ar",
+      "game": "pokeca",
+      "name": "カメックス",
+      "set": "M7 ハドウシーカー",
+      "code": "081/078",
+      "rarity": "AR",
+      "image": "./assets/cards/blastoise-ar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 081/078 カメックス ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 081/078 カメックス ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 400,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 081/078 カメックス ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／AR 081/078 カメックス ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 1000,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／AR 081/078 カメックス ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "ninetales-ar",
+      "game": "pokeca",
+      "name": "キュウコン",
+      "set": "M7 ハドウシーカー",
+      "code": "080/078",
+      "rarity": "AR",
+      "image": "./assets/cards/ninetales-ar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 080/078 キュウコン ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 080/078 キュウコン ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 080/078 キュウコン ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／AR 080/078 キュウコン ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／AR 080/078 キュウコン ハドウシーカー／AR 300円買取保証（数量限定・美品）"
+        }
+      ]
+    },
+    {
+      "id": "riolu-ar",
+      "game": "pokeca",
+      "name": "リオル",
+      "set": "M7 ハドウシーカー",
+      "code": "085/078",
+      "rarity": "AR",
+      "image": "./assets/cards/riolu-ar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 085/078 リオル ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 085/078 リオル ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 085/078 リオル ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／AR 085/078 リオル ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／AR 085/078 リオル ハドウシーカー／AR 300円買取保証（数量限定・美品）"
+        }
+      ]
+    },
+    {
+      "id": "regigigas-ar",
+      "game": "pokeca",
+      "name": "レジギガス",
+      "set": "M7 ハドウシーカー",
+      "code": "090/078",
+      "rarity": "AR",
+      "image": "./assets/cards/regigigas-ar.jpg",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 100,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 090/078 レジギガス ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 100,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 090/078 レジギガス ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 100,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-11-30 11:52時点）／AR 090/078 レジギガス ハドウシーカー"
+        },
+        {
+          "storeId": "torecamp",
+          "type": "buy",
+          "price": 200,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Torecacamp_buy/status/2126893539393155329",
+          "note": "トレキャン X買取表 11/29 13:18／AR 090/078 レジギガス ハドウシーカー"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "price": 300,
+          "cond": "A",
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
+          "note": "アムタフ名古屋大須 X買取表画像 11/29 11:54／AR 090/078 レジギガス ハドウシーカー／AR 300円買取保証（数量限定・美品）"
         }
       ]
     }
