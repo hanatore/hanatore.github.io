@@ -170,11 +170,12 @@ const storeCountCond = (item, cond) => new Set(buyOffers(item)
 const boxCond = () => (state.game === 'pokeca' ? state.boxCond : 'sealed');
 
 /* 価格帯フィルタ（最高買取価格で絞り込み） */
-function inBand(price) {
-  if (state.band === 'all') return true;
+function inBand(price, band) {
+  const b = band === undefined ? state.band : band;
+  if (b === 'all') return true;
   if (price == null) return false;
-  if (state.band === 'u1') return price <= 10000;
-  if (state.band === 'u5') return price > 10000 && price <= 50000;
+  if (b === 'u1') return price <= 10000;
+  if (b === 'u5') return price > 10000 && price <= 50000;
   return price > 50000;
 }
 
@@ -197,7 +198,7 @@ function buySpread(item, cond) {
 const allItems = (g) => cardsFor(g).map((item) => ({ kind: 'card', item }))
   .concat(boxesFor(g).map((item) => ({ kind: 'box', item })));
 
-function gapRows() {
+function gapRows(band) {
   return allItems(state.game)
     .map(({ kind, item }) => ({
       kind,
@@ -206,7 +207,7 @@ function gapRows() {
       p: bestBuy(item, kind === 'box' ? boxCond() : undefined)
     }))
     .filter((x) => x.g && x.g.diff > 0)
-    .filter((x) => inBand(x.p ? x.p.price : null))
+    .filter((x) => inBand(x.p ? x.p.price : null, band))
     .sort((a, b) => b.g.diff - a.g.diff);
 }
 
@@ -404,7 +405,7 @@ function gapBadge(g) {
 }
 
 function homeGapHtml() {
-  const rows = gapRows().slice(0, 6);
+  const rows = gapRows('all').slice(0, 6);
   if (!rows.length) {
     return `<section class="section">
       ${sectionHead('差がある順（比べると得）', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"')}
@@ -1261,6 +1262,7 @@ function goDetail(kind, id) {
 
 function openPage(page) {
   state.page = page;
+  state.band = 'all';
   state.detail = null;
   history.pushState({ page: page.type }, '');
   render(true);
