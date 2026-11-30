@@ -1,2930 +1,2767 @@
 {
- "meta": {
-  "app": "東海トレカ買取ナビ",
-  "version": "0.3.0",
-  "updatedAt": "2026-11-30T11:10:00+09:00",
-  "disclaimer": "個人用プロトタイプです。価格のうち「実データ」は2026-11-27〜30に店舗X・各店サイト・集計サイトで確認した数字、「サンプル」は画面確認用の仮値です。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
-  "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
-  "sources": [
-   "トレカマスター大須万松寺通店 X @TCG_Master_Osu 買取表（2026-11-28/29）",
-   "買取EXPO X @kaitoriexpo 11月29日買取価格（2026-11-29）",
-   "買取ホムラ 公式サイト ポケカBOX買取表 最終更新 2026-11-29 15:36",
-   "買取ホムラ 公式サイト ワンピースBOX買取表 最終更新 2026-11-29 12:11",
-   "トレカキャンプ 状態A 販売価格（2026-11-28 時点）",
-   "トレカ抽選ナビ tcg-chusen.com スニダンBOX相場（2026-11-29）",
-   "メルカリ売り切れ中央値メモ（ハドウシーカー BOX 2026-11-27）",
-   "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-11-30 10:58 JST（ポケカBOX18種・ワンピBOX10種、OP-01/OP-05はBOX買取締切）",
-   "買取サムライ X @kaitori_samurai 11/29買取表（BOX画像）＋同日18:30ハドウシーカー6,500円への変更投稿",
-   "アムタフ X @AMTAF_SHOP_2 11/29 12時オープン買取表＋14:46の価格変更（ハドウシーカー6,500/アビスアイ6,200/メガブレイブ6,200）"
+  "meta": {
+    "app": "東海トレカ買取ナビ",
+    "version": "0.3.0",
+    "updatedAt": "2026-11-30T11:20:00+09:00",
+    "disclaimer": "個人用プロトタイプです。掲載価格はすべて2026-11-27〜30に店舗X・各店サイト・集計サイトで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+    "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
+    "sources": [
+      "トレカマスター大須万松寺通店 X @TCG_Master_Osu 買取表（2026-11-28/29）",
+      "買取EXPO X @kaitoriexpo 11月29日買取価格（2026-11-29）",
+      "買取ホムラ 公式サイト ポケカBOX買取表 最終更新 2026-11-29 15:36",
+      "買取ホムラ 公式サイト ワンピースBOX買取表 最終更新 2026-11-29 12:11",
+      "トレカキャンプ 状態A 販売価格（2026-11-28 時点）",
+      "トレカ抽選ナビ tcg-chusen.com スニダンBOX相場（2026-11-29）",
+      "メルカリ売り切れ中央値メモ（ハドウシーカー BOX 2026-11-27）",
+      "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-11-30 10:58 JST（ポケカBOX18種・ワンピBOX10種、OP-01/OP-05はBOX買取締切）",
+      "買取サムライ X @kaitori_samurai 11/29買取表（BOX画像）＋同日18:30ハドウシーカー6,500円への変更投稿",
+      "アムタフ X @AMTAF_SHOP_2 11/29 12時オープン買取表＋14:46の価格変更（ハドウシーカー6,500/アビスアイ6,200/メガブレイブ6,200）"
+    ],
+    "notices": [
+      {
+        "date": "2026-11-29",
+        "shop": "買取ホムラ",
+        "title": "ポケカBOX買取表を11/29 15:36に更新（全86種）",
+        "body": "ハドウシーカー シュリンク有 ¥6,500／30th CELEBRATION ¥15,000。シュリンク有BOXは原則減額ゼロ対象。",
+        "storeId": "homura",
+        "game": "pokeca"
+      },
+      {
+        "date": "2026-11-29",
+        "shop": "買取EXPO 大須店",
+        "title": "11/29の買取価格を公開",
+        "body": "ハドウシーカー ¥6,800（シュリ無 ¥6,500）／30th CELEBRATION ¥15,000。大須店は現金払いOK。",
+        "storeId": "expo",
+        "game": "pokeca"
+      },
+      {
+        "date": "2026-11-20",
+        "shop": "三洋堂トレカ館 大須店",
+        "title": "大須店が11/20オープン",
+        "body": "ヒルズ大須5F。平日12:00-21:00／土日祝10:00-21:00（買取は20:00まで）。",
+        "storeId": "sanyodo"
+      }
+    ]
+  },
+  "games": [
+    {
+      "id": "pokeca",
+      "label": "ポケカ",
+      "searchWord": "ポケカ"
+    },
+    {
+      "id": "onepiece",
+      "label": "ワンピース",
+      "searchWord": "ワンピース"
+    }
   ],
-  "notices": [
-   {
-    "date": "2026-11-29",
-    "shop": "買取ホムラ",
-    "title": "ポケカBOX買取表を11/29 15:36に更新（全86種）",
-    "body": "ハドウシーカー シュリンク有 ¥6,500／30th CELEBRATION ¥15,000。シュリンク有BOXは原則減額ゼロ対象。",
-    "storeId": "homura",
-    "game": "pokeca"
-   },
-   {
-    "date": "2026-11-29",
-    "shop": "買取EXPO 大須店",
-    "title": "11/29の買取価格を公開",
-    "body": "ハドウシーカー ¥6,800（シュリ無 ¥6,500）／30th CELEBRATION ¥15,000。大須店は現金払いOK。",
-    "storeId": "expo",
-    "game": "pokeca"
-   },
-   {
-    "date": "2026-11-20",
-    "shop": "三洋堂トレカ館 大須店",
-    "title": "大須店が11/20オープン",
-    "body": "ヒルズ大須5F。平日12:00-21:00／土日祝10:00-21:00（買取は20:00まで）。",
-    "storeId": "sanyodo"
-   }
-  ]
- },
- "games": [
-  {
-   "id": "pokeca",
-   "label": "ポケカ",
-   "searchWord": "ポケカ"
-  },
-  {
-   "id": "onepiece",
-   "label": "ワンピース",
-   "searchWord": "ワンピース"
-  }
- ],
- "stores": [
-  {
-   "id": "toremasu",
-   "name": "トレカマスター大須万松寺通店",
-   "short": "トレマス大須",
-   "area": "大須",
-   "address": "名古屋市中区大須3-26-34 K's OSUビル",
-   "hours": "平日 11:00-20:00 / 土日祝 10:00-20:00",
-   "tel": "052-228-8651",
-   "x": "TCG_Master_Osu",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-29",
-   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "TCG_Master_Osu"
-  },
-  {
-   "id": "torecamp",
-   "name": "トレカキャンプ 大須店",
-   "short": "トレキャン大須",
-   "area": "上前津",
-   "address": "名古屋市中区上前津2-1-4 栗田商会上前津第1ビル 4F・5F",
-   "hours": "10:00-22:00（木曜定休）",
-   "tel": "052-265-8916",
-   "x": "torecacamp",
-   "xBuy": "Torecacamp_buy",
-   "games": [
-    "pokeca"
-   ],
-   "lastChecked": "2026-11-28",
-   "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "上前津"
-  },
-  {
-   "id": "sanyodo",
-   "name": "三洋堂トレカ館 大須店",
-   "short": "三洋堂大須",
-   "area": "大須",
-   "address": "名古屋市中区大須3-10-19 ヒルズ大須 5F",
-   "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00（買取は20:00まで）",
-   "tel": "",
-   "x": "sanyodoTCG_osu",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-22",
-   "note": "2026-11-20オープン。白かけ1個でも半額査定の実地報告あり（11/22）。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "sanyodoTCG_osu"
-  },
-  {
-   "id": "homura",
-   "name": "買取ホムラ 名古屋店",
-   "short": "ホムラ名古屋",
-   "area": "栄",
-   "address": "名古屋市中区栄3-6-20 辰晃ビル 501",
-   "hours": "12:00-20:00（最終受付19:45・日曜/月曜定休）",
-   "tel": "052-684-5225",
-   "x": "homuhomu_3150",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-29",
-   "note": "買取専門。公式サイトでBOX買取表を毎日更新。5BOX以上送料無料・シュリンク有は減額ゼロ対象。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取",
-    "郵送買取"
-   ],
-   "areaKey": "栄",
-   "xBuy": "homuhomu_3150"
-  },
-  {
-   "id": "hareruya2",
-   "name": "晴れる屋2 大須店",
-   "short": "ハレツー大須",
-   "area": "大須",
-   "address": "名古屋市中区大須4-11-5 Z'sビル 4F",
-   "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00",
-   "tel": "052-990-6460",
-   "x": "hareruya2osu",
-   "games": [
-    "pokeca"
-   ],
-   "lastChecked": "2026-11-28",
-   "note": "ポケカ専門。サイトで在庫・販売価格を確認（連続アクセスは429）。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "hareruya2osu"
-  },
-  {
-   "id": "clabo_osu",
-   "name": "カードラボ 名古屋大須店",
-   "short": "ラボ大須",
-   "area": "大須",
-   "address": "名古屋市中区大須3-30-40 万松寺ビル 1F",
-   "hours": "11:00-20:00（買取受付 11:00-18:00）",
-   "tel": "052-263-0601",
-   "x": "osu_clabo",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-30",
-   "note": "Xは @osu_clabo（旧 @oosu_clabo）。ポケカ・ワンピ両方の買取表を投稿。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "osu_clabo"
-  },
-  {
-   "id": "clabo_toyohashi",
-   "name": "カードラボ 豊橋店",
-   "short": "ラボ豊橋",
-   "area": "豊橋",
-   "address": "豊橋市広小路1-18 ユメックスビル 3F",
-   "hours": "11:00-20:00（買取受付 11:00-19:00）",
-   "tel": "0532-39-6881",
-   "x": "toyohashi_labo",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-29",
-   "note": "当選品の店頭受取はX当選DM直接提示＋前金。代理は規約上不可。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "豊橋",
-   "xBuy": "toyohashi_labo"
-  },
-  {
-   "id": "takarajima",
-   "name": "宝島 師勝店",
-   "short": "宝島師勝",
-   "area": "北名古屋",
-   "address": "北名古屋市高田寺東の川33",
-   "hours": "10:00-22:00（年中無休）",
-   "tel": "0568-26-3527",
-   "x": "shikatsu_card",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-30",
-   "note": "愛知の宝島は一宮・稲沢・師勝・長久手・小牧・高蔵寺。大須店は公式店舗一覧になし。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取"
-   ],
-   "areaKey": "北名古屋",
-   "xBuy": "shikatsu_card"
-  },
-  {
-   "id": "expo",
-   "name": "買取EXPO 大須店",
-   "short": "EXPO大須",
-   "area": "大須（大須観音駅 徒歩1分）",
-   "address": "名古屋市中区大須（番地は未確認）",
-   "hours": "13:00-19:00",
-   "tel": "",
-   "x": "kaitoriexpo",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-30",
-   "note": "大須店は現金or振込、天白店は振込のみ。来店前に公式LINE/専用サイトから申込。郵送は20BOX以上で着払い可。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取",
-    "郵送買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "kaitoriexpo"
-  },
-  {
-   "id": "samurai",
-   "name": "買取サムライ（トレカ専門買取店）",
-   "short": "サムライ",
-   "area": "大須",
-   "address": "名古屋市中区大須4-9-1 ラシュレ大須 1F",
-   "hours": "14:00-19:00（基本毎日）",
-   "tel": "",
-   "x": "kaitori_samurai",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-29",
-   "note": "大須で現金買取・郵送可。5BOX以上で対面取引可。申込は公式LINE、DM不可。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取",
-    "郵送買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "kaitori_samurai"
-  },
-  {
-   "id": "amtaf",
-   "name": "AMTAF（アムタフ）名古屋大須店",
-   "short": "アムタフ大須",
-   "area": "大須",
-   "address": "名古屋市中区大須3-14-43 第2アメ横ビル 1F",
-   "hours": "12:00-20:00",
-   "tel": "052-684-6780",
-   "x": "AMTAF_SHOP_2",
-   "games": [
-    "pokeca",
-    "onepiece"
-   ],
-   "lastChecked": "2026-11-29",
-   "note": "買取専門・その場で全額現金。強化買取表をXで公開。",
-   "sourceType": "actual",
-   "methods": [
-    "店頭買取",
-    "宅配買取"
-   ],
-   "areaKey": "大須",
-   "xBuy": "AMTAF_SHOP_2"
-  }
- ],
- "cards": [
-  {
-   "id": "kihada-sar",
-   "game": "pokeca",
-   "name": "キハダ",
-   "set": "SV1a トリプレットビート",
-   "code": "SV1a 099/073",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
+  "stores": [
     {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 5980,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "状態A・在庫19"
+      "id": "toremasu",
+      "name": "トレカマスター大須万松寺通店",
+      "short": "トレマス大須",
+      "area": "大須",
+      "address": "名古屋市中区大須3-26-34 K's OSUビル",
+      "hours": "平日 11:00-20:00 / 土日祝 10:00-20:00",
+      "tel": "052-228-8651",
+      "x": "TCG_Master_Osu",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "TCG_Master_Osu"
     },
     {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 7000,
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "11/28買取表"
+      "id": "torecamp",
+      "name": "トレカキャンプ 大須店",
+      "short": "トレキャン大須",
+      "area": "上前津",
+      "address": "名古屋市中区上前津2-1-4 栗田商会上前津第1ビル 4F・5F",
+      "hours": "10:00-22:00（木曜定休）",
+      "tel": "052-265-8916",
+      "x": "torecacamp",
+      "xBuy": "Torecacamp_buy",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "上前津"
+    },
+    {
+      "id": "sanyodo",
+      "name": "三洋堂トレカ館 大須店",
+      "short": "三洋堂大須",
+      "area": "大須",
+      "address": "名古屋市中区大須3-10-19 ヒルズ大須 5F",
+      "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00（買取は20:00まで）",
+      "tel": "",
+      "x": "sanyodoTCG_osu",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-22",
+      "note": "2026-11-20オープン。白かけ1個でも半額査定の実地報告あり（11/22）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "sanyodoTCG_osu"
+    },
+    {
+      "id": "homura",
+      "name": "買取ホムラ 名古屋店",
+      "short": "ホムラ名古屋",
+      "area": "栄",
+      "address": "名古屋市中区栄3-6-20 辰晃ビル 501",
+      "hours": "12:00-20:00（最終受付19:45・日曜/月曜定休）",
+      "tel": "052-684-5225",
+      "x": "homuhomu_3150",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "買取専門。公式サイトでBOX買取表を毎日更新。5BOX以上送料無料・シュリンク有は減額ゼロ対象。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "栄",
+      "xBuy": "homuhomu_3150"
+    },
+    {
+      "id": "hareruya2",
+      "name": "晴れる屋2 大須店",
+      "short": "ハレツー大須",
+      "area": "大須",
+      "address": "名古屋市中区大須4-11-5 Z'sビル 4F",
+      "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00",
+      "tel": "052-990-6460",
+      "x": "hareruya2osu",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-11-28",
+      "note": "ポケカ専門。サイトで在庫・販売価格を確認（連続アクセスは429）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "hareruya2osu"
+    },
+    {
+      "id": "clabo_osu",
+      "name": "カードラボ 名古屋大須店",
+      "short": "ラボ大須",
+      "area": "大須",
+      "address": "名古屋市中区大須3-30-40 万松寺ビル 1F",
+      "hours": "11:00-20:00（買取受付 11:00-18:00）",
+      "tel": "052-263-0601",
+      "x": "osu_clabo",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "Xは @osu_clabo（旧 @oosu_clabo）。ポケカ・ワンピ両方の買取表を投稿。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "osu_clabo"
+    },
+    {
+      "id": "clabo_toyohashi",
+      "name": "カードラボ 豊橋店",
+      "short": "ラボ豊橋",
+      "area": "豊橋",
+      "address": "豊橋市広小路1-18 ユメックスビル 3F",
+      "hours": "11:00-20:00（買取受付 11:00-19:00）",
+      "tel": "0532-39-6881",
+      "x": "toyohashi_labo",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "当選品の店頭受取はX当選DM直接提示＋前金。代理は規約上不可。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "豊橋",
+      "xBuy": "toyohashi_labo"
+    },
+    {
+      "id": "takarajima",
+      "name": "宝島 師勝店",
+      "short": "宝島師勝",
+      "area": "北名古屋",
+      "address": "北名古屋市高田寺東の川33",
+      "hours": "10:00-22:00（年中無休）",
+      "tel": "0568-26-3527",
+      "x": "shikatsu_card",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "愛知の宝島は一宮・稲沢・師勝・長久手・小牧・高蔵寺。大須店は公式店舗一覧になし。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "北名古屋",
+      "xBuy": "shikatsu_card"
+    },
+    {
+      "id": "expo",
+      "name": "買取EXPO 大須店",
+      "short": "EXPO大須",
+      "area": "大須（大須観音駅 徒歩1分）",
+      "address": "名古屋市中区大須（番地は未確認）",
+      "hours": "13:00-19:00",
+      "tel": "",
+      "x": "kaitoriexpo",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "大須店は現金or振込、天白店は振込のみ。来店前に公式LINE/専用サイトから申込。郵送は20BOX以上で着払い可。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "kaitoriexpo"
+    },
+    {
+      "id": "samurai",
+      "name": "買取サムライ（トレカ専門買取店）",
+      "short": "サムライ",
+      "area": "大須",
+      "address": "名古屋市中区大須4-9-1 ラシュレ大須 1F",
+      "hours": "14:00-19:00（基本毎日）",
+      "tel": "",
+      "x": "kaitori_samurai",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "大須で現金買取・郵送可。5BOX以上で対面取引可。申込は公式LINE、DM不可。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "kaitori_samurai"
+    },
+    {
+      "id": "amtaf",
+      "name": "AMTAF（アムタフ）名古屋大須店",
+      "short": "アムタフ大須",
+      "area": "大須",
+      "address": "名古屋市中区大須3-14-43 第2アメ横ビル 1F",
+      "hours": "12:00-20:00",
+      "tel": "052-684-6780",
+      "x": "AMTAF_SHOP_2",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "買取専門・その場で全額現金。強化買取表をXで公開。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "宅配買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "AMTAF_SHOP_2"
     }
-   ]
-  },
-  {
-   "id": "nanjamo-sar",
-   "game": "pokeca",
-   "name": "ナンジャモ",
-   "set": "SV4a シャイニートレジャーex",
-   "code": "SV4a 350/190",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 5480,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "状態A・在庫53"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 6500,
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "11/28買取表"
-    }
-   ]
-  },
-  {
-   "id": "erika-sar",
-   "game": "pokeca",
-   "name": "エリカの招待",
-   "set": "SV2a ポケモンカード151",
-   "code": "SV2a 206/165",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 5280,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "状態A・在庫6"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 5800,
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "11/28買取表"
-    }
-   ]
-  },
-  {
-   "id": "mimikyu-csr",
-   "game": "pokeca",
-   "name": "ミミッキュVMAX",
-   "set": "S8b VMAXクライマックス",
-   "code": "S8b 234/184",
-   "rarity": "CSR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 5980,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "状態A・残1"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 7000,
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "11/28買取表"
-    }
-   ]
-  },
-  {
-   "id": "baxcalibur-csr",
-   "game": "pokeca",
-   "name": "バシャーモV",
-   "set": "S8b VMAXクライマックス",
-   "code": "S8b 216/184",
-   "rarity": "CSR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 1980,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "状態A・在庫60"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 2300,
-     "asOf": "2026-11-28",
-     "source": "actual",
-     "note": "11/28買取表"
-    }
-   ]
-  },
-  {
-   "id": "matsuba-sar",
-   "game": "pokeca",
-   "name": "マツバの確信",
-   "set": "サンプル枠（弾は未登録）",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 6480,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 7000,
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  },
-  {
-   "id": "mega-diancie-sar",
-   "game": "pokeca",
-   "name": "メガディアンシーex",
-   "set": "サンプル枠（弾は未登録）",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "hareruya2",
-     "type": "sell",
-     "price": 7300,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 7600,
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  },
-  {
-   "id": "zeiyu-sar",
-   "game": "pokeca",
-   "name": "ゼイユ",
-   "set": "サンプル枠（弾は未登録）",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "torecamp",
-     "type": "sell",
-     "price": 3300,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 3500,
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  },
-  {
-   "id": "mega-charizard-x-mur",
-   "game": "pokeca",
-   "name": "メガリザードンX ex",
-   "set": "サンプル枠（弾は未登録）",
-   "code": "—",
-   "rarity": "MUR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "hareruya2",
-     "type": "sell",
-     "price": 68000,
-     "cond": "A",
-     "asOf": "2026-11-28",
-     "source": "sample",
-     "note": "サンプル値（A枠想定）"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 78200,
-     "asOf": "2026-11-29",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  },
-  {
-   "id": "mega-charizard-y-mur",
-   "game": "pokeca",
-   "name": "メガリザードンY ex",
-   "set": "MUR（トレマス11/29買取表）",
-   "code": "—",
-   "rarity": "MUR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 300000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "note": "トレマス11/29買取表"
-    }
-   ]
-  },
-  {
-   "id": "pikachu-ex-sar",
-   "game": "pokeca",
-   "name": "ピカチュウex",
-   "set": "SAR（トレマス11/29買取表）",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 86000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "note": "トレマス11/29買取表"
-    }
-   ]
-  },
-  {
-   "id": "mega-charizard-x-sar",
-   "game": "pokeca",
-   "name": "メガリザードンX ex",
-   "set": "SAR（トレマス11/29買取表）",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 68000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "note": "トレマス11/29買取表"
-    }
-   ]
-  },
-  {
-   "id": "mega-lucario-mur",
-   "game": "pokeca",
-   "name": "メガルカリオZ ex",
-   "set": "ハドウシーカー",
-   "code": "114/078",
-   "rarity": "MUR",
-   "mercariPrice": 40000,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": "2026-11-27",
-    "snkrdunkAsOf": null,
-    "note": "メルカリ売り切れ中央値（発売日15:30・21件）"
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 38000,
-     "asOf": "2026-11-29",
-     "source": "sample",
-     "note": "サンプル値"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "price": 37500,
-     "asOf": "2026-11-29",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  },
-  {
-   "id": "mega-lucario-sar",
-   "game": "pokeca",
-   "name": "メガルカリオZ ex",
-   "set": "ハドウシーカー",
-   "code": "—",
-   "rarity": "SAR",
-   "mercariPrice": 9000,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": "2026-11-27",
-    "snkrdunkAsOf": null,
-    "note": "メルカリ売り切れ中央値（発売日15:30・57件）"
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "price": 8500,
-     "asOf": "2026-11-29",
-     "source": "sample",
-     "note": "サンプル値"
-    }
-   ]
-  }
- ],
- "boxes": [
-  {
-   "id": "hadou",
-   "game": "pokeca",
-   "name": "ハドウシーカー",
-   "image": "./assets/boxes/hadou.jpg",
-   "release": "2026-11-27",
-   "msrp": 6000,
-   "mercariPrice": 7444,
-   "snkrdunkPrice": 6090,
-   "marketMeta": {
-    "mercariAsOf": "2026-11-27",
-    "snkrdunkAsOf": "2026-11-29",
-    "note": "メルカリ売り切れ中央値／スニダン1個平均"
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6800,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126972029492740580"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    }
-   ]
-  },
-  {
-   "id": "30th",
-   "game": "pokeca",
-   "name": "30th CELEBRATION",
-   "image": "./assets/boxes/30th.jpg",
-   "release": "",
-   "msrp": 7200,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 13500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 13000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "megabrave",
-   "game": "pokeca",
-   "name": "メガブレイブ",
-   "image": "./assets/boxes/megabrave.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6600,
-     "asOf": "2026-11-28",
-     "source": "sample"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6700,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    }
-   ]
-  },
-  {
-   "id": "infernox",
-   "game": "pokeca",
-   "name": "インフェルノX",
-   "image": "./assets/boxes/infernox.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 10000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14800,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 12200,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 11000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 11500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "terastal",
-   "game": "pokeca",
-   "name": "テラスタルフェスex",
-   "image": "./assets/boxes/terastal.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15800,
-     "asOf": "2026-11-28",
-     "source": "sample"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 13500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "f151",
-   "game": "pokeca",
-   "name": "ポケモンカード151",
-   "image": "./assets/boxes/f151.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 40000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 36000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 41000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 38000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 35000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 40000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "supervolt",
-   "game": "pokeca",
-   "name": "超電ブレイカー",
-   "image": "./assets/boxes/supervolt.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 26500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 25500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 25500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 22500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 22000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 15000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 25000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "paradise",
-   "game": "pokeca",
-   "name": "楽園ドラゴーナ",
-   "image": "./assets/boxes/paradise.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15200,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14200,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 14300,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "blackbolt",
-   "game": "pokeca",
-   "name": "ブラックボルト",
-   "image": "./assets/boxes/blackbolt.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 21500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 19000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 22000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 21000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 21500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 16000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 21500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "whiteflare",
-   "game": "pokeca",
-   "name": "ホワイトフレア",
-   "image": "./assets/boxes/whiteflare.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 21000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 20000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 15500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "rocket",
-   "game": "pokeca",
-   "name": "ロケット団の栄光",
-   "image": "./assets/boxes/rocket.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 19500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 19000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 19500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "heatwave",
-   "game": "pokeca",
-   "name": "熱風のアリーナ",
-   "image": "./assets/boxes/heatwave.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 17500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 17000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 17500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 17000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 17500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 12000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 17500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "munikis",
-   "game": "pokeca",
-   "name": "ムニキスゼロ",
-   "image": "./assets/boxes/munikis.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6600,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "ninjaspinner",
-   "game": "pokeca",
-   "name": "ニンジャスピナー",
-   "image": "./assets/boxes/ninjaspinner.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7200,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 7000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7300,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6300,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "abysseye",
-   "game": "pokeca",
-   "name": "アビスアイ",
-   "image": "./assets/boxes/abysseye.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6100,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
-    }
-   ]
-  },
-  {
-   "id": "stormemerald",
-   "game": "pokeca",
-   "name": "ストームエメラルダ",
-   "image": "./assets/boxes/stormemerald.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5600,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "megasymphonia",
-   "game": "pokeca",
-   "name": "メガシンフォニア",
-   "image": "./assets/boxes/megasymphonia.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5700,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5400,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6600,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5800,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 5000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "megadream",
-   "game": "pokeca",
-   "name": "メガドリームex",
-   "image": "./assets/boxes/megadream.jpg",
-   "release": "",
-   "msrp": 6000,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 10300,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "opened",
-     "price": 9800,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 10500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "opened",
-     "price": 9400,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 10400,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "opened",
-     "price": 9600,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 10000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "opened",
-     "price": 9000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "op18",
-   "game": "onepiece",
-   "name": "神の支配【OP-18】",
-   "image": "./assets/boxes/op18.jpg",
-   "release": "2026-11-21",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5400,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5600,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    },
-    {
-     "storeId": "torecamp",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5300,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "eb03",
-   "game": "onepiece",
-   "name": "Heroines Edition【EB-03】",
-   "image": "./assets/boxes/eb03.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 8800,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9000,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9800,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9800,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 10500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "eb05",
-   "game": "onepiece",
-   "name": "Heroines Edition vol.2【EB-05】",
-   "image": "./assets/boxes/eb05.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5700,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "heroinesprecious",
-   "game": "onepiece",
-   "name": "HEROINES PRECIOUS BOX",
-   "image": "./assets/boxes/heroinesprecious.jpg",
-   "release": "2026-10-31",
-   "msrp": 8470,
-   "mercariPrice": null,
-   "snkrdunkPrice": 14801,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": "2026-11-29",
-    "note": "tcg-chusen BOX相場（11/29）"
-   },
-   "offers": [
-    {
-     "storeId": "toremasu",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 13500,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    },
-    {
-     "storeId": "torecamp",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 13000,
-     "asOf": "2026-11-29",
-     "source": "sample"
-    }
-   ]
-  },
-  {
-   "id": "op17",
-   "game": "onepiece",
-   "name": "世界最強の戦士【OP-17】",
-   "image": "./assets/boxes/op17.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6700,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "op16",
-   "game": "onepiece",
-   "name": "決戦の刻【OP-16】",
-   "image": "./assets/boxes/op16.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 8000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 7800,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 8000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "eb04",
-   "game": "onepiece",
-   "name": "EGGHEAD CRISIS【EB-04】",
-   "image": "./assets/boxes/eb04.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 13000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 14200,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 13200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 13000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "eb02",
-   "game": "onepiece",
-   "name": "Anime 25th collection【EB-02】",
-   "image": "./assets/boxes/eb02.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 21500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 23000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "eb01",
-   "game": "onepiece",
-   "name": "メモリアルコレクション【EB-01】",
-   "image": "./assets/boxes/eb01.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 19000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 19500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 17000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "op05",
-   "game": "onepiece",
-   "name": "新時代の主役【OP-05】",
-   "image": "./assets/boxes/op05.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 35500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "op01",
-   "game": "onepiece",
-   "name": "ロマンスドーン【OP-01】",
-   "image": "./assets/boxes/op01.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 30500,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 30500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 31500,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "prb01",
-   "game": "onepiece",
-   "name": "THE BEST【PRB-01】",
-   "image": "./assets/boxes/prb01.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 19500,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 18000,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  },
-  {
-   "id": "prb02",
-   "game": "onepiece",
-   "name": "THE BEST vol.2【PRB-02】",
-   "image": "./assets/boxes/prb02.jpg",
-   "release": "",
-   "msrp": 0,
-   "mercariPrice": null,
-   "snkrdunkPrice": null,
-   "marketMeta": {
-    "mercariAsOf": null,
-    "snkrdunkAsOf": null,
-    "note": ""
-   },
-   "offers": [
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9000,
-     "asOf": "2026-11-29",
-     "source": "actual"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9600,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "samurai",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9600,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
-    },
-    {
-     "storeId": "amtaf",
-     "type": "buy",
-     "cond": "sealed",
-     "price": 9200,
-     "asOf": "2026-11-29",
-     "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
-    }
-   ]
-  }
- ],
- "demoHoldings": {
-  "pokeca": [
-   {
-    "kind": "box",
-    "id": "hadou",
-    "qty": 6,
-    "cond": "sealed"
-   },
-   {
-    "kind": "box",
-    "id": "hadou",
-    "qty": 1,
-    "cond": "opened"
-   },
-   {
-    "kind": "box",
-    "id": "terastal",
-    "qty": 1,
-    "cond": "sealed"
-   },
-   {
-    "kind": "card",
-    "id": "mega-lucario-sar",
-    "qty": 1,
-    "cond": ""
-   }
   ],
-  "onepiece": []
- }
+  "cards": [
+    {
+      "id": "kihada-sar",
+      "game": "pokeca",
+      "name": "キハダ",
+      "set": "SV1a トリプレットビート",
+      "code": "SV1a 099/073",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "torecamp",
+          "type": "sell",
+          "price": 5980,
+          "cond": "A",
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "状態A・在庫19"
+        },
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 7000,
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "11/28買取表"
+        }
+      ]
+    },
+    {
+      "id": "nanjamo-sar",
+      "game": "pokeca",
+      "name": "ナンジャモ",
+      "set": "SV4a シャイニートレジャーex",
+      "code": "SV4a 350/190",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "torecamp",
+          "type": "sell",
+          "price": 5480,
+          "cond": "A",
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "状態A・在庫53"
+        },
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 6500,
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "11/28買取表"
+        }
+      ]
+    },
+    {
+      "id": "erika-sar",
+      "game": "pokeca",
+      "name": "エリカの招待",
+      "set": "SV2a ポケモンカード151",
+      "code": "SV2a 206/165",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "torecamp",
+          "type": "sell",
+          "price": 5280,
+          "cond": "A",
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "状態A・在庫6"
+        },
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 5800,
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "11/28買取表"
+        }
+      ]
+    },
+    {
+      "id": "mimikyu-csr",
+      "game": "pokeca",
+      "name": "ミミッキュVMAX",
+      "set": "S8b VMAXクライマックス",
+      "code": "S8b 234/184",
+      "rarity": "CSR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "torecamp",
+          "type": "sell",
+          "price": 5980,
+          "cond": "A",
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "状態A・残1"
+        },
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 7000,
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "11/28買取表"
+        }
+      ]
+    },
+    {
+      "id": "baxcalibur-csr",
+      "game": "pokeca",
+      "name": "バシャーモV",
+      "set": "S8b VMAXクライマックス",
+      "code": "S8b 216/184",
+      "rarity": "CSR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "torecamp",
+          "type": "sell",
+          "price": 1980,
+          "cond": "A",
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "状態A・在庫60"
+        },
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 2300,
+          "asOf": "2026-11-28",
+          "source": "actual",
+          "note": "11/28買取表"
+        }
+      ]
+    },
+    {
+      "id": "matsuba-sar",
+      "game": "pokeca",
+      "name": "マツバの確信",
+      "set": "サンプル枠（弾は未登録）",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": []
+    },
+    {
+      "id": "mega-diancie-sar",
+      "game": "pokeca",
+      "name": "メガディアンシーex",
+      "set": "サンプル枠（弾は未登録）",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": []
+    },
+    {
+      "id": "zeiyu-sar",
+      "game": "pokeca",
+      "name": "ゼイユ",
+      "set": "サンプル枠（弾は未登録）",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": []
+    },
+    {
+      "id": "mega-charizard-x-mur",
+      "game": "pokeca",
+      "name": "メガリザードンX ex",
+      "set": "サンプル枠（弾は未登録）",
+      "code": "—",
+      "rarity": "MUR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": []
+    },
+    {
+      "id": "mega-charizard-y-mur",
+      "game": "pokeca",
+      "name": "メガリザードンY ex",
+      "set": "MUR（トレマス11/29買取表）",
+      "code": "—",
+      "rarity": "MUR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 300000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "note": "トレマス11/29買取表"
+        }
+      ]
+    },
+    {
+      "id": "pikachu-ex-sar",
+      "game": "pokeca",
+      "name": "ピカチュウex",
+      "set": "SAR（トレマス11/29買取表）",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 86000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "note": "トレマス11/29買取表"
+        }
+      ]
+    },
+    {
+      "id": "mega-charizard-x-sar",
+      "game": "pokeca",
+      "name": "メガリザードンX ex",
+      "set": "SAR（トレマス11/29買取表）",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "toremasu",
+          "type": "buy",
+          "price": 68000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "note": "トレマス11/29買取表"
+        }
+      ]
+    },
+    {
+      "id": "mega-lucario-mur",
+      "game": "pokeca",
+      "name": "メガルカリオZ ex",
+      "set": "ハドウシーカー",
+      "code": "114/078",
+      "rarity": "MUR",
+      "mercariPrice": 40000,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": "2026-11-27",
+        "snkrdunkAsOf": null,
+        "note": "メルカリ売り切れ中央値（発売日15:30・21件）"
+      },
+      "offers": []
+    },
+    {
+      "id": "mega-lucario-sar",
+      "game": "pokeca",
+      "name": "メガルカリオZ ex",
+      "set": "ハドウシーカー",
+      "code": "—",
+      "rarity": "SAR",
+      "mercariPrice": 9000,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": "2026-11-27",
+        "snkrdunkAsOf": null,
+        "note": "メルカリ売り切れ中央値（発売日15:30・57件）"
+      },
+      "offers": []
+    }
+  ],
+  "boxes": [
+    {
+      "id": "hadou",
+      "game": "pokeca",
+      "name": "ハドウシーカー",
+      "image": "./assets/boxes/hadou.jpg",
+      "release": "2026-11-27",
+      "msrp": 6000,
+      "mercariPrice": 7444,
+      "snkrdunkPrice": 6090,
+      "marketMeta": {
+        "mercariAsOf": "2026-11-27",
+        "snkrdunkAsOf": "2026-11-29",
+        "note": "メルカリ売り切れ中央値／スニダン1個平均"
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126972029492740580"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        }
+      ]
+    },
+    {
+      "id": "30th",
+      "game": "pokeca",
+      "name": "30th CELEBRATION",
+      "image": "./assets/boxes/30th.jpg",
+      "release": "",
+      "msrp": 7200,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "megabrave",
+      "game": "pokeca",
+      "name": "メガブレイブ",
+      "image": "./assets/boxes/megabrave.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        }
+      ]
+    },
+    {
+      "id": "infernox",
+      "game": "pokeca",
+      "name": "インフェルノX",
+      "image": "./assets/boxes/infernox.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 10000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 11000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 11500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "terastal",
+      "game": "pokeca",
+      "name": "テラスタルフェスex",
+      "image": "./assets/boxes/terastal.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "f151",
+      "game": "pokeca",
+      "name": "ポケモンカード151",
+      "image": "./assets/boxes/f151.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 36000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 41000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 38000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 35000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "supervolt",
+      "game": "pokeca",
+      "name": "超電ブレイカー",
+      "image": "./assets/boxes/supervolt.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 26500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 25500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 22500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 22000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "paradise",
+      "game": "pokeca",
+      "name": "楽園ドラゴーナ",
+      "image": "./assets/boxes/paradise.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15200,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14200,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "blackbolt",
+      "game": "pokeca",
+      "name": "ブラックボルト",
+      "image": "./assets/boxes/blackbolt.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 19000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 22000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "whiteflare",
+      "game": "pokeca",
+      "name": "ホワイトフレア",
+      "image": "./assets/boxes/whiteflare.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "rocket",
+      "game": "pokeca",
+      "name": "ロケット団の栄光",
+      "image": "./assets/boxes/rocket.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "heatwave",
+      "game": "pokeca",
+      "name": "熱風のアリーナ",
+      "image": "./assets/boxes/heatwave.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 17000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 17000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "munikis",
+      "game": "pokeca",
+      "name": "ムニキスゼロ",
+      "image": "./assets/boxes/munikis.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6600,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "ninjaspinner",
+      "game": "pokeca",
+      "name": "ニンジャスピナー",
+      "image": "./assets/boxes/ninjaspinner.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7300,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6300,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "abysseye",
+      "game": "pokeca",
+      "name": "アビスアイ",
+      "image": "./assets/boxes/abysseye.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6100,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        }
+      ]
+    },
+    {
+      "id": "stormemerald",
+      "game": "pokeca",
+      "name": "ストームエメラルダ",
+      "image": "./assets/boxes/stormemerald.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5600,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "megasymphonia",
+      "game": "pokeca",
+      "name": "メガシンフォニア",
+      "image": "./assets/boxes/megasymphonia.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5700,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "megadream",
+      "game": "pokeca",
+      "name": "メガドリームex",
+      "image": "./assets/boxes/megadream.jpg",
+      "release": "",
+      "msrp": 6000,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10300,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9800,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10400,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9600,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "op18",
+      "game": "onepiece",
+      "name": "神の支配【OP-18】",
+      "image": "./assets/boxes/op18.jpg",
+      "release": "2026-11-21",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5400,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "eb03",
+      "game": "onepiece",
+      "name": "Heroines Edition【EB-03】",
+      "image": "./assets/boxes/eb03.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8800,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "eb05",
+      "game": "onepiece",
+      "name": "Heroines Edition vol.2【EB-05】",
+      "image": "./assets/boxes/eb05.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "heroinesprecious",
+      "game": "onepiece",
+      "name": "HEROINES PRECIOUS BOX",
+      "image": "./assets/boxes/heroinesprecious.jpg",
+      "release": "2026-10-31",
+      "msrp": 8470,
+      "mercariPrice": null,
+      "snkrdunkPrice": 14801,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": "2026-11-29",
+        "note": "tcg-chusen BOX相場（11/29）"
+      },
+      "offers": []
+    },
+    {
+      "id": "op17",
+      "game": "onepiece",
+      "name": "世界最強の戦士【OP-17】",
+      "image": "./assets/boxes/op17.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "op16",
+      "game": "onepiece",
+      "name": "決戦の刻【OP-16】",
+      "image": "./assets/boxes/op16.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "eb04",
+      "game": "onepiece",
+      "name": "EGGHEAD CRISIS【EB-04】",
+      "image": "./assets/boxes/eb04.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "eb02",
+      "game": "onepiece",
+      "name": "Anime 25th collection【EB-02】",
+      "image": "./assets/boxes/eb02.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 23000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "eb01",
+      "game": "onepiece",
+      "name": "メモリアルコレクション【EB-01】",
+      "image": "./assets/boxes/eb01.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "op05",
+      "game": "onepiece",
+      "name": "新時代の主役【OP-05】",
+      "image": "./assets/boxes/op05.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "op01",
+      "game": "onepiece",
+      "name": "ロマンスドーン【OP-01】",
+      "image": "./assets/boxes/op01.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 30500,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 30500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 31500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "prb01",
+      "game": "onepiece",
+      "name": "THE BEST【PRB-01】",
+      "image": "./assets/boxes/prb01.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    },
+    {
+      "id": "prb02",
+      "game": "onepiece",
+      "name": "THE BEST vol.2【PRB-02】",
+      "image": "./assets/boxes/prb02.jpg",
+      "release": "",
+      "msrp": 0,
+      "mercariPrice": null,
+      "snkrdunkPrice": null,
+      "marketMeta": {
+        "mercariAsOf": null,
+        "snkrdunkAsOf": null,
+        "note": ""
+      },
+      "offers": [
+        {
+          "storeId": "homura",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+        },
+        {
+          "storeId": "samurai",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9600,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitori_samurai/status/2126903800653054067"
+        },
+        {
+          "storeId": "amtaf",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        }
+      ]
+    }
+  ],
+  "demoHoldings": {
+    "pokeca": [
+      {
+        "kind": "box",
+        "id": "hadou",
+        "qty": 6,
+        "cond": "sealed"
+      },
+      {
+        "kind": "box",
+        "id": "hadou",
+        "qty": 1,
+        "cond": "opened"
+      },
+      {
+        "kind": "box",
+        "id": "terastal",
+        "qty": 1,
+        "cond": "sealed"
+      },
+      {
+        "kind": "card",
+        "id": "mega-lucario-sar",
+        "qty": 1,
+        "cond": ""
+      }
+    ],
+    "onepiece": []
+  }
 }
