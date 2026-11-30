@@ -2,7 +2,7 @@
   "meta": {
     "app": "東海トレカ買取ナビ",
     "version": "0.3.0",
-    "updatedAt": "2026-11-30T11:20:00+09:00",
+    "updatedAt": "2026-11-30T11:20:57+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格はすべて2026-11-27〜30に店舗X・各店サイト・集計サイトで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -309,6 +309,7 @@
       "set": "SV1a トリプレットビート",
       "code": "SV1a 099/073",
       "rarity": "SAR",
+      "image": "./assets/cards/kihada-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -343,6 +344,7 @@
       "set": "SV4a シャイニートレジャーex",
       "code": "SV4a 350/190",
       "rarity": "SAR",
+      "image": "./assets/cards/nanjamo-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -377,6 +379,7 @@
       "set": "SV2a ポケモンカード151",
       "code": "SV2a 206/165",
       "rarity": "SAR",
+      "image": "./assets/cards/erika-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -411,6 +414,7 @@
       "set": "S8b VMAXクライマックス",
       "code": "S8b 234/184",
       "rarity": "CSR",
+      "image": "./assets/cards/mimikyu-csr.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -445,6 +449,7 @@
       "set": "S8b VMAXクライマックス",
       "code": "S8b 216/184",
       "rarity": "CSR",
+      "image": "./assets/cards/baxcalibur-csr.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -479,6 +484,7 @@
       "set": "サンプル枠（弾は未登録）",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/matsuba-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -495,6 +501,7 @@
       "set": "サンプル枠（弾は未登録）",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/mega-diancie-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -511,6 +518,7 @@
       "set": "サンプル枠（弾は未登録）",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/zeiyu-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -527,6 +535,7 @@
       "set": "サンプル枠（弾は未登録）",
       "code": "—",
       "rarity": "MUR",
+      "image": "./assets/cards/mega-charizard-x-mur.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -543,6 +552,7 @@
       "set": "MUR（トレマス11/29買取表）",
       "code": "—",
       "rarity": "MUR",
+      "image": "./assets/cards/mega-charizard-y-mur.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -568,6 +578,7 @@
       "set": "SAR（トレマス11/29買取表）",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/pikachu-ex-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -593,6 +604,7 @@
       "set": "SAR（トレマス11/29買取表）",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/mega-charizard-x-sar.jpg",
       "mercariPrice": null,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -618,6 +630,7 @@
       "set": "ハドウシーカー",
       "code": "114/078",
       "rarity": "MUR",
+      "image": "./assets/cards/mega-lucario-mur.jpg",
       "mercariPrice": 40000,
       "snkrdunkPrice": null,
       "marketMeta": {
@@ -634,6 +647,7 @@
       "set": "ハドウシーカー",
       "code": "—",
       "rarity": "SAR",
+      "image": "./assets/cards/mega-lucario-sar.jpg",
       "mercariPrice": 9000,
       "snkrdunkPrice": null,
       "marketMeta": {
