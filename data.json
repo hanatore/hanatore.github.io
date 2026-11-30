@@ -2,7 +2,7 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.5.0",
-    "updatedAt": "2026-11-30T14:45:06+09:00",
+    "updatedAt": "2026-11-30T15:25:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -18,7 +18,6 @@
       "プレイズ（お宝創庫グループ）買取価格検索 本部POS価格（2026-11-30 11:22 時点・状態A）",
       "カードショップらいおん X @raion_card ポケカBOX買取価格表（11/8更新・11/29投稿）",
       "カードショップらいおん X @raion_card OP-18（11/29）・EB-05（11/26）買取投稿",
-      "買取番長 X @KaitoriBancho 11/29 ハドウシーカー・30th CELEBRATION・OP-18・OP-17 買取投稿",
       "モバイル一番（海峡通信）名古屋大須店 公式買取価格表（2026-11-30 更新）",
       "トレカキャンプ大須 X @Torecacamp_buy ハドウシーカー シングル買取表（2026-11-29 13:18・MUR/SR/SAR/AR全種）",
       "アムタフ名古屋大須 X @AMTAF_SHOP_2 ハドウシーカー シングル買取表画像（2026-11-29 11:54・MUR/SAR/SR/AR）",
@@ -34,9 +33,26 @@
       "買取サムライ X @kaitori_samurai 11/30買取表（ポケモン①・②／ワンピBOX／シングル、https://x.com/kaitori_samurai/status/2127266215307641165）",
       "三洋堂トレカ館 大須店 X @sanyodoTCG_osu ポケカ買取保証（2026-11-30 12:28・SAR/SR/UR/HR/CSR ¥250・AR/CHR ¥100・RR ¥20）",
       "宝島 師勝店 X @shikatsu_card 固定ポストのポケカ買取保証表（2026-11-17更新）",
-      "AMTAF 名古屋店 X @AMTAF_SHOP_2 ハドウシーカーAR 300円買取保証（2026-11-29 11:54）"
+      "AMTAF 名古屋店 X @AMTAF_SHOP_2 ハドウシーカーAR 300円買取保証（2026-11-29 11:54）",
+      "買取番長 X @KaitoriBancho 11/30買取表（ポケカ画像3枚・ワンピ画像3枚・30th CELEBRATION・OP-17強化買取、https://x.com/KaitoriBancho/status/2127268945325588777）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "買取番長",
+        "storeId": "bancho",
+        "game": "pokeca",
+        "title": "11/30買取表：30th CELEBRATION 15,200／14,200（-300）・ハドウシーカーは据え置き6,500／6,000",
+        "body": "30th CELEBRATION シュリ有¥15,200・無¥14,200（前日¥15,500／¥14,500から-¥300）、ハドウシーカー ¥6,500／¥6,000（据え置き）、ストームエメラルダ ¥6,400／¥5,400、アビスアイ ¥6,200／¥5,500、ニンジャスピナー ¥6,800／¥6,200、ムニキスゼロ ¥7,000／¥6,500、インフェルノX ¥14,000／¥9,000、メガブレイブ ¥6,500（シュリ無は買取不可）、メガシンフォニア ¥6,000（シュリ無不可）、超電ブレイカー ¥26,000／¥16,000、楽園ドラゴーナ ¥14,500／¥10,000、メガドリームex ¥9,800／¥9,400、ブラックボルト ¥21,000／¥16,000、ホワイトフレア ¥21,000／¥15,000、熱風のアリーナ ¥17,200／¥12,000、ロケット団の栄光 ¥20,800／¥17,000、テラスタルフェスex ¥15,000／¥13,500。151 BOXは表になし。30th関連：FUTURISTIC BOX ¥43,000、エーフィ&ブラッキー プレミアムデッキセット ¥8,000、9種セット ¥10,800。営業14:30-20:30。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "買取番長",
+        "storeId": "bancho",
+        "game": "onepiece",
+        "title": "11/30買取表：OP-18 6,400（-100）／OP-17 6,800（-200）／OP-05 38,000・OP-01 30,000",
+        "body": "テープ付きBOX：OP-18 神の支配 ¥6,400（-¥100）、OP-17 世界最強の戦士 ¥6,800（-¥200・強化買取ポストも同額）、OP-16 決戦の刻 ¥8,000、OP-01 ロマンスドーン ¥30,000、OP-05 新時代の主役 ¥38,000、EB-02 Anime 25th ¥20,500、EB-03 Heroines Edition ¥10,200、EB-04 EGGHEAD CRISIS ¥12,000、EB-05 Heroines vol.2 ¥7,000、PRB-01 THE BEST ¥18,500、PRB-02 THE BEST vol.2 ¥9,400。カートンはOP-05 ¥460,000／OP-01 ¥365,000／EB-02 ¥246,000など。"
+      },
       {
         "date": "2026-11-30",
         "shop": "買取サムライ",
@@ -505,8 +521,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-11-29",
-      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。",
+      "lastChecked": "2026-11-30",
+      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。11/30投稿：AR/CHR保証¥180（MEGAシリーズ除く・同一カード30枚まで）、PSA10（AR/CHR）¥4,000／PSA9 ¥2,000。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -2345,26 +2361,6 @@
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126960794336383126",
-          "note": "11/29 17:45 規定数到達後に変更（同日14:07時点はシュリ有6,800／無6,200）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 6000,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126960794336383126",
-          "note": "11/29 17:45 規定数到達後に変更（同日14:07時点はシュリ有6,800／無6,200）"
-        },
-        {
           "storeId": "kaikyo",
           "type": "buy",
           "cond": "sealed",
@@ -2421,6 +2417,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（11/29 17:45の¥6,500／¥6,000を据え置き）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（11/29 17:45の¥6,500／¥6,000を据え置き）"
         }
       ]
     },
@@ -2512,26 +2528,6 @@
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 15500,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126906092110454965",
-          "note": "11/29 14:08投稿"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 14500,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126906092110454965",
-          "note": "11/29 14:08投稿"
-        },
-        {
           "storeId": "kaikyo",
           "type": "buy",
           "cond": "sealed",
@@ -2598,6 +2594,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127269132844580944",
+          "note": "11/30 14:10投稿（前日はシュリ有¥15,500／無¥14,500）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127269132844580944",
+          "note": "11/30 14:10投稿（前日はシュリ有¥15,500／無¥14,500）"
         }
       ]
     },
@@ -2755,6 +2771,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）・シュリンク無は買取不可（表で×）"
         }
       ]
     },
@@ -2893,6 +2919,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3022,6 +3068,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3308,6 +3374,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 26000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3447,6 +3533,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3595,6 +3701,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3733,6 +3859,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -3862,6 +4008,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 17000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4000,6 +4166,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4157,6 +4343,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4314,6 +4520,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4471,6 +4697,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4618,6 +4864,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4775,6 +5041,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）・シュリンク無は買取不可（表で×）"
         }
       ]
     },
@@ -4932,6 +5208,26 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
+          "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
         }
       ]
     },
@@ -4997,16 +5293,6 @@
           "note": "BOX（テープあり）／テープカット"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126905285633818638",
-          "note": "未開封BOX・規定数で価格変更"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -5034,6 +5320,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（前日¥6,500から-¥100・カートン¥78,000）"
         }
       ]
     },
@@ -5106,6 +5402,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥124,000"
         }
       ]
     },
@@ -5189,6 +5495,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥85,000"
         }
       ]
     },
@@ -5250,16 +5566,6 @@
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7000,
-          "asOf": "2026-11-29",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2126905331003662711",
-          "note": "強化買取（未開封BOX）"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -5287,6 +5593,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（前日¥7,000から-¥200・カートン¥82,000）"
         }
       ]
     },
@@ -5359,6 +5675,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥96,000"
         }
       ]
     },
@@ -5431,6 +5757,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 12000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥145,000"
         }
       ]
     },
@@ -5503,6 +5839,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥246,000"
         }
       ]
     },
@@ -5638,6 +5984,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥460,000"
         }
       ]
     },
@@ -5710,6 +6066,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 30000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥365,000"
         }
       ]
     },
@@ -5782,6 +6148,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥187,000"
         }
       ]
     },
@@ -5854,6 +6230,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
+          "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥188,000"
         }
       ]
     }
