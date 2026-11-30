@@ -62,7 +62,7 @@ for item, is_box in [(c, False) for c in pk_cards] + [(b, True) for b in pk_boxe
         rows.append((sp['diff'], sp['stores'], item['name'], bp))
 rows.sort(reverse=True)
 top_diff, top_stores, top_name, top_price = rows[0]
-GAP_BADGE = f"最大¥{comma(top_diff)}差・{top_stores}店"
+GAP_BADGE = f"差額 ¥{comma(top_diff)} · {top_stores}店"
 
 hadou = next(b for b in data['boxes'] if b['id'] == 'hadou')
 hadou_sp = buy_spread(hadou, 'sealed')
@@ -104,8 +104,8 @@ scenarios = [
     ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク','¥38,100']),
     ("detail card koduckya", "state.detail={kind:'card',id:'mega-lucario-mur'}; state.detailArea='大須'; render();", ['メガルカリオZ ex','コダック屋','¥35,000']),
     # ---- v2 features ----
-    # 1. 差がある順（ホーム）
-    ("v2 home gap", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.band='all'; render();", ['差がある順（比べると得）', GAP_BADGE, top_name]),
+    # 1. 価格差ランキング（ホーム）
+    ("v2 home gap", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.band='all'; render();", ['価格差ランキング', GAP_BADGE, top_name]),
     # 2. 最新弾ショートカット（ホーム）
     ("v2 home latest", "state.page=null; state.tab='home'; render();", ['最新弾','ハドウシーカー【M7】', f"{len(m7_cards) + len(m7_boxes)}件"]),
     # 3. 価格帯フィルタ（検索）
@@ -117,15 +117,15 @@ scenarios = [
     # 5. お店別の買取一覧
     ("v2 store page box", "state.page={type:'store',id:'homura'}; state.storeKind='box'; state.band='all'; render();", ['買取ホムラ 名古屋店','この店の買取アイテム', f'BOX {len(homura_boxes)}件', f'シングル {len(homura_cards)}件','この店の買取']),
     ("v2 store page card", "state.page={type:'store',id:'koduckya'}; state.storeKind='card'; render();", ['KoDuckYa','メガルカリオZ ex', f'¥{comma(koduckya_price)}','他店最高']),
-    # 差がある順の専用ビュー（検索）
-    ("v2 search gap", "state.page=null; state.detail=null; state.tab='search'; state.mode='gap'; state.band='all'; render();", ['店舗差の大きい順', GAP_BADGE, '↔']),
+    # 価格差の専用ビュー（検索）
+    ("v2 search gap", "state.page=null; state.detail=null; state.tab='search'; state.mode='gap'; state.band='all'; render();", ['価格差の大きい順', GAP_BADGE, '↔']),
     # 最新弾ページ（M7シングル＋BOX）
     ("v2 set page", "state.page={type:'set',label:'ハドウシーカー',code:'M7',set:'M7 ハドウシーカー',boxId:'hadou',release:'2026-11-27'}; state.detail=null; render();", ['ハドウシーカー【M7】', f"シングル {len(m7_cards)}件・BOX {len(m7_boxes)}件", f"{len(m7_cards) + len(m7_boxes)}件・BOX→買取の高い順",'カメックス']),
     # 商品詳細の最大差額表示
     ("v2 detail spread box", "state.page=null; state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='all'; render();", [f"店舗差 最大¥{comma(hadou_sp['diff'])}", f"{hadou_sp['stores']}店で比較"]),
     ("v2 detail spread card", "state.detail={kind:'card',id:'kihada-sar'}; render();", [f"店舗差 最大¥{comma(kihada_sp['diff'])}", f"{kihada_sp['stores']}店で比較"]),
-    # ワンピースの差がある順（BOXのみ）
-    ("v2 onepiece gap", "state.detail=null; state.page=null; state.game='onepiece'; state.mode='gap'; state.band='all'; state.tab='search'; render();", ['店舗差の大きい順','神の支配', f"最大¥{comma(op18_sp['diff'])}差・{op18_sp['stores']}店"]),
+    # ワンピースの価格差（BOXのみ）
+    ("v2 onepiece gap", "state.detail=null; state.page=null; state.game='onepiece'; state.mode='gap'; state.band='all'; state.tab='search'; render();", ['価格差の大きい順','神の支配', f"差額 ¥{comma(op18_sp['diff'])} · {op18_sp['stores']}店"]),
 ]
 
 fails = 0
@@ -136,7 +136,7 @@ for name, js, expects in scenarios:
     for e in expects:
         if e not in html:
             problems.append(f'missing: {e}')
-    for bad in ['undefined', 'NaN', 'null円', '[object Object]']:
+    for bad in ['undefined', 'NaN', 'null円', '[object Object]', '比べると得', '調べると得']:
         if bad in html:
             problems.append(f'contains: {bad}')
     status = 'OK ' if not problems else 'NG '

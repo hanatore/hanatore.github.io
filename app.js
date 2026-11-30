@@ -400,29 +400,29 @@ function latestSetHtml() {
   </div>`;
 }
 
-function gapBadge(g) {
-  return `<span class="gap-badge">最大${yen(g.diff)}差・${g.stores}店</span>`;
+function gapPill(g) {
+  return `<span class="gap-pill">差額 ${yen(g.diff)} · ${g.stores}店</span>`;
 }
 
 function homeGapHtml() {
   const rows = gapRows('all').slice(0, 6);
+  const head = sectionHead('価格差ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"');
   if (!rows.length) {
     return `<section class="section">
-      ${sectionHead('差がある順（比べると得）', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"')}
+      ${head}
       <div class="empty">2店舗以上で買取価格がある商品がまだありません。</div>
     </section>`;
   }
   return `<section class="section">
-    ${sectionHead('差がある順（比べると得）', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"')}
-    <div class="rail">${rows.map(({ kind, item, g, p }) => `
+    ${head}
+    <div class="rail">${rows.map(({ kind, item, g, p }, i) => `
       <button class="rank-card" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
-        <span class="rank-tag gap">${yen(g.diff)}差</span>
+        <span class="rank-num">${i + 1}</span>
         ${thumb(item, kind)}
         <span class="rank-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
         <span><span class="price">${yen(p ? p.price : null)}</span></span>
-        <span class="sub">${gapBadge(g)}</span>
+        ${gapPill(g)}
       </button>`).join('')}</div>
-    <p class="hint">最高買取の店と最安の店の差額が大きい順。同じカードでも店でここまで違います。</p>
   </section>`;
 }
 
@@ -575,9 +575,8 @@ function gapRowHtml({ kind, item, g, p }) {
     <span class="list-main">
       <span class="list-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
       <span class="list-meta">${esc(hi.short || '')} ${yen(g.hi.price)} ↔ ${esc(lo.short || '')} ${yen(g.lo.price)}</span>
-      <span class="list-badge">${gapBadge(g)}</span>
     </span>
-    <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">最高買取・${g.stores}店</span></span>
+    <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span>${gapPill(g)}</span>
     ${icon('chevron', 'chev')}
   </button>`;
 }
@@ -643,7 +642,7 @@ function searchResultsHtml() {
   }
   if (state.mode === 'gap') {
     const rows = gapRows();
-    if (!rows.length) return '<div class="empty">条件に合う「差がある商品」がありません。</div>';
+    if (!rows.length) return '<div class="empty">条件に合う商品がありません。</div>';
     return rows.map(gapRowHtml).join('');
   }
   const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff >= state.minDiff).sort((a, b) => b.a.diff - a.a.diff);
@@ -658,7 +657,7 @@ function resultCountText() {
         : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
   const order = state.mode === 'arb' ? '仕入れ→買取の差額順'
     : state.mode === 'box' ? 'BOXの最高買取順'
-      : state.mode === 'gap' ? '店舗差の大きい順' : '最高買取の高い順';
+      : state.mode === 'gap' ? '価格差の大きい順' : '最高買取の高い順';
   return `${n}件・${order}`;
 }
 
@@ -691,7 +690,7 @@ function screenSearch() {
     <div class="seg3 four" role="tablist">
       <button type="button" role="tab" data-act="mode" data-mode="card" aria-selected="${state.mode === 'card'}">カード</button>
       <button type="button" role="tab" data-act="mode" data-mode="box" aria-selected="${state.mode === 'box'}">BOX</button>
-      <button type="button" role="tab" data-act="mode" data-mode="gap" aria-selected="${state.mode === 'gap'}">差がある順</button>
+      <button type="button" role="tab" data-act="mode" data-mode="gap" aria-selected="${state.mode === 'gap'}">価格差</button>
       <button type="button" role="tab" data-act="mode" data-mode="arb" aria-selected="${state.mode === 'arb'}">サヤ取り</button>
     </div>
     ${chips}${bandChips}${diffChips}${boxCond}
@@ -899,7 +898,7 @@ function storeItemRow(kind, item, o, best, sp) {
     <span class="list-main">
       <span class="list-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
       <span class="list-meta">${listMeta(kind, item)}${other ? `・他店最高 ${yen(best.price)}（${esc(other.short || '')}）` : '・この店が最高'}</span>
-      ${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}
+      ${sp && sp.diff > 0 ? gapPill(sp) : ''}
     </span>
     <span class="list-right"><span class="price">${yen(o.price)}</span><span class="sub">この店の買取</span></span>
     ${icon('chevron', 'chev')}
@@ -983,7 +982,7 @@ function screenSetPage() {
     const sp = buySpread(b, boxCond());
     return `<button class="list-row" type="button" data-act="detail" data-kind="box" data-id="${esc(b.id)}">
       ${thumb(b, 'box')}
-      <span class="list-main"><span class="list-name">${esc(b.name)} BOX</span><span class="list-meta">${p ? esc(st ? st.short : '') + ' 最高買取' : '買取未登録'}</span>${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}</span>
+      <span class="list-main"><span class="list-name">${esc(b.name)} BOX</span><span class="list-meta">${p ? esc(st ? st.short : '') + ' 最高買取' : '買取未登録'}</span>${sp && sp.diff > 0 ? gapPill(sp) : ''}</span>
       <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">${sp ? sp.stores + '店比較' : ''}</span></span>
       ${icon('chevron', 'chev')}
     </button>`;
@@ -993,7 +992,7 @@ function screenSetPage() {
     const sp = buySpread(c);
     return `<button class="list-row" type="button" data-act="detail" data-kind="card" data-id="${esc(c.id)}">
       ${thumb(c, 'card')}
-      <span class="list-main"><span class="list-name">${esc(c.name)} ${esc(c.rarity || '')}</span><span class="list-meta">${esc(c.code || '')}${p ? '・' + esc(st ? st.short : '') : ''}</span>${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}</span>
+      <span class="list-main"><span class="list-name">${esc(c.name)} ${esc(c.rarity || '')}</span><span class="list-meta">${esc(c.code || '')}${p ? '・' + esc(st ? st.short : '') : ''}</span>${sp && sp.diff > 0 ? gapPill(sp) : ''}</span>
       <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">${sp ? sp.stores + '店比較' : ''}</span></span>
       ${icon('chevron', 'chev')}
     </button>`;
