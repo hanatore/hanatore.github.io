@@ -213,9 +213,13 @@ scenarios += [
     ("psa home onepiece", "state.detail=null; state.page=null; state.tab='home'; state.game='onepiece'; render();",
      ['PSA10 買取ランキング', psa_op_top['name'], f'¥{comma(best_psa(psa_op_top))}']),
     # 買取番長のPSA保証
-    ("psa guarantee home", "state.game='pokeca'; state.tab='home'; render();",
+    ("psa default store kind", "state.game='pokeca'; state.page={type:'store',id:'replay'}; state.storeKind=defaultStoreKind('replay'); state.band='all'; state.query=''; render();",
+     [f'PSA10 {len(psa_replay)}件', 'この店の買取', 'マリオピカチュウ']),
+    ("psa default store koduckya", "state.page={type:'store',id:'homura'}; state.storeKind=defaultStoreKind('homura'); render();",
+     ['シングル']),
+    ("psa guarantee home", "state.game='pokeca'; state.page=null; state.detail=null; state.tab='home'; render();",
      ['最低保証まとめ', '買取番長', '¥4,000']),
-    ("psa guarantee page", "state.page={type:'guarantee'}; state.detail=null; state.tab='home'; render();",
+    ("psa guarantee page", "state.game='pokeca'; state.page={type:'guarantee'}; state.detail=null; state.tab='home'; render();",
      ['PSA10 鑑定品（AR・CHRのみ）', 'PSA9 鑑定品（AR・CHRのみ）', '¥2,000']),
 ]
 

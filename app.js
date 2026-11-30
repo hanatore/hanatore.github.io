@@ -1004,6 +1004,18 @@ function storeBuyOffer(item, storeId, kind) {
   return list.sort((a, b) => b.price - a.price)[0] || null;
 }
 
+/* 店舗ページを開いたとき、データがある種別を最初に表示する */
+function defaultStoreKind(storeId) {
+  const has = (kind) => {
+    const pool = kind === 'box' ? boxesFor(state.game) : kind === 'psa' ? psaFor(state.game) : cardsFor(state.game);
+    return pool.some((it) => (it.offers || []).some((o) => o.type === 'buy' && o.storeId === storeId));
+  };
+  if (has('card')) return 'card';
+  if (has('box')) return 'box';
+  if (has('psa')) return 'psa';
+  return 'card';
+}
+
 function storePageRows(kind) {
   const pool = kind === 'box' ? boxesFor(state.game) : kind === 'psa' ? psaFor(state.game) : cardsFor(state.game);
   return pool.map((item) => ({
@@ -1449,7 +1461,12 @@ document.addEventListener('click', (e) => {
       render(true);
       return;
     }
-    case 'store': openPage({ type: 'store', id: el.getAttribute('data-id') }); return;
+    case 'store': {
+      const sid = el.getAttribute('data-id');
+      state.storeKind = defaultStoreKind(sid);
+      openPage({ type: 'store', id: sid });
+      return;
+    }
     case 'set-page': {
       const key = el.getAttribute('data-key');
       const ls = latestSets().find((x) => String(x.code || x.boxId) === String(key));
