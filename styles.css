@@ -596,7 +596,7 @@ input, select { font-family: inherit; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-/* ---------------- v2: 差がある順 / 最新弾 / 価格帯 / 最低保証 / 店舗ページ ---------------- */
+/* ---------------- v2: 価格差ランキング / 最新弾 / 価格帯 / 最低保証 / 店舗ページ ---------------- */
 .seg3.four { grid-template-columns: repeat(4, 1fr); }
 .seg3.four button { font-size: 12px; padding: 9px 2px; letter-spacing: -.02em; }
 
