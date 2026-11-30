@@ -91,7 +91,7 @@ scenarios = [
     ("favs", "state.tab='favs'; render();", ['お気に入り']),
     ("quote", "state.tab='quote'; render();", ['ハドウシーカー','いま売るなら','店ごとの査定合計']),
     ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','店舗からのお知らせ']),
-    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','名古屋・大須 最高買取','🏆 1位','has-ribbon','買取ホムラ']),
+    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','郵送 最高買取','🏆 1位','has-ribbon','ネクストジェン']),
     ("detail card", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; render();", ['キハダ','メルカリ相場','¥7,000','🏆 1位','名古屋・大須 最高買取']),
     ("detail card playze", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; state.detailArea='all'; render();", ['プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店']),
     ("detail box area osu", "state.detail={kind:'box',id:'hadou'}; state.tab='search'; state.detailCond='sealed'; state.detailArea='大須'; render();", ['海峡通信','買取EXPO','¥6,500']),
@@ -184,6 +184,14 @@ psa_shinsoku = [c for c in psa_pk if any(o['storeId'] == 'shinsoku' for o in c['
 psa_pdg = [c for c in psa_op if any(o['storeId'] == 'pdg' for o in c['offers'])]
 psa_op_top = max(psa_op, key=best_psa)
 
+# ---- 郵送買取6店舗 ----
+MAIL6 = ['torecabank', 'otachu', 'nextgen', 'morimori', 'rudeya', 'torecaclub']
+def store_boxes(sid):
+    return [b for b in data['boxes'] if any(o['storeId'] == sid and o['type'] == 'buy' for o in b['offers'])]
+def store_psa(sid):
+    return [c for c in data['psaCards'] if any(o['storeId'] == sid and o['type'] == 'buy' for o in c['offers'])]
+mail6_names = {s['id']: s['name'] for s in data['stores'] if s['id'] in MAIL6}
+
 scenarios += [
     # ホームのPSA10ランキング
     ("psa home pokeca", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.band='all'; render();",
@@ -206,7 +214,7 @@ scenarios += [
     ("psa detail badge", "state.game='pokeca'; state.page=null; state.detail={kind:'psa',id:'psa-rp-charizard-vmax'}; state.detailTab='buy'; render();",
      ['PSA10', 'リザードンVMAX', 'PSA10の買取価格です', 'グレード', '名古屋・大須 最高買取']),
     ("psa detail spread", "state.detail={kind:'psa',id:'psa-mario-pikachu-294'}; render();",
-     ['マリオピカチュウ', 'シンソク', 'リプレイ大須', f'店舗差 最大¥{comma(MARIO_DIFF)}', f'¥{comma(MARIO_HI)}']),
+     ['マリオピカチュウ', 'シンソク', 'トレカバンク', f'店舗差 最大¥{comma(MARIO_DIFF)}', f'¥{comma(MARIO_HI)}']),
     ("psa detail onepiece", "state.game='onepiece'; state.detail={kind:'psa',id:'psa-pdg-00'}; render();",
      ['モンキー・D・ルフィ', 'PDG名駅', f'¥{comma(best_psa(psa_op_top))}', 'PSA10']),
     # ワンピのホームPSA10
@@ -220,7 +228,20 @@ scenarios += [
     ("psa guarantee home", "state.game='pokeca'; state.page=null; state.detail=null; state.tab='home'; render();",
      ['最低保証まとめ', '買取番長', '¥4,000']),
     ("psa guarantee page", "state.game='pokeca'; state.page={type:'guarantee'}; state.detail=null; state.tab='home'; render();",
-     ['PSA10 鑑定品（AR・CHRのみ）', 'PSA9 鑑定品（AR・CHRのみ）', '¥2,000']),
+     ['PSA10 鑑定品（AR・CHRのみ）', 'PSA9 鑑定品（AR・CHRのみ）', '¥2,000', 'トレカクラブ', '¥4,200', '¥6,000']),
+    # ---- 郵送買取6店舗 ----
+    ("mail6 stores list", "state.game='pokeca'; state.page=null; state.detail=null; state.tab='stores'; render();",
+     ['トレカバンク', 'おたちゅう。秋葉原5号店', 'ネクストジェン', '森森買取', '買取ルデヤ', 'トレカクラブ', '郵送買取']),
+    ("mail6 store torecabank psa", "state.game='pokeca'; state.page={type:'store',id:'torecabank'}; state.storeKind='psa'; state.band='all'; state.query=''; render();",
+     ['トレカバンク', f'PSA10 {len(store_psa("torecabank"))}件', 'リーリエ', 'マリオピカチュウ', '5万円以上で全国送料無料']),
+    ("mail6 store torecaclub psa", "state.page={type:'store',id:'torecaclub'}; state.storeKind='psa'; render();",
+     ['トレカクラブ', f'PSA10 {len(store_psa("torecaclub"))}件', 'ロイヤルマスク', '12:30']),
+    ("mail6 store nextgen box", "state.page={type:'store',id:'nextgen'}; state.storeKind='box'; render();",
+     ['ネクストジェン', f'BOX {len([b for b in store_boxes("nextgen") if b["game"] == "pokeca"])}件', 'ハドウシーカー', '12BOX']),
+    ("mail6 store morimori box", "state.page={type:'store',id:'morimori'}; state.storeKind='box'; render();",
+     ['森森買取', f'BOX {len([b for b in store_boxes("morimori") if b["game"] == "pokeca"])}件', '九段北']),
+    ("mail6 hadou mail detail", "state.game='pokeca'; state.page=null; state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();",
+     [mail6_names[s] for s in MAIL6 if s != 'torecaclub']),
 ]
 
 # ---- static: アイコン・テーマ色・はなちゃんピンク ----

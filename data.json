@@ -1,8 +1,8 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.6.0",
-    "updatedAt": "2026-11-30T16:40:00+09:00",
+    "version": "0.7.0",
+    "updatedAt": "2026-11-30T16:50:28+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -43,9 +43,31 @@
       "買取ひよこ🐣郵送買取店 X @kaitorihiyoko 11/30買取価格表（ポケカBOX29種＋パック＋シングル／ワンピBOX13種／ドラゴンボール・その他カード、https://x.com/kaitorihiyoko/status/2127257919360217481）と同日の価格更新（ハドウシーカー 6,600／5,900・パック120：https://x.com/kaitorihiyoko/status/2127284850701033859、30th パック320：https://x.com/kaitorihiyoko/status/2127292222618189970）",
       "トレカ専門店 リプレイ名古屋大須店 X @replay_oosu 11/30 PSA10超強化買取表7枚（当日のみ有効・https://x.com/replay_oosu/status/2127255354816037142）",
       "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 11/30 ワンピースPSA10買取表・遊戯王買取表（https://x.com/PDG_nagoya/status/2127249504512758159）",
-      "Vault名古屋 X @Vault_Nagoya 店舗・買取案内（プロフィール／https://x.com/Vault_Nagoya、公式HP https://pdg-collectorsshop.com/ 名古屋駅前店、買取状況シート）"
+      "Vault名古屋 X @Vault_Nagoya 店舗・買取案内（プロフィール／https://x.com/Vault_Nagoya、公式HP https://pdg-collectorsshop.com/ 名古屋駅前店、買取状況シート）",
+      "トレカバンク 郵送買取商品一覧（2026-11-30 16:43取得・351件／https://store.torecabank.com/mail_buy_list）",
+      "おたちゅう。秋葉原5号店 ポケカBOX買取表（2026年11月29日 買取情報・行ごとの更新日）／PSA10表・ワンピBOX表（https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/）",
+      "ネクストジェン X @ko7kory 11/29 ポケカ未開封BOX画像表・ONE PIECE画像表（原寸DL→目視照合。ハドウは同日6,800へ更新／https://x.com/ko7kory/status/2126892915746377756）",
+      "トレカクラブ郵送買取 今日の買取価格（2026-11-30 16:43取得・https://torecaclub.com/）／AR・MA¥4,200・SAR¥6,000保証と12:30先着はX @torecaclub_yuso 11/30投稿",
+      "森森買取 ポケモンカード本日の買取価格一覧 2026年11月30日更新（PSA10 12点・BOX検索・ワンピBOX一覧／https://www.morimori-kaitori.jp/category/2401）",
+      "買取ルデヤ ポケカ買取表（2026-11-30・https://kaitori-rudeya.com/category/detail/114）／ワンピースカード（https://kaitori-rudeya.com/category/detail/224）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "郵送買取6店舗",
+        "game": "onepiece",
+        "storeId": "",
+        "title": "郵送買取6店舗を追加しました📦（トレカバンク・おたちゅう・ネクストジェン・森森・ルデヤ・トレカクラブ）",
+        "body": "全国郵送の6店を追加。ワンピはトレカバンク（OP-05 ¥40,000／OP-01 ¥33,500／EB-02 ¥28,000）、おたちゅう（OP-05 ¥35,000／OP-01 ¥27,000／EB-02 ¥22,000）、森森（OP-05 ¥38,000／OP-01 ¥30,500）、ルデヤ（OP-05 ¥33,000／OP-01 ¥31,300）を収録。ネクストジェンはPRB-01 ¥20,000／PRB-02 ¥9,700。送料無料の条件は店ごとに違うので、店舗ページの注意書きを見てね。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "郵送買取6店舗",
+        "game": "pokeca",
+        "storeId": "",
+        "title": "郵送買取6店舗を追加（PSA10はトレカバンク・トレカクラブ・森森・おたちゅうで比較）",
+        "body": "トレカバンクはPSA10と未開封BOX専門で、リーリエ(エクストラバトルの日)#397 ¥10,000,000／マリオピカチュウ ¥5,141,000など残数付き。トレカクラブはPSA10専門でロイヤルマスク ¥10,200,000／リーリエ#397 ¥9,300,000、AR・MA ¥4,200・SAR ¥6,000の最低保証。森森はPSA10専用の郵送窓口、おたちゅうは現金書留払い。BOXはハドウシーカー最高がネクストジェン¥6,800（11/29）、6店の価格を比較できます。"
+      },
       {
         "date": "2026-11-30",
         "shop": "PSA10買取比較",
@@ -803,6 +825,149 @@
       "areaKey": "大須",
       "xBuy": "Vault_Nagoya",
       "buybackUrl": "https://lin.ee/MyGvEhM"
+    },
+    {
+      "id": "torecabank",
+      "name": "トレカバンク（PSA10・未開封BOX専門 郵送買取）",
+      "short": "トレカバンク",
+      "area": "郵送（全国）／店頭は秋葉原",
+      "address": "東京都千代田区外神田3-16-13 AKIHABARA KADAN 2F（トレカバンク秋葉原本店・末広町駅4番出口徒歩30秒）",
+      "hours": "LINE申込は24時間365日／査定・振込は到着当日（混雑時は最大4営業日）",
+      "tel": "",
+      "x": "torecabank_yuso",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "PSA10と未開封BOXだけを買い取る郵送専門店。買取5万円以上で全国送料無料（着払い・沖縄離島も可、5万円未満は当社負担の送料を差し引き）。申込時の価格を翌々日17時まで保証、到着当日に査定〜振込（最短30分・混雑時最大4営業日）、振込手数料は店負担。LINE完結・会員登録不要・24時間申込OKで、身分証もLINEで画像送付。買取表に残数（募集点数）が出るので締切判断ができる。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "torecabank_yuso",
+      "buybackUrl": "https://store.torecabank.com/mail_buy_list"
+    },
+    {
+      "id": "otachu",
+      "name": "おたちゅう。秋葉原5号店 GO!GO!トレカ（宅配買取）",
+      "short": "おたちゅう秋葉原",
+      "area": "郵送（全国）／店頭は秋葉原",
+      "address": "東京都千代田区外神田3-9-2 末広ビルB1F（秋葉原5号店）",
+      "hours": "店頭 11:00-20:00／宅配買取はLINEで24時間受付",
+      "tel": "03-3525-4530",
+      "x": "otachu_akiba0",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "ポケカBOX約450種＋PSA10＋シングルで計2万点以上をWebに掲載（シュリンクなしBOXも別価格）。買取合計3,000円以上で送料無料（基本は客負担・レターパック/ダンボール対象、初回はキャッシュバック特典あり）。支払いは振込ではなく本人限定現金書留で、承諾から3営業日以内・手数料なし。LINE申込で会員登録不要、18歳以上（高校生可）。棚卸などで買取を一時停止する日があるので、発送前にXの告知を確認。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取",
+        "店頭買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "otachu_akiba0",
+      "buybackUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/"
+    },
+    {
+      "id": "nextgen",
+      "name": "ネクストジェン買取（川崎店・大阪日本橋店）",
+      "short": "ネクストジェン",
+      "area": "郵送（全国）／店頭は川崎・大阪日本橋",
+      "address": "神奈川県川崎市川崎区砂子2-8-1-403 シャンボール川崎砂子（川崎店）／大阪府大阪市浪速区日本橋東3-7-14-201（大阪店）",
+      "hours": "店頭買取 12:00-19:00（川崎）・12:00-20:00（大阪）／郵送の予約受付 12:00-18:30・月曜定休",
+      "tel": "080-3090-7398",
+      "x": "ko7kory",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "公式サイトの買取商品一覧が現在0件のため、価格の一次情報はX @ko7kory の毎日画像表（11/29投稿）。郵送は事前予約→注文番号をLINE送信→受付確認後に発送。12BOX以上（または1カートン）・シングル合計10万円以上はヤマト着払い可。到着日検品後に当日中振込（遅くとも翌日）。価格保証は12:00〜18:30の予約＋当日発送＋翌日14〜16時着の3条件で、初回は住民票（3ヶ月以内）同梱が必要。PSA10の取扱は表になし（BOX・シングル・旧裏が中心）。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取",
+        "店頭買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "ko7kory",
+      "buybackUrl": "https://x.com/ko7kory"
+    },
+    {
+      "id": "morimori",
+      "name": "森森買取（ポケカBOX・PSA10・ワンピBOX）",
+      "short": "森森買取",
+      "area": "郵送（全国）／店頭は池袋東口店ほか",
+      "address": "東京都千代田区九段北1-13-12 北の丸スクエア2F 株式会社三木森 ポケカシングルカード買取センター（PSA・シングル郵送先）",
+      "hours": "Web申込は24時間／入金は金額連絡メールから2〜5営業日",
+      "tel": "",
+      "x": "morimorikaitori",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "ポケカBOX＋PSA10＋ワンピBOXを毎日Webで更新。PSA10と高額シングルは郵送買取のみの専用窓口（九段北のポケカシングル買取センター宛・他カテゴリと同梱不可、対象はPSA10のみ）。着払いOK（ヤマト160サイズ以下、新品は5点以上かつ10万円以上などの条件あり）。入金は金額連絡メールから2〜5営業日。店頭なら即フリ（手数料0.5%・最短10分）や預かり（最大12ヶ月・年率上乗せ）も選べる。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取",
+        "店頭買取",
+        "即フリ",
+        "預かり"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "morimorikaitori",
+      "buybackUrl": "https://www.morimori-kaitori.jp/category/2401"
+    },
+    {
+      "id": "rudeya",
+      "name": "買取ルデヤ（東京池袋）",
+      "short": "買取ルデヤ",
+      "area": "郵送（全国）／店頭は東京池袋",
+      "address": "東京都豊島区東池袋3-22-12 ヴィラロッソカバーロ1F ノア商社（郵送先）／店頭は東池袋",
+      "hours": "10:00-19:00（月〜土・祝）・日曜定休",
+      "tel": "",
+      "x": "kaitorirudeya",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "承認メールが出た時点で価格保証（承認後は値上がり・値下がりとも変更なし、キャンセル不可）。送料は元払いの自己負担で、着払いは受取拒否。承認当日中に「翌日午前中着」指定で発送するのが保証条件。初回は住民票の原本を同梱、会員登録＋Web申込が必要。入金は到着後 翌営業日〜7営業日・振込手数料無料。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取",
+        "店頭買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "kaitorirudeya",
+      "buybackUrl": "https://kaitori-rudeya.com/category/detail/114"
+    },
+    {
+      "id": "torecaclub",
+      "name": "トレカクラブ郵送買取（ポケカPSA10専門）",
+      "short": "トレカクラブ",
+      "area": "郵送（全国）／実店舗なし",
+      "address": "千葉県我孫子市本町2-4-4 ウィステリア我孫子202（運営: Anachro Japan株式会社）",
+      "hours": "毎日12:30から先着受付（上限に達すると当日終了）／LINE申込",
+      "tel": "",
+      "x": "torecaclub_yuso",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "ポケカのPSA鑑定品専門。毎日12:30から先着受付で、上限に達するとその日は終了。全国送料無料（発払いで送り、1点以上成立したら対象送料を買取代金に上乗せ／シングルまとめて買取のみは対象外）。即日査定で契約成立日の翌営業日までに振込（土日祝は振込不可）。画像表にないカードも検索結果に出れば申込可。AR・MAのPSA10は¥4,200、SARのPSA10は¥6,000の最低保証。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "torecaclub_yuso",
+      "buybackUrl": "https://torecaclub.com/"
     }
   ],
   "cards": [
@@ -2615,6 +2780,66 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127284850701033859",
           "note": "15:13の価格更新（表画像は6,800／6,000）／パック120円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "未開封BOX（シュリンク付き）／残り80点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "表の行更新 11/27"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/27"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126907160965816499",
+          "note": "11/29 X画像表は6,600、同日「6,800にUP」の更新投稿あり"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
+          "note": "11/30 公式サイト買取価格"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -2812,6 +3037,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック280円→15:42に320円へ更新"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/22"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=30th",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -2989,6 +3264,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック80円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=メガブレイブ",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3157,6 +3482,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック150円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=インフェルノX",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3316,6 +3691,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック680円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/22"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=テラスタルフェス",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3474,6 +3889,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック1,500円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 25000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=151",
+          "note": "11/30 公式サイト検索結果（ポケモンカード151 BOX）"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3642,6 +4097,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック310円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 26000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=超電ブレイカー",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3811,6 +4306,36 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック200円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 11000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -3989,6 +4514,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック410円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7（デラックス型は20,000）"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 10000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ブラックボルト",
+          "note": "11/30 公式サイト検索結果（デラックス型は23,000）"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格（デラックス型は21,000）"
         }
       ]
     },
@@ -4157,6 +4722,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック370円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "拡張パック『ホワイトフレア』(SV11W)／残り9点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7（デラックス型は17,000）"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 8000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ホワイトフレア",
+          "note": "11/30 公式サイト検索結果（デラックス型は19,000）"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格（デラックス型は20,000）"
         }
       ]
     },
@@ -4316,6 +4931,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック200円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ロケット団の栄光",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -4484,6 +5139,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック280円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 7500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=熱風のアリーナ",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -4671,6 +5366,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック100円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/22"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 10/24"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ムニキスゼロ",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -4858,6 +5603,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック90円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ニンジャスピナー",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5045,6 +5840,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック80円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/22"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=アビスアイ",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5222,6 +6067,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格（シュリンク有無の区別なし）／パック70円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/22"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ストームエメラルダ",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5399,6 +6294,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック90円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=メガシンフォニア",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5586,6 +6531,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "表記は単一価格／パック550円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "行更新 11/7"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+          "note": "シュリンクなし・行更新 11/7"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126892915746377756",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=メガドリーム",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5698,6 +6693,36 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック70円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 4800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5700,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5790,6 +6815,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック90円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 11000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "Heroines Edition EB-03／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -5893,6 +6958,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック60円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6100,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6012,6 +7097,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック40円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/21"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6104,6 +7209,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック50円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "決戦の刻／残り9点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=決戦の刻",
+          "note": "11/30 公式サイト検索結果"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6196,6 +7341,36 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック240円"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 11000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 12500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6288,6 +7463,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック610円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 28000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "Anime 25th collection／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 22000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 22000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6370,6 +7585,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック260円"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "メモリアルコレクション EB01／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6453,6 +7708,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック買取なし"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "新時代の主役 OP05／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 33000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6545,6 +7840,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック買取なし"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 33500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "ROMANCE DAWN／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 27000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 30500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 31300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6637,6 +7972,46 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック買取なし"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "THE BEST PRB-01／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126893329640308925",
+          "note": "11/29 X画像表（目視照合）"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     },
@@ -6729,6 +8104,56 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
           "note": "パック買取なし"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "THE BEST Vol.2／残り10点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
+          "note": "行更新 11/26"
+        },
+        {
+          "storeId": "nextgen",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9700,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/ko7kory/status/2126893329640308925",
+          "note": "11/29 X画像表（目視照合）／同投稿のOP-8「110500」は画像では10,500"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
+          "note": "11/30 ワンピBOX一覧"
+        },
+        {
+          "storeId": "rudeya",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9100,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-rudeya.com/category/detail/224",
+          "note": "11/30 公式買取価格"
         }
       ]
     }
@@ -7014,6 +8439,36 @@
       "asOf": "2026-11-17",
       "source": "actual",
       "sourceUrl": "https://x.com/shikatsu_card/status/2122913098994790718"
+    },
+    {
+      "storeId": "torecaclub",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（AR・MA）",
+      "amount": 4200,
+      "conditions": [
+        "PSA10のAR・MAが対象",
+        "表にないカードも検索に出れば申込OK",
+        "毎日12:30から先着受付（上限で終了）"
+      ],
+      "note": "買取強化中の最低保証",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/torecaclub_yuso/status/2127243726493814821"
+    },
+    {
+      "storeId": "torecaclub",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（SAR）",
+      "amount": 6000,
+      "conditions": [
+        "PSA10のSARが対象",
+        "表にないカードも検索に出れば申込OK",
+        "毎日12:30から先着受付（上限で終了）"
+      ],
+      "note": "買取強化中の最低保証",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/torecaclub_yuso/status/2127243726493814821"
     }
   ],
   "psaCards": [
@@ -7034,6 +8489,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 10000000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残10点"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 9300000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7055,6 +8528,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10200000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7076,6 +8558,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 3050000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残7点"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 2900000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7097,6 +8597,33 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 1600000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残18点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 1000000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 1404900,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7118,6 +8645,33 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 2250000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残37点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 1200000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/24"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 1900000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7160,6 +8714,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 140000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7181,6 +8744,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 218000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残9点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 170000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/24"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7202,6 +8783,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 180000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残2点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 160000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7223,6 +8822,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
           "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 50000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -7253,6 +8861,42 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 1183000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残45点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 800000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 1250000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 1058900,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7283,6 +8927,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 553000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残26点"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7313,6 +8966,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 360000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7343,6 +9005,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 248000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残6点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 210000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7373,6 +9053,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 257000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残61点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 220000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7403,6 +9101,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 233000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残60点"
+        },
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 200000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "行更新 11/23"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7433,6 +9149,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 4900000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残4点"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 4900000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7463,6 +9197,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 5141000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残2点"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 5000000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7493,6 +9245,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "torecabank",
+          "type": "buy",
+          "price": 2619000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://store.torecabank.com/mail_buy_list",
+          "note": "残2点"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 2600000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "11/30 今日の買取価格"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -7598,6 +9368,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 883800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10 シャワーズVMAX）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -7619,6 +9398,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 851600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10 サンダースVMAX）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -7808,6 +9596,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "morimori",
+          "type": "buy",
+          "price": 847200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
+          "note": "11/30 公式（PSA10 ラティアス&ラティオスGX）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
