@@ -217,7 +217,7 @@ function pushHist(kind, id) {
 /* ---------------- shared parts ---------------- */
 
 function thumb(item, kind, cls) {
-  if (item.image) return `<div class="thumb has-photo ${cls || ''}"><img src="${esc(item.image)}" alt="${esc(item.name || '')}" loading="lazy"></div>`;
+  if (item.image) return `<div class="thumb has-photo is-${kind} ${cls || ''}"><img src="${esc(item.image)}" alt="${esc(item.name || '')}" loading="lazy"></div>`;
   return `<div class="thumb ${cls || ''}" style="background:${gradOf(item.id)}">${kind === 'box' ? '📦' : '🎴'}</div>`;
 }
 
