@@ -126,7 +126,7 @@ function gradOf(seed) {
   return GRADS[h % GRADS.length];
 }
 
-const STORE_COLORS = ['#1f6bff', '#e0453f', '#0e9f6e', '#8b5cf6', '#f59e0b', '#0ea5e9', '#db2777', '#475569', '#16a34a', '#ea580c', '#4f46e5'];
+const STORE_COLORS = ['#e13268', '#e0453f', '#0e9f6e', '#8b5cf6', '#f59e0b', '#0ea5e9', '#db2777', '#475569', '#16a34a', '#ea580c', '#4f46e5'];
 
 /* ---------------- data accessors ---------------- */
 
@@ -333,7 +333,11 @@ function headerHtml() {
   }
   const g = gameObj(state.game) || { label: 'トレカ' };
   return `<div class="hd">
-    <div class="hd-left"></div>
+    <div class="hd-left">
+      <button class="hd-mascot" type="button" data-act="tab" data-tab="home" aria-label="ホームへ">
+        <img src="assets/mascot-96.png" alt="はなちゃん" width="34" height="34">
+      </button>
+    </div>
     <div class="hd-title">${esc(TAB_TITLE[state.tab] || 'ホーム')}</div>
     <div class="hd-right">
       <button class="game-pill" type="button" data-act="game-sheet">
@@ -410,7 +414,7 @@ function homeGapHtml() {
   if (!rows.length) {
     return `<section class="section">
       ${head}
-      <div class="empty">2店舗以上で買取価格がある商品がまだありません。</div>
+      <div class="empty">2店舗以上で買取価格がある商品はまだ見つかっていません〜🍀</div>
     </section>`;
   }
   return `<section class="section">
@@ -447,7 +451,7 @@ function homeGuaranteeHtml() {
   return `<section class="section">
     ${sectionHead('最低保証まとめ', 'verify', 'すべて見る', 'guarantee-page')}
     <div class="panel">${rows}</div>
-    <p class="hint">店が公式に告知している「このレアリティなら最低この金額」だけを掲載。条件外は減額・対象外になります。</p>
+    <p class="hint">お店が公式に告知している「このレアリティなら最低この金額」だけを載せています。条件外は減額・対象外になるので、売る前に店頭で確認してくださいね🌸</p>
   </section>`;
 }
 
@@ -496,7 +500,7 @@ function homeArbHtml() {
   if (!rows.length) {
     return `<section class="section">
       ${sectionHead('サヤ取り候補', 'coin', 'すべて見る', 'shortcut', 'data-mode="arb"')}
-      <div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングル価格はまだ未登録です。<br>検索タブの「BOX」でBOX買取を確認できます。' : 'サヤ取り候補はまだありません。'}</div>
+      <div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングル価格はまだ未登録なんです。<br>検索タブの「BOX」でBOX買取を見てみてくださいね🌸' : 'サヤ取り候補はまだありません〜🌸'}</div>
     </section>`;
   }
   return `<section class="section">
@@ -531,8 +535,63 @@ function homeSellHtml() {
   </section>`;
 }
 
+/* はなちゃんの今日の一言：data.json の実データから毎回組み立てる */
+function todayPicks() {
+  const picks = [];
+  const seen = {};
+  const latest = latestSets()[0];
+  if (latest && latest.boxId) {
+    const b = findItem('box', latest.boxId);
+    const o = b ? bestBuy(b, 'sealed') : null;
+    if (b && o) { picks.push({ item: b, o }); seen[b.id] = true; }
+  }
+  const top = boxesFor(state.game)
+    .map((b) => ({ b, o: bestBuy(b, 'sealed') }))
+    .filter((x) => x.o && !seen[x.b.id])
+    .sort((a, b) => b.o.price - a.o.price)[0];
+  if (top) picks.push({ item: top.b, o: top.o });
+  if (state.game === 'onepiece') picks.sort((a, b) => b.o.price - a.o.price);
+  return picks;
+}
+
+function todayLineHtml() {
+  const picks = todayPicks();
+  if (!picks.length) return '';
+  const latest = latestSets()[0];
+  const storeN = storesFor(state.game).length;
+  const boxN = boxesFor(state.game).length;
+  const upd = md(String((state.data.meta || {}).updatedAt || '').slice(0, 10));
+  const named = picks.map(({ item, o }) => {
+    const s = storeById(o.storeId) || {};
+    return `『${item.name}（${s.short || ''} ${yen(o.price)}）』`;
+  }).join('');
+  const lead = state.game === 'onepiece'
+    ? `ワンピは${named}が高値ですっ✨`
+    : `今日のイチオシは${named}あたりがアツいですよ〜🌸`;
+  const chips = picks.map(({ item, o }) => {
+    const s = storeById(o.storeId) || {};
+    return `<button class="hc-chip" type="button" data-act="detail" data-kind="box" data-id="${esc(item.id)}">
+        <span>${esc(item.name)}</span><span class="cp">${esc(s.short || '')}</span><b>${yen(o.price)}</b>
+      </button>`;
+  }).join('');
+  const more = latest
+    ? `<button class="hc-more" type="button" data-act="set-page" data-key="${esc(latest.code || latest.boxId)}">最新弾「${esc(latest.label)}」をのぞく${icon('chevron')}</button>`
+    : '';
+  return `<div class="hana-card">
+    <img class="hc-mascot" src="assets/mascot-96.png" alt="はなちゃん" width="48" height="48">
+    <div class="hc-body">
+      <div class="hc-title">🌸 はなちゃんの今日の一言</div>
+      <p class="hc-text">${esc(lead)}</p>
+      <div class="hc-chips">${chips}</div>
+      <div class="hc-foot"><span>全${storeN}店舗・${boxN}BOXを比較中（${esc(upd)} 更新）</span></div>
+      ${more}
+    </div>
+  </div>`;
+}
+
 function screenHome() {
-  return `${shortcutsHtml()}
+  return `${todayLineHtml()}
+    ${shortcutsHtml()}
     ${latestSetHtml()}
     ${noticeCardHtml()}
     ${homeGapHtml()}
@@ -630,23 +689,23 @@ function searchResultsHtml() {
     const list = cardsFiltered();
     if (!list.length) {
       return `<div class="empty">${state.game === 'onepiece'
-        ? 'ワンピースのシングル価格はまだ未登録です。<br>「BOX」に切り替えると、主要BOXの買取を比較できます。'
-        : '一致するカードがありません。'}${state.query ? `<br><small>「${esc(state.query)}」</small>` : ''}</div>`;
+        ? 'ワンピースのシングル価格はまだ未登録なんです。<br>「BOX」に切り替えると、主要BOXの買取を比べられますよ🌸'
+        : 'あれっ、見つかりませんでした…！<br>別のキーワードや価格帯で探してみてくださいね🔍'}${state.query ? `<br><small>「${esc(state.query)}」</small>` : ''}</div>`;
     }
     return list.map((c) => listRow('card', c)).join('');
   }
   if (state.mode === 'box') {
     const list = boxesFiltered();
-    if (!list.length) return '<div class="empty">一致するBOXがありません。</div>';
+    if (!list.length) return '<div class="empty">あれっ、BOXが見つかりませんでした…！<br>キーワードを変えてみてくださいね🔍</div>';
     return list.map((b) => listRow('box', b)).join('');
   }
   if (state.mode === 'gap') {
     const rows = gapRows();
-    if (!rows.length) return '<div class="empty">条件に合う商品がありません。</div>';
+    if (!rows.length) return '<div class="empty">この価格帯に合う商品はありませんでした〜。<br>価格帯をゆるめてみてください🌸</div>';
     return rows.map(gapRowHtml).join('');
   }
   const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff >= state.minDiff).sort((a, b) => b.a.diff - a.a.diff);
-  if (!rows.length) return `<div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングルはまだデータがありません。' : '条件に合うサヤ取り候補がありません。'}</div>`;
+  if (!rows.length) return `<div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングルはまだデータがないんです〜' : '条件に合うサヤ取り候補はありませんでした〜🌸'}</div>`;
   return rows.map((x) => arbRow(x.c)).join('');
 }
 
@@ -683,7 +742,7 @@ function screenSearch() {
   return `<div class="searchbar">
       <div class="search-input-wrap">
         ${icon('search', 'mag')}
-        <input class="search-input" id="query" type="search" inputmode="search" autocomplete="off" placeholder="カード名・型番・BOX名で検索" value="${esc(state.query)}" aria-label="検索">
+        <input class="search-input" id="query" type="search" inputmode="search" autocomplete="off" placeholder="どのカード・BOXを調べますか？🔍" value="${esc(state.query)}" aria-label="検索">
         ${state.query ? `<button class="search-clear" type="button" data-act="clear-query" aria-label="クリア">✕</button>` : ''}
       </div>
     </div>
@@ -704,7 +763,7 @@ function screenFavs() {
   const keys = favsNow();
   const items = keys.map((k) => { const { kind, id } = parseKey(k); return { kind, item: findItem(kind, id) }; }).filter((x) => x.item);
   if (!items.length) {
-    return `<div class="empty" style="margin-top:16px">お気に入りはまだありません。<br><br>商品詳細の右上「保存」を押すと、ここにたまります。</div>`;
+    return `<div class="empty" style="margin-top:16px">まだお気に入りがありません🌸<br><br>気になるカードに♡をつけておくと、<br>ここでまとめて見られますよ〜</div>`;
   }
   const rows = items.map(({ kind, item }) => {
     const buy = kind === 'box' ? bestBuy(item, 'sealed') : bestBuy(item);
@@ -713,7 +772,7 @@ function screenFavs() {
       <button class="mini" type="button" data-act="fav" data-kind="${esc(kind)}" data-id="${esc(item.id)}" style="flex:none;margin:0 10px 0 0;padding:8px 10px">解除</button>
     </div>`;
   }).join('');
-  return `<div class="count-line">${items.length}件を保存中</div><div class="panel" style="margin-top:10px">${rows}</div>`;
+  return `<div class="count-line">♡ ${items.length}件を保存中</div><div class="panel" style="margin-top:10px">${rows}</div>`;
 }
 
 /* ---------------- quote (手持ち見積もり) ---------------- */
@@ -783,9 +842,9 @@ function screenQuote() {
   ].join('');
 
   const hero = `<div class="hero">
-    <div class="k">${best ? `いま売るなら ${esc(best.store.name)}` : '手持ちを入れると査定合計が出ます'}</div>
+    <div class="k">${best ? `いま売るなら ${esc(best.store.name)}` : '手持ちを入れると、査定合計を出しますね'}</div>
     <div class="v">${best ? yen(best.total) : '—'}</div>
-    <div class="s">${best ? `${best.units}点・全${list.length}種類` : '下の「追加」からBOX・カードを入れてください'}</div>
+    <div class="s">${best ? `${best.units}点・全${list.length}種類` : '下の「追加」からBOX・カードを入れてくださいね'}</div>
     <div class="row">
       <span>メルカリ手取り ${mUnits ? yen(mTotal) : '—'}</span>
       <span>スニダン ${sUnits ? yen(sTotal) : '—'}</span>
@@ -803,10 +862,11 @@ function screenQuote() {
     </div>`).join('');
 
   return `${hero}
+    ${best ? '<div class="done-note">査定合計が出ました！これで売るお店バッチリですね✨</div>' : ''}
     <section class="section">
       ${sectionHead('手持ちのBOX・カード', 'calc', list.length ? 'すべて消す' : '', 'hold-clear')}
       <div class="panel">
-        ${list.map(holdRow).filter(Boolean).join('') || '<div class="empty">まだ空です。下から追加するか、サンプルを入れて試せます。</div>'}
+        ${list.map(holdRow).filter(Boolean).join('') || '<div class="empty">まだ手持ちが入っていません🌸<br>下の「追加」から入れるか、「サンプルを入れる」で試せますよ</div>'}
         ${list.length ? '' : ''}
         <div class="hold-actions">
           <button class="btn" type="button" data-act="hold-sample">サンプルを入れる</button>
@@ -819,7 +879,7 @@ function screenQuote() {
     </section>
     <section class="section">
       ${sectionHead('店ごとの査定合計', 'building')}
-      <div class="panel">${totals || '<div class="empty">手持ちを入れると、店ごとの合計が出ます。</div>'}</div>
+      <div class="panel">${totals || '<div class="empty">手持ちを入れると、お店ごとの合計が出ますよ🌸</div>'}</div>
       <p class="hint">買取価格が登録されている店だけで計算しています。メルカリは販売手数料10%を引いた概算（送料別）。${esc(state.data.meta.marketNote)}</p>
     </section>`;
 }
@@ -833,7 +893,7 @@ function screenStores() {
       <button class="sr-main" type="button" data-act="store" data-id="${esc(s.id)}">
         <span class="sr-name">${esc(s.name)}</span>
         <span class="sr-meta">${esc(s.areaKey)}・${esc(s.hours)}<br>買取表更新: ${esc(md(s.lastChecked))}</span>
-        <span class="store-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}</span>
+        <span class="store-tags">${(s.methods || []).map((m) => `<span class="tag2 pink">${esc(m)}</span>`).join('')}</span>
         <span class="sr-more">この店の買取一覧 ${icon('chevron', 'chev')}</span>
       </button>
       <div class="sr-links">
@@ -858,7 +918,7 @@ function screenStores() {
     </section>
     <section class="section">
       ${sectionHead('店舗からのお知らせ', 'tag')}
-      <div class="panel">${notices || '<div class="empty">お知らせはありません。</div>'}</div>
+      <div class="panel">${notices || '<div class="empty">お知らせはまだありません〜</div>'}</div>
     </section>
     <section class="section">
       ${sectionHead('このアプリについて', 'gear')}
@@ -934,7 +994,7 @@ function guaranteeBlock(storeId, withHead) {
 
 function screenStorePage() {
   const s = storeById(state.page.id);
-  if (!s) return '<div class="empty">店舗が見つかりません。</div>';
+  if (!s) return '<div class="empty">お店が見つかりませんでした…</div>';
   const kind = state.storeKind;
   const rows = storePageRows(kind);
   const cards = storePageRows('card').length;
@@ -945,13 +1005,13 @@ function screenStorePage() {
     <div class="sh-top">${avatar(s, 46)}
       <div class="sh-main"><div class="sh-name">${esc(s.name)}</div><div class="sh-meta">${esc(s.areaKey)}・${esc(s.hours)}</div></div>
     </div>
-    <div class="sh-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}<span class="tag2 gray">買取表 ${esc(md(s.lastChecked))}更新</span></div>
+    <div class="sh-tags">${(s.methods || []).map((m) => `<span class="tag2 pink">${esc(m)}</span>`).join('')}<span class="tag2 gray">買取表 ${esc(md(s.lastChecked))}更新</span></div>
     ${s.address ? `<div class="sh-line">${esc(s.address)}${s.tel ? `・<a href="tel:${esc(s.tel)}">${esc(s.tel)}</a>` : ''}</div>` : ''}
     ${s.note ? `<div class="sh-note">${esc(s.note)}</div>` : ''}
     <div class="sh-links">
       <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
       <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
-      <a class="mini blue" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
+      <a class="mini pink" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
     </div>
   </div>
   ${guaranteeBlock(s.id)}
@@ -963,7 +1023,7 @@ function screenStorePage() {
     </div>
     ${bandChips}
     <div class="count-line">${rows.length}件・この店の買取が高い順</div>
-    <div class="panel">${rows.length ? rows.map((r) => storeItemRow(kind, r.item, r.o, r.best, r.sp)).join('') : `<div class="empty" style="border-radius:0">この店の${kind === 'box' ? 'BOX' : 'シングル'}買取はまだ登録がありません。</div>`}</div>
+    <div class="panel">${rows.length ? rows.map((r) => storeItemRow(kind, r.item, r.o, r.best, r.sp)).join('') : `<div class="empty" style="border-radius:0">このお店の${kind === 'box' ? 'BOX' : 'シングル'}買取はまだ登録がないみたいです…</div>`}</div>
     <p class="hint">価格は各店の買取表で確認した実データです（保証キャンペーンは最低保証まとめの条件を確認）。</p>
   </section>`;
 }
@@ -1005,16 +1065,16 @@ function screenSetPage() {
     </div>
     ${bandChips}
     <div class="count-line">${total}件・BOX→買取の高い順</div>
-    <div class="panel">${boxHtml}${cardHtml || '<div class="empty" style="border-radius:0">この弾のシングル買取はまだ登録がありません。<br>BOXの買取は上の行から見られます。</div>'}</div>
+    <div class="panel">${boxHtml}${cardHtml || '<div class="empty" style="border-radius:0">この弾のシングル買取はまだ登録がないみたいです…<br>BOXの買取は上の行から見られますよ🌸</div>'}</div>
     <p class="hint">同じ弾のシングルとBOXをまとめて比較できます。行を押すと店舗別の買取ランキングへ。</p>`;
 }
 
 function screenGuaranteePage() {
   const ids = guaranteeStoreIds();
   return `<div class="page-wrap">
-    <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証です。条件外・上限枚数で対象外になることがあり、傷ありの扱いは店ごと（キズ有保証あり／対象外）です。</p>
-    ${ids.length ? ids.map((id) => guaranteeBlock(id, false)).join('') : '<div class="empty">確認できた最低保証はまだありません。</div>'}
-    <p class="hint">掲載は店のX・公式サイトで内容を確認できた店だけです（推測は載せていません）。未掲載の店は店頭でご確認ください。</p>
+    <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証をまとめました。条件外・上限枚数で対象外になることがあり、傷ありの扱いはお店ごと（キズ有保証あり／対象外）です。</p>
+    ${ids.length ? ids.map((id) => guaranteeBlock(id, false)).join('') : '<div class="empty">確認できた最低保証はまだありません〜</div>'}
+    <p class="hint">はなちゃんがお店のX・公式サイトで内容を確認できたお店だけを載せています（推測はなし）。未掲載のお店は店頭で確認してくださいね🌸</p>
   </div>`;
 }
 
@@ -1034,7 +1094,7 @@ function detailOffers(item, kind) {
 function screenDetail() {
   const { kind, id } = state.detail;
   const item = findItem(kind, id);
-  if (!item) return '<div class="empty">商品が見つかりません。</div>';
+  if (!item) return '<div class="empty">商品が見つかりませんでした…</div>';
   pushHist(kind, id);
 
   const isBox = kind === 'box';
@@ -1082,18 +1142,18 @@ function screenDetail() {
           <div class="store-main">
             <div class="store-name">${esc(s.name)}${icon('verify', 'verify')}</div>
             <div class="store-line">${isBox ? (o.cond === 'opened' ? 'シュリンク無し' : '未開封BOX') : 'シングル買取'}・${esc(s.areaKey)}</div>
-            <div class="store-tags">${(s.methods || []).map((mm) => `<span class="tag2 ${mm.indexOf('郵送') >= 0 ? '' : 'blue'}">${esc(mm)}</span>`).join('')}</div>
+            <div class="store-tags">${(s.methods || []).map((mm) => `<span class="tag2 ${mm.indexOf('郵送') >= 0 ? '' : 'pink'}">${esc(mm)}</span>`).join('')}</div>
           </div>
           <div class="store-price"><div class="p">${yen(o.price)}</div><div class="t">${esc(ago(o.asOf))}${o.source === 'sample' ? '・サンプル' : ''}</div></div>
         </div>
         <div class="store-actions">
           <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
           <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
-          <a class="mini blue" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
+          <a class="mini pink" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
         </div>
       </div>`;
     }).join('')
-    : '<div class="empty">条件に合う店舗がありません。フィルタを外してみてください。</div>';
+    : '<div class="empty">条件に合うお店が見つかりませんでした…<br>フィルタを外してみてくださいね🌸</div>';
 
   const sellCards = sellList.map((o) => {
     const s = storeById(o.storeId);
@@ -1123,7 +1183,7 @@ function screenDetail() {
       <p class="hint" style="padding:8px 0 0">ホムラはシュリンク有BOXが原則減額ゼロ対象。シュリ無は状態で減額されます。</p>
     </div>`;
 
-  const sellBlock = isBox ? boxCompare : ((sellCards || arbCard) ? sellCards + arbCard : '<div class="empty">販売価格のデータがありません。</div>');
+  const sellBlock = isBox ? boxCompare : ((sellCards || arbCard) ? sellCards + arbCard : '<div class="empty">この商品の販売価格データはまだないんです〜</div>');
 
   const spread = buySpread(item, isBox ? state.detailCond : undefined);
   const spreadBanner = spread && spread.diff > 0 ? `<div class="gap-banner">
@@ -1153,13 +1213,13 @@ function screenDetail() {
     <div class="actions3">
       <a class="act red" href="${mercariUrl(kw)}" target="_blank" rel="noopener noreferrer">${icon('tag')}メルカリ相場</a>
       <a class="act black" href="${snkrdunkUrl(kw)}" target="_blank" rel="noopener noreferrer">スニダン で検索</a>
-      <button class="act blue" type="button" data-act="detail-quote">${icon('calc')}売るナビ</button>
+      <button class="act pink" type="button" data-act="detail-quote">${icon('calc')}売るナビ</button>
     </div>
     <div class="summary2">${sumLeft}${sumRight}</div>
     ${spreadBanner}
     ${segTabs}
     <div class="filter-row">
-      <button class="fchip" type="button" data-act="detail-mail" aria-pressed="${state.detailMail}"><span class="box" style="${state.detailMail ? 'background:#1f6bff;border-color:#1f6bff;color:#fff' : ''}">${state.detailMail ? '✓' : ''}</span>郵送買取</button>
+      <button class="fchip" type="button" data-act="detail-mail" aria-pressed="${state.detailMail}"><span class="box" style="${state.detailMail ? 'background:var(--pink-fill);border-color:var(--pink-fill);color:#fff' : ''}">${state.detailMail ? '✓' : ''}</span>郵送買取</button>
       <select id="areaSelect" class="fchip" aria-label="エリア" style="appearance:none;padding-right:26px;background-image:none">
         ${AREAS.map((a) => `<option value="${a === 'すべて' ? 'all' : a}" ${state.detailArea === (a === 'すべて' ? 'all' : a) ? 'selected' : ''}>エリア ${a}</option>`).join('')}
       </select>
@@ -1188,7 +1248,7 @@ function closeSheet() {
 }
 
 function gameSheetHtml() {
-  return `<div class="sheet-handle"></div><div class="sheet-title">トレカを切り替え</div>
+  return `<div class="sheet-handle"></div><div class="sheet-title">どのトレカを見ますか？</div>
     ${state.data.games.map((g) => `<button class="sheet-item" type="button" data-act="game-set" data-game="${esc(g.id)}" aria-selected="${state.game === g.id}">
       <span class="gp-ico">${GAME_ICON[g.id] || '🎴'}</span><span>${esc(g.label === 'ポケカ' ? 'ポケモンカード' : 'ワンピースカード')}</span>
       ${state.game === g.id ? `<span class="check">✓</span>` : ''}
@@ -1198,14 +1258,14 @@ function gameSheetHtml() {
 function histSheetHtml() {
   const keys = histNow();
   const rows = keys.map((k) => { const { kind, id } = parseKey(k); return { kind, item: findItem(kind, id) }; }).filter((x) => x.item);
-  return `<div class="sheet-handle"></div><div class="sheet-title">最近見た商品</div>
+  return `<div class="sheet-handle"></div><div class="sheet-title">最近見た商品🎴</div>
     ${rows.length ? rows.map(({ kind, item }) => {
       const b = kind === 'box' ? bestBuy(item, 'sealed') : bestBuy(item);
       return `<button class="history-item" type="button" data-act="detail" data-kind="${esc(kind)}" data-id="${esc(item.id)}">
         <span><span class="h-name">${esc(item.name)}</span><br><span class="h-date">${kind === 'box' ? 'BOX' : esc(item.rarity || 'カード')}</span></span>
         <span class="price">${yen(b ? b.price : null)}</span>
       </button>`;
-    }).join('') : '<div class="empty">まだ履歴がありません。</div>'}`;
+    }).join('') : '<div class="empty">まだ履歴がありません〜</div>'}`;
 }
 
 /* ---------------- render ---------------- */
@@ -1346,8 +1406,8 @@ document.addEventListener('click', (e) => {
       const arr = favsNow();
       const key = itemKey(kind, id);
       const i = arr.indexOf(key);
-      if (i >= 0) { arr.splice(i, 1); toast('お気に入りから外しました'); }
-      else { arr.push(key); toast('お気に入りに保存しました'); }
+      if (i >= 0) { arr.splice(i, 1); toast('お気に入りから外しました〜'); }
+      else { arr.push(key); toast('お気に入りに保存しました♡'); }
       save(LS.favs, state.favs);
       render();
       return;
@@ -1366,7 +1426,7 @@ document.addEventListener('click', (e) => {
       state.detail = null;
       state.tab = 'quote';
       render(true);
-      toast('見積もりに追加しました');
+      toast('見積もりに追加しました✨');
       return;
     }
     case 'mode': state.mode = el.getAttribute('data-mode'); render(true); return;
@@ -1415,28 +1475,28 @@ document.addEventListener('click', (e) => {
       else list.push({ kind, id, qty: 1, cond });
       save(LS.holdings, state.holdings);
       render();
-      toast('追加しました');
+      toast('手持ちに追加しました🌸');
       return;
     }
     case 'hold-sample': {
       state.holdings[state.game] = clone((state.data.demoHoldings || {})[state.game] || []);
       save(LS.holdings, state.holdings);
       render();
-      toast('サンプルを入れました');
+      toast('サンプルを入れてみました〜');
       return;
     }
     case 'hold-clear': {
       state.holdings[state.game] = [];
       save(LS.holdings, state.holdings);
       render();
-      toast('空にしました');
+      toast('手持ちを空にしました');
       return;
     }
     case 'hold-reset': {
       state.holdings[state.game] = clone((state.data.demoHoldings || {})[state.game] || []);
       save(LS.holdings, state.holdings);
       render();
-      toast('手持ちを初期化しました');
+      toast('手持ちを初期化しました🌸');
       return;
     }
     default: return;
@@ -1465,7 +1525,7 @@ async function init() {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     state.data = await res.json();
   } catch (err) {
-    document.getElementById('view').innerHTML = `<div class="empty" style="margin-top:20px">データ（data.json）を読み込めませんでした。<br><br>ローカルで見るときは、このフォルダで<br><b>python3 -m http.server</b><br>を実行してから開いてください。<br><br><small>${esc(err.message)}</small></div>`;
+    document.getElementById('view').innerHTML = `<div class="empty" style="margin-top:20px">あれっ、データ（data.json）を読み込めませんでした…<br><br>ローカルで見るときは、このフォルダで<br><b>python3 -m http.server</b><br>を実行してから開いてくださいね。<br><br><small>${esc(err.message)}</small></div>`;
     return;
   }
   loadPrefs();

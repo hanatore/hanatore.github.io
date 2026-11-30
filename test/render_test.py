@@ -87,7 +87,7 @@ scenarios = [
     ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの最高買取順']),
     ("search/arb", "state.mode='arb'; render();", ['+¥1,020','仕入れ→買取']),
     ("search/query", "state.mode='card'; state.query='ナンジャモ'; render();", ['ナンジャモ','1件']),
-    ("search/empty", "state.query='zzz'; render();", ['一致するカードがありません']),
+    ("search/empty", "state.query='zzz'; render();", ['あれっ、見つかりませんでした']),
     ("favs", "state.tab='favs'; render();", ['お気に入り']),
     ("quote", "state.tab='quote'; render();", ['ハドウシーカー','いま売るなら','店ごとの査定合計']),
     ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','店舗からのお知らせ']),
@@ -124,11 +124,89 @@ scenarios = [
     # 商品詳細の最大差額表示
     ("v2 detail spread box", "state.page=null; state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='all'; render();", [f"店舗差 最大¥{comma(hadou_sp['diff'])}", f"{hadou_sp['stores']}店で比較"]),
     ("v2 detail spread card", "state.detail={kind:'card',id:'kihada-sar'}; render();", [f"店舗差 最大¥{comma(kihada_sp['diff'])}", f"{kihada_sp['stores']}店で比較"]),
-    # ワンピースの価格差（BOXのみ）
+    # ---- v2 onepiece gap ----
     ("v2 onepiece gap", "state.detail=null; state.page=null; state.game='onepiece'; state.mode='gap'; state.band='all'; state.tab='search'; render();", ['価格差の大きい順','神の支配', f"差額 ¥{comma(op18_sp['diff'])} · {op18_sp['stores']}店"]),
 ]
 
-fails = 0
+# ---- はなちゃんの今日の一言（実データから組み立てる） ----
+def best_offer(item, cond='sealed'):
+    ls = [o for o in item['offers'] if o['type'] == 'buy' and (o.get('cond') or 'sealed') == cond]
+    return max(ls, key=lambda o: o['price']) if ls else None
+
+def today_expect(game):
+    latest = data['latestSets'][game][0]
+    lb = next(b for b in data['boxes'] if b['id'] == latest['boxId'])
+    lbo = best_offer(lb)
+    lstore = next(s for s in data['stores'] if s['id'] == lbo['storeId'])
+    boxes = [b for b in data['boxes'] if b['game'] == game and best_offer(b)]
+    top = max(boxes, key=lambda b: best_offer(b)['price'])
+    if top['id'] == lb['id']:
+        boxes = [b for b in boxes if b['id'] != lb['id']]
+        top = max(boxes, key=lambda b: best_offer(b)['price'])
+    tbo = best_offer(top)
+    tstore = next(s for s in data['stores'] if s['id'] == tbo['storeId'])
+    n_stores = len([s for s in data['stores'] if game in s['games']])
+    lead, second = lb, top
+    lead_o, second_o = lbo, tbo
+    if game == 'onepiece' and tbo['price'] > lbo['price']:
+        lead, lead_o, second, second_o = top, tbo, lb, lbo
+    return [
+        'はなちゃんの今日の一言',
+        f"『{lead['name']}（{next(s for s in data['stores'] if s['id'] == lead_o['storeId'])['short']} ¥{comma(lead_o['price'])}）』",
+        f"『{second['name']}（{next(s for s in data['stores'] if s['id'] == second_o['storeId'])['short']} ¥{comma(second_o['price'])}）』",
+        f"全{n_stores}店舗・{len([b for b in data['boxes'] if b['game'] == game])}BOXを比較中",
+        f"最新弾「{latest['label']}」をのぞく",
+    ]
+
+scenarios += [
+    ("hana today pokeca", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.band='all'; render();", today_expect('pokeca')),
+    ("hana today onepiece", "state.tab='home'; state.game='onepiece'; render();", ['ワンピは'] + today_expect('onepiece')),
+    # ヘッダーの小さなはなちゃん
+    ("header mascot", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; render();", ['assets/mascot-96.png', 'hd-mascot']),
+]
+
+# ---- static: アイコン・テーマ色・はなちゃんピンク ----
+html_src = open(f'{BASE}/index.html', encoding='utf-8').read()
+css_src = open(f'{BASE}/styles.css', encoding='utf-8').read()
+static_checks = [
+    ('<link rel="icon" href="favicon.ico"', html_src),
+    ('<link rel="icon" type="image/png" href="favicon.png"', html_src),
+    ('<link rel="apple-touch-icon" href="assets/apple-touch-icon.png"', html_src),
+    ('<meta name="apple-mobile-web-app-title" content="ハナトレ！名古屋">', html_src),
+    ('<meta name="theme-color" content="#fff0f5">', html_src),
+    ('--pink: #ff5c8d', css_src),
+    ('.hana-card', css_src),
+]
+static_fails = 0
+for need, src in static_checks:
+    ok = need in src
+    if not ok:
+        static_fails += 1
+    print(('OK ' if ok else 'NG ') + 'static ' + need[:52])
+for bad in ['#1f6bff', 'var(--blue)']:
+    ok = bad not in css_src
+    if not ok:
+        static_fails += 1
+    print(('OK ' if ok else 'NG ') + f'static no {bad}')
+
+import struct, os
+for path, want in [('assets/icon-512.png', (512, 512)), ('assets/apple-touch-icon.png', (180, 180)), ('assets/mascot-96.png', (96, 96))]:
+    full = f'{BASE}/{path}'
+    with open(full, 'rb') as fh:
+        head = fh.read(24)
+    w, h = struct.unpack('>II', head[16:24])
+    ok = (w, h) == want
+    if not ok:
+        static_fails += 1
+    print(('OK ' if ok else 'NG ') + f'static {path} {w}x{h}')
+with open(f'{BASE}/favicon.ico', 'rb') as fh:
+    ico = fh.read(6)
+ok = ico[:4] == b'\x00\x00\x01\x00' and ico[4] > 0
+if not ok:
+    static_fails += 1
+print(('OK ' if ok else 'NG ') + f'static favicon.ico ({ico[4]} images)')
+
+fails = static_fails
 for name, js, expects in scenarios:
     ctx.eval(js)
     html = ctx.eval("document.getElementById('view').innerHTML + document.getElementById('appHeader').innerHTML + document.getElementById('tabbar').innerHTML + document.getElementById('ctaSlot').innerHTML")
