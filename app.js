@@ -73,7 +73,7 @@ const state = {
   sheet: null
 };
 
-const AREAS = ['すべて', '大須', '上前津', '栄', '名駅', '堀田', '清水', '豊橋', '北名古屋'];
+const AREAS = ['すべて', '大須', '上前津', '栄', '名駅', '堀田', '清水', '豊橋', '北名古屋', '郵送'];
 
 /* ---------------- utils ---------------- */
 
@@ -718,7 +718,7 @@ function screenDetail() {
     </div>`;
 
   const sumRight = `<div class="sum-card">
-      <div class="sum-head"><span class="lbl"><span class="dot"></span>名古屋・大須 最高買取</span><span class="det">詳細${icon('chevron')}</span></div>
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>${bestStore && bestStore.areaKey === '郵送' ? '郵送 最高買取' : '名古屋・大須 最高買取'}</span><span class="det">詳細${icon('chevron')}</span></div>
       <div class="sum-kind">${isBox ? (state.detailCond === 'opened' ? 'シュリンク無し' : '未開封BOX') : '店頭買取'}</div>
       <div class="sum-big">${yen(best ? best.price : null)}</div>
       <div class="sum-note">${bestStore ? `${esc(bestStore.short)}・${storeCount(item)}店舗比較` : '買取価格は未登録'}</div>

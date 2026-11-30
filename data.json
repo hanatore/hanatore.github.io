@@ -1,8 +1,8 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.4.0",
-    "updatedAt": "2026-11-30T12:10:00+09:00",
+    "version": "0.4.1",
+    "updatedAt": "2026-11-30T12:55:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -23,9 +23,20 @@
       "モバイル一番（海峡通信）名古屋大須店 公式買取価格表（2026-11-30 更新）",
       "トレカキャンプ大須 X @Torecacamp_buy ハドウシーカー シングル買取表（2026-11-29 13:18・MUR/SR/SAR/AR全種）",
       "アムタフ名古屋大須 X @AMTAF_SHOP_2 ハドウシーカー シングル買取表画像（2026-11-29 11:54・MUR/SAR/SR/AR）",
-      "プレイズ（お宝創庫グループ）シングル買取価格検索 本部POS価格（2026-11-30 11:52 生成・状態A・ハドウシーカー46種）"
+      "プレイズ（お宝創庫グループ）シングル買取価格検索 本部POS価格（2026-11-30 11:52 生成・状態A・ハドウシーカー46種）",
+      "ラントゥ（Runto）公式HP 買取カート価格 ポケモンカード110件・ONE PIECE27件（2026-11-30 12:40取得）",
+      "ラントゥ公式X @Runto666 11/30 ポケカ買取強化商品ポスト（https://x.com/Runto666/status/2127238862640718190）",
+      "ラントゥ公式X @Runto666 11/30 ONE PIECE買取ポスト（https://x.com/Runto666）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "ラントゥ（Runto）買取",
+        "game": "pokeca",
+        "storeId": "runto",
+        "title": "郵送買取の買取表を11/30更新（神田・西川口店頭／全国郵送）",
+        "body": "ハドウシーカー シュリンク有¥6,500／無¥6,000、30th CELEBRATION 有¥14,500／無¥13,000、151 有¥43,000／無¥38,000。名古屋に店舗はなく、店頭は神田・西川口のみ。ポケカBOX6個以上で着払い可、申込時の価格を翌日午前着まで保証。"
+      },
       {
         "date": "2026-11-29",
         "shop": "トレカキャンプ 大須店",
@@ -475,6 +486,30 @@
       "areaKey": "大須",
       "buybackUrl": "https://www.mobile-ichiban.com/Prod/3/04",
       "xBuy": "kensei0224"
+    },
+    {
+      "id": "runto",
+      "name": "ラントゥ（Runto）買取",
+      "short": "ラントゥ",
+      "area": "郵送（全国）／店頭は神田・西川口",
+      "address": "東京都千代田区神田富山町1-2 TKKビル1F（神田店）／埼玉県戸田市喜沢1-32-10 平野コーポ1F（西川口店）",
+      "hours": "神田店 11:00-19:00（不定休）／西川口店 10:00-18:00（日曜定休）",
+      "tel": "03-5207-2370（神田店）／048-441-9005（西川口店）",
+      "x": "Runto666",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "名古屋に店舗はなく、店頭買取は神田店・西川口店のみ。全国から郵送買取を受け付け（ポケカBOX6個以上・カートン1箱から着払い可、連絡なしの着払いは拒否）。申込時の価格で買取し翌日午前着まで価格保証、入金は到着後3〜5営業日。再シュリンク品は着払い返送。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取",
+        "店頭買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "Runto666",
+      "buybackUrl": "https://runto666.com/item/"
     }
   ],
   "cards": [
@@ -2218,6 +2253,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -2355,6 +2410,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c30th-celebration%e3%80%8d/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥13,500（HP表記は¥13,000）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c30th-celebration%e3%80%8d/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥13,500（HP表記は¥13,000）"
         }
       ]
     },
@@ -2472,6 +2547,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%83%96%e3%83%ac%e3%82%a4/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%83%96%e3%83%ac%e3%82%a4/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -2579,6 +2674,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a7%e3%83%ab/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPではシュリンク有は在庫切れ表示（X 11/30は¥15,000）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 11000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a7%e3%83%ab/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPではシュリンク有は在庫切れ表示（X 11/30は¥15,000）"
         }
       ]
     },
@@ -2677,6 +2792,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac-3/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac-3/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -2785,6 +2920,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 43000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83%e3%83%88/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 38000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83%e3%83%88/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -2883,6 +3038,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 26000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -2982,6 +3157,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-18/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-18/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3090,6 +3285,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-22/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-22/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000"
         }
       ]
     },
@@ -3188,6 +3403,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-21/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-21/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3277,6 +3512,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-20/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-20/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3375,6 +3630,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-19/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-19/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3492,6 +3767,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a0%e3%83%8b%e3%82%ad%e3%82%b9%e3%82%bc/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a0%e3%83%8b%e3%82%ad%e3%82%b9%e3%82%bc/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3609,6 +3904,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%8b%e3%83%b3%e3%82%b8%e3%83%a3%e3%82%b9/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥6,000表記（HPは¥6,500・ペリペリ無¥6,000）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%8b%e3%83%b3%e3%82%b8%e3%83%a3%e3%82%b9/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥6,000表記（HPは¥6,500・ペリペリ無¥6,000）"
         }
       ]
     },
@@ -3726,6 +4041,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%82%a2%e3%83%93%e3%82%b9%e3%82%a2%e3%82%a4-5-21/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%82%a2%e3%83%93%e3%82%b9%e3%82%a2%e3%82%a4-5-21/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3833,6 +4168,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a0%e3%82%a8/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a0%e3%82%a8/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -3950,6 +4305,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%82%b7%e3%83%b3%e3%83%95/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%82%b7%e3%83%b3%e3%83%95/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -4067,6 +4442,26 @@
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
           "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%ef%be%8e%ef%be%9f%ef%bd%b9%ef%be%93%ef%be%9d%ef%bd%b6%ef%bd%b0%ef%be%84%ef%be%9e%ef%bd%b9%ef%be%9e%ef%bd%b0%ef%be%91-%e3%83%8f%e3%82%a4%e3%82%af%e3%83%a9%e3%82%b9%e3%83%91%e3%83%83%e3%82%af%e3%80%8em/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/%ef%be%8e%ef%be%9f%ef%bd%b9%ef%be%93%ef%be%9d%ef%bd%b6%ef%bd%b0%ef%be%84%ef%be%9e%ef%bd%b9%ef%be%9e%ef%bd%b0%ef%be%91-%e3%83%8f%e3%82%a4%e3%82%af%e3%83%a9%e3%82%b9%e3%83%91%e3%83%83%e3%82%af%e3%80%8em/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
         }
       ]
     },
@@ -4149,6 +4544,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2126905285633818638",
           "note": "未開封BOX・規定数で価格変更"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%91%e3%83%83%e3%82%af-%e7%a5%9e%e3%81%ae%e6%94%af%e9%85%8d%e3%80%90op-18%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4201,6 +4606,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-one-piece-heroines-edition%e3%80%90eb-03/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4273,6 +4688,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2125844012557033677",
           "note": "BOX／テープカット"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/ne-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-one-piece-heroines-edition-vol-2%e3%80%90eb-05/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4351,6 +4776,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2126905331003662711",
           "note": "強化買取（未開封BOX）"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%91%e3%83%83%e3%82%af-%e4%b8%96%e7%95%8c%e6%9c%80%e5%bc%b7%e3%81%ae%e6%88%a6%e5%a3%ab/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4403,6 +4838,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e6%b1%ba%e6%88%a6%e3%81%ae%e5%88%bb%e3%80%90op-16%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4455,6 +4900,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-egghead-crisis%e3%80%90eb-04%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4507,6 +4962,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-anime25th-collection%e3%80%90eb-02%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4559,6 +5024,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%a1%e3%83%a2%e3%83%aa%e3%82%a2%e3%83%ab%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e3%80%90eb-01%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4602,6 +5077,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e6%96%b0%e6%99%82%e4%bb%a3%e3%81%ae%e4%b8%bb%e5%bd%b9/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4645,6 +5130,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-romance-dawn-%e3%80%90op-01%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4697,6 +5192,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-the-best%e3%80%90prb-01%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     },
@@ -4749,6 +5254,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "runto",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-the-best-vol-2%e3%80%90prb-02%e3%80%91/",
+          "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
         }
       ]
     }
