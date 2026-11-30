@@ -1135,7 +1135,7 @@ function screenDetail() {
       if (!s) return '';
       const medal = i === 0 ? '🏆 1位' : i === 1 ? '2位' : i === 2 ? '3位' : '';
       const ribbon = medal ? `<span class="ribbon" style="${i === 1 ? 'background:linear-gradient(180deg,#e6e9ef,#c9ced9);color:#3c4350' : i === 2 ? 'background:linear-gradient(180deg,#f0d0b3,#d9a97e);color:#4a2c00' : ''}">${medal}</span>` : '';
-      return `<div class="store-card${i === 0 ? ' top' : ''}">
+      return `<div class="store-card${i === 0 ? ' top' : ''}${medal ? ' has-ribbon' : ''}">
         ${ribbon}
         <div class="store-top">
           ${avatar(s)}
