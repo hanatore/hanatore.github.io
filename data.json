@@ -1,9 +1,9 @@
 {
   "meta": {
-    "app": "東海トレカ買取ナビ",
-    "version": "0.3.0",
-    "updatedAt": "2026-11-30T11:20:57+09:00",
-    "disclaimer": "個人用プロトタイプです。掲載価格はすべて2026-11-27〜30に店舗X・各店サイト・集計サイトで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+    "app": "ハナトレ！名古屋",
+    "version": "0.4.0",
+    "updatedAt": "2026-11-30T12:05:00+09:00",
+    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
       "トレカマスター大須万松寺通店 X @TCG_Master_Osu 買取表（2026-11-28/29）",
@@ -15,9 +15,30 @@
       "メルカリ売り切れ中央値メモ（ハドウシーカー BOX 2026-11-27）",
       "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-11-30 10:58 JST（ポケカBOX18種・ワンピBOX10種、OP-01/OP-05はBOX買取締切）",
       "買取サムライ X @kaitori_samurai 11/29買取表（BOX画像）＋同日18:30ハドウシーカー6,500円への変更投稿",
-      "アムタフ X @AMTAF_SHOP_2 11/29 12時オープン買取表＋14:46の価格変更（ハドウシーカー6,500/アビスアイ6,200/メガブレイブ6,200）"
+      "アムタフ X @AMTAF_SHOP_2 11/29 12時オープン買取表＋14:46の価格変更（ハドウシーカー6,500/アビスアイ6,200/メガブレイブ6,200）",
+      "プレイズ（お宝創庫グループ）買取価格検索 本部POS価格（2026-11-30 11:22 時点・状態A）",
+      "カードショップらいおん X @raion_card ポケカBOX買取価格表（11/8更新・11/29投稿）",
+      "カードショップらいおん X @raion_card OP-18（11/29）・EB-05（11/26）買取投稿",
+      "買取番長 X @KaitoriBancho 11/29 ハドウシーカー・30th CELEBRATION・OP-18・OP-17 買取投稿",
+      "モバイル一番（海峡通信）名古屋大須店 公式買取価格表（2026-11-30 更新）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "海峡通信 名古屋大須店",
+        "title": "公式サイトのポケカBOX買取価格表を毎日更新",
+        "body": "ハドウシーカー¥6,000／30th CELEBRATION¥15,000／151 BOX¥43,300／ブラックボルト¥23,000。日曜定休・現金のみ。",
+        "storeId": "kaikyo",
+        "game": "pokeca"
+      },
+      {
+        "date": "2026-11-29",
+        "shop": "カードショップらいおん",
+        "title": "ポケカBOX買取価格表を公開（11/8更新）",
+        "body": "30th CELEBRATION¥14,000／超電ブレイカー¥25,500／151 BOX¥43,000／ロケット団の栄光¥20,500。シュリンク無は減額。",
+        "storeId": "raion",
+        "game": "pokeca"
+      },
       {
         "date": "2026-11-29",
         "shop": "買取ホムラ",
@@ -299,6 +320,142 @@
       ],
       "areaKey": "大須",
       "xBuy": "AMTAF_SHOP_2"
+    },
+    {
+      "id": "playze_osu",
+      "name": "プレイズ 大須店",
+      "short": "プレイズ大須",
+      "area": "大須",
+      "address": "名古屋市中区大須4-11-5 Z'sビル 2F",
+      "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00（買取は20:00まで・年中無休）",
+      "tel": "052-212-9181",
+      "x": "Playze_osu",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "お宝創庫グループ。2026-07-09オープン。買取価格はグループ本部POS価格をWebで公開（全店共通・状態A）。Xで最新弾の買取表を投稿。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "Playze_osu",
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+    },
+    {
+      "id": "playze_horita",
+      "name": "プレイズ 堀田店",
+      "short": "プレイズ堀田",
+      "area": "堀田",
+      "address": "名古屋市瑞穂区新開町5-16（お宝創庫堀田店 2F）",
+      "hours": "平日 12:00-22:00 / 土日祝 10:00-22:00（買取受付は21:00まで）",
+      "tel": "052-829-0368",
+      "x": "preyz_horita",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "お宝創庫堀田店の2F。対戦スペース64席・駐車場54台（お宝創庫と共用）。買取はグループ本部POS価格（全店共通・状態A）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "堀田",
+      "xBuy": "preyz_horita",
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+    },
+    {
+      "id": "playze_meieki",
+      "name": "プレイズ 名駅店",
+      "short": "プレイズ名駅",
+      "area": "名駅",
+      "address": "名古屋市中村区椿町14-12 セントラルWEST名駅ビル 4F",
+      "hours": "平日 12:00-21:00 / 土日祝 10:00-21:00（買取は20:00まで・年中無休）",
+      "tel": "052-526-0456",
+      "x": "Playze_meieki",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "名古屋駅太閤通口から徒歩3分（1Fすき家が目印）。買取はグループ本部POS価格（全店共通・状態A）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "名駅",
+      "xBuy": "Playze_meieki",
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+    },
+    {
+      "id": "bancho",
+      "name": "買取番長（名古屋トレカ買取）",
+      "short": "買取番長",
+      "area": "清水",
+      "address": "名古屋市北区清水3-17-8 コーポオーサワ 2",
+      "hours": "14:30-20:30（不定休・Xで告知／100万円以上は事前連絡を依頼）",
+      "tel": "",
+      "x": "KaitoriBancho",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "清水",
+      "xBuy": "KaitoriBancho"
+    },
+    {
+      "id": "raion",
+      "name": "カードショップらいおん",
+      "short": "らいおん",
+      "area": "上前津",
+      "address": "名古屋市中区上前津2-4-6 伊正ビル 2F 21号室",
+      "hours": "平日 15:00-21:00 / 土日 13:00-21:00（週ごとにXで告知・BOX20個以上なら時間外買取の相談可）",
+      "tel": "070-1650-2121",
+      "x": "raion_card",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-29",
+      "note": "上前津駅から徒歩3分。ポケカBOX買取価格表をXで公開（11/8更新版）。ワンピはOP-18・EB-05を買取強化。傷あり・ジャンクも買取。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "上前津",
+      "xBuy": "raion_card"
+    },
+    {
+      "id": "kaikyo",
+      "name": "海峡通信（モバイル一番）名古屋大須店",
+      "short": "海峡通信",
+      "area": "大須",
+      "address": "名古屋市中区大須4-1-9 菱水ビル 1F",
+      "hours": "10:00-19:00（日曜定休・現金のみ）",
+      "tel": "052-212-7981",
+      "x": "kensei0224",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "海峡通信株式会社の買取店（社用X @kensei0224）。公式サイトでポケカBOXの買取価格を毎日更新（2026-11-30更新）。トレカは店頭買取のみ。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "buybackUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+      "xBuy": "kensei0224"
     }
   ],
   "cards": [
@@ -334,6 +491,36 @@
           "asOf": "2026-11-28",
           "source": "actual",
           "note": "11/28買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV1a 099/073 SAR"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV1a 099/073 SAR"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV1a 099/073 SAR"
         }
       ]
     },
@@ -369,6 +556,36 @@
           "asOf": "2026-11-28",
           "source": "actual",
           "note": "11/28買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 4000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV4a 350/190 SAR"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 4000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV4a 350/190 SAR"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 4000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV4a 350/190 SAR"
         }
       ]
     },
@@ -404,6 +621,36 @@
           "asOf": "2026-11-28",
           "source": "actual",
           "note": "11/28買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 3500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV2a 206/165 SAR"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 3500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV2a 206/165 SAR"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 3500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SV2a 206/165 SAR"
         }
       ]
     },
@@ -439,6 +686,36 @@
           "asOf": "2026-11-28",
           "source": "actual",
           "note": "11/28買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 234/184 CSR"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 234/184 CSR"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 5000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 234/184 CSR"
         }
       ]
     },
@@ -474,6 +751,36 @@
           "asOf": "2026-11-28",
           "source": "actual",
           "note": "11/28買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 216/184 CSR"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 216/184 CSR"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 2000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／S8b 216/184 CSR"
         }
       ]
     },
@@ -492,7 +799,38 @@
         "snkrdunkAsOf": null,
         "note": ""
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 4500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 097/071 ワイルドフォース"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 4500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 097/071 ワイルドフォース"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 4500,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 097/071 ワイルドフォース"
+        }
+      ]
     },
     {
       "id": "mega-diancie-sar",
@@ -509,7 +847,38 @@
         "snkrdunkAsOf": null,
         "note": ""
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 238/193 MEGAドリームex"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 238/193 MEGAドリームex"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 700,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 238/193 MEGAドリームex"
+        }
+      ]
     },
     {
       "id": "zeiyu-sar",
@@ -526,7 +895,38 @@
         "snkrdunkAsOf": null,
         "note": ""
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 8000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 130/101 変幻の仮面"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 8000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 130/101 変幻の仮面"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 8000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 130/101 変幻の仮面"
+        }
+      ]
     },
     {
       "id": "mega-charizard-x-mur",
@@ -543,7 +943,38 @@
         "snkrdunkAsOf": null,
         "note": ""
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 90000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 116/080 インフェルノX"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 90000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 116/080 インフェルノX"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 90000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 116/080 インフェルノX"
+        }
+      ]
     },
     {
       "id": "mega-charizard-y-mur",
@@ -620,6 +1051,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "note": "トレマス11/29買取表"
+        },
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 60000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/080 インフェルノX"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 60000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/080 インフェルノX"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 60000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/080 インフェルノX"
         }
       ]
     },
@@ -638,7 +1099,38 @@
         "snkrdunkAsOf": null,
         "note": "メルカリ売り切れ中央値（発売日15:30・21件）"
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 30000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 30000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 30000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／MUR 114/078 ハドウシーカー"
+        }
+      ]
     },
     {
       "id": "mega-lucario-sar",
@@ -655,7 +1147,38 @@
         "snkrdunkAsOf": null,
         "note": "メルカリ売り切れ中央値（発売日15:30・57件）"
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "playze_osu",
+          "type": "buy",
+          "price": 6000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_horita",
+          "type": "buy",
+          "price": 6000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+        },
+        {
+          "storeId": "playze_meieki",
+          "type": "buy",
+          "price": 6000,
+          "cond": "A",
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
+          "note": "お宝創庫グループ本部POS価格（状態A・全店共通）／SAR 110/078 ハドウシーカー"
+        }
+      ]
     }
   ],
   "boxes": [
@@ -734,6 +1257,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126960794336383126",
+          "note": "11/29 17:45 規定数到達後に変更（同日14:07時点はシュリ有6,800／無6,200）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126960794336383126",
+          "note": "11/29 17:45 規定数到達後に変更（同日14:07時点はシュリ有6,800／無6,200）"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -821,6 +1374,56 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126906092110454965",
+          "note": "11/29 14:08投稿"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126906092110454965",
+          "note": "11/29 14:08投稿"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -908,6 +1511,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -995,6 +1628,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1073,6 +1726,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15300,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1151,6 +1824,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 43000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 37000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 43300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1229,6 +1932,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 20000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1298,6 +2021,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1376,6 +2129,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21700,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 23000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1454,6 +2237,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 17000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1523,6 +2326,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 18800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1601,6 +2424,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -1688,6 +2531,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1775,6 +2648,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1862,6 +2765,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 4000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -1949,6 +2882,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         }
       ]
     },
@@ -2036,6 +2989,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 3500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -2123,6 +3106,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10200,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 8000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
+          "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
+        },
+        {
+          "storeId": "kaikyo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
+          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         }
       ]
     },
@@ -2175,6 +3188,36 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126897509620728217",
+          "note": "BOX（テープあり）／テープカット"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2126897509620728217",
+          "note": "BOX（テープあり）／テープカット"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126905285633818638",
+          "note": "未開封BOX・規定数で価格変更"
         }
       ]
     },
@@ -2279,6 +3322,26 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7500,
+          "asOf": "2026-11-26",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2125844012557033677",
+          "note": "BOX／テープカット"
+        },
+        {
+          "storeId": "raion",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5000,
+          "asOf": "2026-11-26",
+          "source": "actual",
+          "sourceUrl": "https://x.com/raion_card/status/2125844012557033677",
+          "note": "BOX／テープカット"
         }
       ]
     },
@@ -2347,6 +3410,16 @@
           "asOf": "2026-11-29",
           "source": "actual",
           "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-29",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2126905331003662711",
+          "note": "強化買取（未開封BOX）"
         }
       ]
     },
