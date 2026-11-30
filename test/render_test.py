@@ -165,6 +165,60 @@ scenarios += [
     ("header mascot", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; render();", ['assets/mascot-96.png', 'hd-mascot']),
 ]
 
+# ---- PSA10 ----
+psa_pk = [c for c in data['psaCards'] if c['game'] == 'pokeca']
+psa_op = [c for c in data['psaCards'] if c['game'] == 'onepiece']
+
+def best_psa(item):
+    ps = [o['price'] for o in item['offers'] if o['type'] == 'buy']
+    return max(ps) if ps else None
+
+psa_top = max(psa_pk, key=best_psa)
+psa_mario = next(c for c in psa_pk if c['id'] == 'psa-mario-pikachu-294')
+mario_offers = sorted([o['price'] for o in psa_mario['offers'] if o['type'] == 'buy'])
+MARIO_HI = mario_offers[-1]
+MARIO_LO = mario_offers[0]
+MARIO_DIFF = MARIO_HI - MARIO_LO
+psa_replay = [c for c in psa_pk if any(o['storeId'] == 'replay' for o in c['offers'])]
+psa_shinsoku = [c for c in psa_pk if any(o['storeId'] == 'shinsoku' for o in c['offers'])]
+psa_pdg = [c for c in psa_op if any(o['storeId'] == 'pdg' for o in c['offers'])]
+psa_op_top = max(psa_op, key=best_psa)
+
+scenarios += [
+    # ホームのPSA10ランキング
+    ("psa home pokeca", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.band='all'; render();",
+     ['PSA10 買取ランキング', psa_top['name'], f'¥{comma(best_psa(psa_top))}', 'psa-card']),
+    # 検索PSA10タブ
+    ("psa search tab", "state.tab='search'; state.mode='psa'; state.query=''; render();",
+     ['PSA10', f'{len(psa_pk)}件・PSA10の最高買取順', 'PSA10', psa_top['name']]),
+    ("psa search query", "state.mode='psa'; state.query='リザードン'; render();",
+     ['リザードンVMAX', f'¥{comma(1700000)}']),
+    ("psa search band", "state.mode='psa'; state.query=''; state.band='o5'; render();",
+     ['すべての価格', '5万円〜']),
+    # 店舗ページのPSA10切替
+    ("psa store page replay", "state.page={type:'store',id:'replay'}; state.storeKind='psa'; state.band='all'; state.query=''; render();",
+     ['リプレイ名古屋大須店', f'PSA10 {len(psa_replay)}件', 'この店の買取', max(psa_replay, key=lambda c: max(o['price'] for o in c['offers'] if o['storeId'] == 'replay'))['name']]),
+    ("psa store page shinsoku", "state.page={type:'store',id:'shinsoku'}; state.storeKind='psa'; render();",
+     ['シンソク', f'PSA10 {len(psa_shinsoku)}件', '減額なし']),
+    ("psa store page pdg", "state.page={type:'store',id:'pdg'}; state.storeKind='psa'; state.game='onepiece'; render();",
+     ['PDG', f'PSA10 {len(psa_pdg)}件', 'モンキー・D・ルフィ']),
+    # 商品詳細（PSA10バッジ・店舗差）
+    ("psa detail badge", "state.game='pokeca'; state.page=null; state.detail={kind:'psa',id:'psa-rp-charizard-vmax'}; state.detailTab='buy'; render();",
+     ['PSA10', 'リザードンVMAX', 'PSA10の買取価格です', 'グレード', '名古屋・大須 最高買取']),
+    ("psa detail spread", "state.detail={kind:'psa',id:'psa-mario-pikachu-294'}; render();",
+     ['マリオピカチュウ', 'シンソク', 'リプレイ大須', f'店舗差 最大¥{comma(MARIO_DIFF)}', f'¥{comma(MARIO_HI)}']),
+    ("psa detail onepiece", "state.game='onepiece'; state.detail={kind:'psa',id:'psa-pdg-00'}; render();",
+     ['モンキー・D・ルフィ', 'PDG名駅', f'¥{comma(best_psa(psa_op_top))}', 'PSA10']),
+    # ワンピのホームPSA10
+    ("psa home onepiece", "state.detail=null; state.page=null; state.tab='home'; state.game='onepiece'; render();",
+     ['PSA10 買取ランキング', psa_op_top['name'], f'¥{comma(best_psa(psa_op_top))}']),
+    # 買取番長のPSA保証
+    ("psa guarantee home", "state.game='pokeca'; state.tab='home'; render();",
+     ['最低保証まとめ', '買取番長', '¥4,000']),
+    ("psa guarantee page", "state.page={type:'guarantee'}; state.detail=null; state.tab='home'; render();",
+     ['PSA10 鑑定品（AR・CHRのみ）', 'PSA9 鑑定品（AR・CHRのみ）', '¥2,000']),
+]
+
 # ---- static: アイコン・テーマ色・はなちゃんピンク ----
 html_src = open(f'{BASE}/index.html', encoding='utf-8').read()
 css_src = open(f'{BASE}/styles.css', encoding='utf-8').read()

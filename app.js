@@ -135,9 +135,12 @@ const storeById = (id) => state.data.stores.find((s) => s.id === id);
 const storesFor = (g) => state.data.stores.filter((s) => s.games.includes(g));
 const cardsFor = (g) => state.data.cards.filter((c) => c.game === g);
 const boxesFor = (g) => state.data.boxes.filter((b) => b.game === g);
+const psaFor = (g) => (state.data.psaCards || []).filter((c) => c.game === g);
 
 function findItem(kind, id) {
-  const pool = kind === 'box' ? state.data.boxes : state.data.cards;
+  const pool = kind === 'box' ? state.data.boxes
+    : kind === 'psa' ? (state.data.psaCards || [])
+      : state.data.cards;
   return pool.find((x) => x.id === id) || null;
 }
 const itemKey = (kind, id) => `${kind}:${id}`;
@@ -291,7 +294,7 @@ function pushHist(kind, id) {
 
 function thumb(item, kind, cls) {
   if (item.image) return `<div class="thumb has-photo is-${kind} ${cls || ''}"><img src="${esc(item.image)}" alt="${esc(item.name || '')}" loading="lazy"></div>`;
-  return `<div class="thumb ${cls || ''}" style="background:${gradOf(item.id)}">${kind === 'box' ? '📦' : '🎴'}</div>`;
+  return `<div class="thumb ${cls || ''}" style="background:${gradOf(item.id)}">${kind === 'box' ? '📦' : kind === 'psa' ? '💎' : '🎴'}</div>`;
 }
 
 function avatar(store, size) {
@@ -373,14 +376,16 @@ function sectionHead(title, iconName, moreLabel, moreAct, moreAttr) {
 
 function shortcutsHtml() {
   const items = [
+    { label: 'PSA10', ico: '💎', bg: '#eef4ff', act: 'shortcut', mode: 'psa' },
     { label: 'サヤ取り', ico: '📈', bg: 'var(--red-soft)', act: 'shortcut', mode: 'arb' },
     { label: 'BOX買取', ico: '📦', bg: '#e9f7ee', act: 'shortcut', mode: 'box' },
+    { label: '価格差', ico: '📊', bg: '#fdf3e6', act: 'shortcut', mode: 'gap' },
     { label: '店舗一覧', ico: '🏪', bg: '#fdf3e6', act: 'tab', tab: 'stores' },
     { label: 'お気に入り', ico: '❤️', bg: '#fdeaf3', act: 'tab', tab: 'favs' },
     { label: '見積もり', ico: '🧮', bg: '#eaf2ff', act: 'tab', tab: 'quote' },
     { label: '全カード', ico: '🔍', bg: '#f1ecff', act: 'shortcut', mode: 'card' }
   ];
-  return `<div class="shortcuts" style="grid-template-columns:repeat(6,1fr)">${items.map((it) => `
+  return `<div class="shortcuts" style="grid-template-columns:repeat(4,1fr)">${items.map((it) => `
     <button class="shortcut" type="button" data-act="${it.act}" ${it.mode ? `data-mode="${it.mode}"` : ''} ${it.tab ? `data-tab="${it.tab}"` : ''}>
       <span class="tile" style="background:${it.bg}">${it.ico}</span>
       <span>${it.label}</span>
@@ -589,11 +594,38 @@ function todayLineHtml() {
   </div>`;
 }
 
+function homePsaHtml() {
+  const rows = psaRanking(psaFor(state.game)).filter((c) => bestBuy(c)).slice(0, 8);
+  const head = sectionHead('PSA10 買取ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="psa"');
+  if (!rows.length) {
+    return `<section class="section">
+      ${head}
+      <div class="empty">${state.game === 'onepiece' ? 'ワンピのPSA10買取表はまだないみたいです〜💎' : 'PSA10の買取表はまだ登録がないみたいです〜💎'}</div>
+    </section>`;
+  }
+  return `<section class="section">
+    ${head}
+    <div class="rail">${rows.map((c, i) => {
+    const b = bestBuy(c);
+    const s = storeById(b.storeId) || {};
+    return `<button class="rank-card psa-card" type="button" data-act="detail" data-kind="psa" data-id="${esc(c.id)}">
+        <span class="rank-num">${i + 1}</span>
+        ${thumb(c, 'psa')}
+        <span class="rank-name">${esc(c.name)}</span>
+        <span><span class="price">${yen(b.price)}</span></span>
+        <span class="sub">${esc(s.short || '')}・PSA10</span>
+      </button>`;
+  }).join('')}</div>
+    <p class="hint">PSA10（鑑定品）の買取価格です。ケースのキズ・日焼け・旧ラベルなどで減額・対象外になることがあるので、売る前に各店の最新表で確認してくださいね💎</p>
+  </section>`;
+}
+
 function screenHome() {
   return `${todayLineHtml()}
     ${shortcutsHtml()}
     ${latestSetHtml()}
     ${noticeCardHtml()}
+    ${homePsaHtml()}
     ${homeGapHtml()}
     ${homeRankingHtml()}
     ${homeGuaranteeHtml()}
@@ -626,6 +658,24 @@ function boxesFiltered() {
     });
 }
 
+function psaFiltered() {
+  const q = state.query.trim().toLowerCase();
+  return psaFor(state.game)
+    .filter((c) => !q || [c.name, c.code, c.set, c.note].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); })
+    .sort((a, b) => {
+      const pa = bestBuy(a); const pb = bestBuy(b);
+      return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+    });
+}
+
+function psaRanking(list) {
+  return list.slice().sort((a, b) => {
+    const pa = bestBuy(a); const pb = bestBuy(b);
+    return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+  });
+}
+
 function gapRowHtml({ kind, item, g, p }) {
   const hi = storeById(g.hi.storeId) || {};
   const lo = storeById(g.lo.storeId) || {};
@@ -642,6 +692,8 @@ function gapRowHtml({ kind, item, g, p }) {
 
 function listMeta(kind, item) {
   if (kind === 'box') return ['BOX', `${storeCountCond(item, boxCond())}店舗`].join('・');
+  if (kind === 'psa') return ['PSA10', item.code, storeCount(item) ? `${storeCount(item)}店舗` : '']
+    .filter((v) => v && String(v).trim() && v !== '—').join('・');
   return [item.rarity, item.code]
     .filter((v) => v && String(v).trim() && v !== '—')
     .map((v) => String(v).trim())
@@ -656,12 +708,14 @@ function detailSub(item, isBox) {
 function listRow(kind, item) {
   const buy = kind === 'box' ? bestBuy(item, state.game === 'pokeca' ? state.boxCond : 'sealed') : bestBuy(item);
   const st = buy ? storeById(buy.storeId) : null;
-  const m = marketOf(item);
+  const m = kind === 'psa' ? { m: null } : marketOf(item);
+  const sp = kind === 'psa' ? buySpread(item) : null;
   return `<button class="list-row" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
     ${thumb(item, kind)}
     <span class="list-main">
-      <span class="list-name">${esc(item.name)}</span>
+      <span class="list-name">${kind === 'psa' ? '<span class="psa-badge">PSA10</span>' : ''}${esc(item.name)}</span>
       <span class="list-meta">${listMeta(kind, item)}${m.m ? `・メルカリ ${yen(m.m)}` : ''}</span>
+      ${sp && sp.diff > 0 ? gapPill(sp) : ''}
     </span>
     <span class="list-right"><span class="price">${buy ? yen(buy.price) : '—'}</span><span class="sub">${st ? esc(st.short) : '未登録'}</span></span>
     ${icon('chevron', 'chev')}
@@ -685,6 +739,13 @@ function arbRow(card) {
 }
 
 function searchResultsHtml() {
+  if (state.mode === 'psa') {
+    const list = psaFiltered();
+    if (!list.length) {
+      return `<div class="empty">PSA10の買取価格がまだないみたいです…<br>キーワードや価格帯を変えてみてくださいね💎</div>`;
+    }
+    return list.map((c) => listRow('psa', c)).join('');
+  }
   if (state.mode === 'card') {
     const list = cardsFiltered();
     if (!list.length) {
@@ -712,11 +773,13 @@ function searchResultsHtml() {
 function resultCountText() {
   const n = state.mode === 'card' ? cardsFiltered().length
     : state.mode === 'box' ? boxesFiltered().length
-      : state.mode === 'gap' ? gapRows().length
-        : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
+      : state.mode === 'psa' ? psaFiltered().length
+        : state.mode === 'gap' ? gapRows().length
+          : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
   const order = state.mode === 'arb' ? '仕入れ→買取の差額順'
     : state.mode === 'box' ? 'BOXの最高買取順'
-      : state.mode === 'gap' ? '価格差の大きい順' : '最高買取の高い順';
+      : state.mode === 'psa' ? 'PSA10の最高買取順'
+        : state.mode === 'gap' ? '価格差の大きい順' : '最高買取の高い順';
   return `${n}件・${order}`;
 }
 
@@ -736,19 +799,20 @@ function screenSearch() {
         <button class="chip" type="button" data-act="box-cond" data-cond="sealed" aria-pressed="${state.boxCond === 'sealed'}">シュリンク有</button>
         <button class="chip" type="button" data-act="box-cond" data-cond="opened" aria-pressed="${state.boxCond === 'opened'}">シュリンク無</button>
       </div>` : '';
-  const bandChips = ['card', 'box', 'gap'].includes(state.mode)
+  const bandChips = ['card', 'box', 'psa', 'gap'].includes(state.mode)
     ? `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`
     : '';
   return `<div class="searchbar">
       <div class="search-input-wrap">
         ${icon('search', 'mag')}
-        <input class="search-input" id="query" type="search" inputmode="search" autocomplete="off" placeholder="どのカード・BOXを調べますか？🔍" value="${esc(state.query)}" aria-label="検索">
+        <input class="search-input" id="query" type="search" inputmode="search" autocomplete="off" placeholder="カード・BOX・PSA10を調べる🔍" value="${esc(state.query)}" aria-label="検索">
         ${state.query ? `<button class="search-clear" type="button" data-act="clear-query" aria-label="クリア">✕</button>` : ''}
       </div>
     </div>
-    <div class="seg3 four" role="tablist">
+    <div class="seg3 five" role="tablist">
       <button type="button" role="tab" data-act="mode" data-mode="card" aria-selected="${state.mode === 'card'}">カード</button>
       <button type="button" role="tab" data-act="mode" data-mode="box" aria-selected="${state.mode === 'box'}">BOX</button>
+      <button type="button" role="tab" data-act="mode" data-mode="psa" aria-selected="${state.mode === 'psa'}">PSA10</button>
       <button type="button" role="tab" data-act="mode" data-mode="gap" aria-selected="${state.mode === 'gap'}">価格差</button>
       <button type="button" role="tab" data-act="mode" data-mode="arb" aria-selected="${state.mode === 'arb'}">サヤ取り</button>
     </div>
@@ -941,7 +1005,7 @@ function storeBuyOffer(item, storeId, kind) {
 }
 
 function storePageRows(kind) {
-  const pool = kind === 'box' ? boxesFor(state.game) : cardsFor(state.game);
+  const pool = kind === 'box' ? boxesFor(state.game) : kind === 'psa' ? psaFor(state.game) : cardsFor(state.game);
   return pool.map((item) => ({
     item,
     o: storeBuyOffer(item, state.page.id, kind),
@@ -956,7 +1020,7 @@ function storeItemRow(kind, item, o, best, sp) {
   return `<button class="list-row" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
     ${thumb(item, kind)}
     <span class="list-main">
-      <span class="list-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
+      <span class="list-name">${kind === 'psa' ? '<span class="psa-badge">PSA10</span>' : ''}${esc(item.name)} ${esc(item.rarity || '')}</span>
       <span class="list-meta">${listMeta(kind, item)}${other ? `・他店最高 ${yen(best.price)}（${esc(other.short || '')}）` : '・この店が最高'}</span>
       ${sp && sp.diff > 0 ? gapPill(sp) : ''}
     </span>
@@ -999,6 +1063,7 @@ function screenStorePage() {
   const rows = storePageRows(kind);
   const cards = storePageRows('card').length;
   const boxes = storePageRows('box').length;
+  const psas = storePageRows('psa').length;
   const gCount = guaranteesFor(s.id).length;
   const bandChips = `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
   return `<div class="store-hero">
@@ -1017,13 +1082,14 @@ function screenStorePage() {
   ${guaranteeBlock(s.id)}
   <section class="section">
     ${sectionHead('この店の買取アイテム', 'tag')}
-    <div class="seg2">
+    <div class="seg3">
       <button type="button" data-act="store-kind" data-kind="box" aria-selected="${kind === 'box'}">BOX ${boxes}件</button>
       <button type="button" data-act="store-kind" data-kind="card" aria-selected="${kind === 'card'}">シングル ${cards}件</button>
+      <button type="button" data-act="store-kind" data-kind="psa" aria-selected="${kind === 'psa'}">PSA10 ${psas}件</button>
     </div>
     ${bandChips}
     <div class="count-line">${rows.length}件・この店の買取が高い順</div>
-    <div class="panel">${rows.length ? rows.map((r) => storeItemRow(kind, r.item, r.o, r.best, r.sp)).join('') : `<div class="empty" style="border-radius:0">このお店の${kind === 'box' ? 'BOX' : 'シングル'}買取はまだ登録がないみたいです…</div>`}</div>
+    <div class="panel">${rows.length ? rows.map((r) => storeItemRow(kind, r.item, r.o, r.best, r.sp)).join('') : `<div class="empty" style="border-radius:0">このお店の${kind === 'box' ? 'BOX' : kind === 'psa' ? 'PSA10' : 'シングル'}買取はまだ登録がないみたいです…</div>`}</div>
     <p class="hint">価格は各店の買取表で確認した実データです（保証キャンペーンは最低保証まとめの条件を確認）。</p>
   </section>`;
 }
@@ -1098,6 +1164,7 @@ function screenDetail() {
   pushHist(kind, id);
 
   const isBox = kind === 'box';
+  const isPsa = kind === 'psa';
   const m = marketOf(item);
   const sealed = isBox ? bestBuy(item, 'sealed') : bestBuy(item);
   const opened = isBox ? bestBuy(item, 'opened') : null;
@@ -1105,7 +1172,15 @@ function screenDetail() {
   const bestStore = best ? storeById(best.storeId) : null;
   const kw = searchKeyword(item, kind);
 
-  const sumLeft = `<div class="sum-card">
+  const sumLeft = isPsa
+    ? `<div class="sum-card">
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>グレード</span><span class="det">PSA</span></div>
+      <div class="sum-kind">鑑定品</div>
+      <div class="sum-big">PSA10</div>
+      <div class="sum-note">${item.code ? `型番 ${esc(item.code)}` : '型番なし（画像の絵柄で判別）'}</div>
+      ${item.set ? `<div class="sum-mini">${esc(item.set)}</div>` : ''}
+    </div>`
+    : `<div class="sum-card">
       <div class="sum-head"><span class="lbl"><span class="dot"></span>フリマ相場</span><span class="det">詳細${icon('chevron')}</span></div>
       <div class="sum-kind">${isBox ? '未開封BOX' : 'シングル'}</div>
       <div class="sum-big">${yen(m.m)}</div>
@@ -1115,13 +1190,13 @@ function screenDetail() {
 
   const sumRight = `<div class="sum-card">
       <div class="sum-head"><span class="lbl"><span class="dot"></span>${bestStore && bestStore.areaKey === '郵送' ? '郵送 最高買取' : '名古屋・大須 最高買取'}</span><span class="det">詳細${icon('chevron')}</span></div>
-      <div class="sum-kind">${isBox ? (state.detailCond === 'opened' ? 'シュリンク無し' : '未開封BOX') : '店頭買取'}</div>
+      <div class="sum-kind">${isBox ? (state.detailCond === 'opened' ? 'シュリンク無し' : '未開封BOX') : isPsa ? 'PSA10 買取' : '店頭買取'}</div>
       <div class="sum-big">${yen(best ? best.price : null)}</div>
       <div class="sum-note">${bestStore ? `${esc(bestStore.short)}・${storeCount(item)}店舗比較` : '買取価格は未登録'}</div>
       ${isBox && opened ? `<div class="sum-mini">シュリンク無し ${yen(opened.price)}（${esc((storeById(opened.storeId) || {}).short || '')}）</div>` : ''}
     </div>`;
 
-  const segTabs = `<div class="seg2">
+  const segTabs = isPsa ? '' : `<div class="seg2">
       <button type="button" data-act="detail-tab" data-tab="buy" aria-selected="${state.detailTab === 'buy'}">買取価格</button>
       <button type="button" data-act="detail-tab" data-tab="sell" aria-selected="${state.detailTab === 'sell'}">${isBox ? 'シュリンク比較' : '販売価格・サヤ取り'}</button>
     </div>`;
@@ -1194,7 +1269,7 @@ function screenDetail() {
       </span>
     </div>` : '';
 
-  const rows = state.detailTab === 'buy' ? buyRows : sellBlock;
+  const rows = isPsa ? buyRows : (state.detailTab === 'buy' ? buyRows : sellBlock);
 
   return `<div class="detail-wrap">
     <div class="detail-product">
@@ -1203,11 +1278,11 @@ function screenDetail() {
         <div class="detail-name">${esc(item.name)}</div>
         ${detailSub(item, isBox) ? `<div class="detail-dash">${esc(detailSub(item, isBox))}</div>` : ''}
         <div class="chip-row">
-          <span class="chip2">${isBox ? 'BOX' : 'カード'}</span>
-          ${item.rarity ? `<span class="chip2">${esc(item.rarity)}</span>` : ''}
+          ${isPsa ? '<span class="chip2 psa">PSA10</span>' : `<span class="chip2">${isBox ? 'BOX' : 'カード'}</span>`}
+          ${item.rarity && !isPsa ? `<span class="chip2">${esc(item.rarity)}</span>` : ''}
           ${item.code && item.code !== '—' ? `<span class="chip2">${esc(item.code)}</span>` : ''}
         </div>
-        <div class="fav-count">${storeCount(item)}店舗で買取・${sellOffers(item).length}件の販売価格</div>
+        <div class="fav-count">${storeCount(item)}店舗で買取${isPsa ? '・PSA10鑑定品' : `・${sellOffers(item).length}件の販売価格`}</div>
       </div>
     </div>
     <div class="actions3">
@@ -1217,6 +1292,13 @@ function screenDetail() {
     </div>
     <div class="summary2">${sumLeft}${sumRight}</div>
     ${spreadBanner}
+    ${isPsa ? `<div class="gap-banner psa-note">
+      <span class="gb-ico">💎</span>
+      <span class="gb-main">
+        <span class="gb-big">PSA10の買取価格です</span>
+        <span class="gb-sub">ケース割れ・インクド・日焼け・旧ラベルは減額／返却の対象。状態と在庫で価格が変わります。</span>
+      </span>
+    </div>` : ''}
     ${segTabs}
     <div class="filter-row">
       <button class="fchip" type="button" data-act="detail-mail" aria-pressed="${state.detailMail}"><span class="box" style="${state.detailMail ? 'background:var(--pink-fill);border-color:var(--pink-fill);color:#fff' : ''}">${state.detailMail ? '✓' : ''}</span>郵送買取</button>
@@ -1262,7 +1344,7 @@ function histSheetHtml() {
     ${rows.length ? rows.map(({ kind, item }) => {
       const b = kind === 'box' ? bestBuy(item, 'sealed') : bestBuy(item);
       return `<button class="history-item" type="button" data-act="detail" data-kind="${esc(kind)}" data-id="${esc(item.id)}">
-        <span><span class="h-name">${esc(item.name)}</span><br><span class="h-date">${kind === 'box' ? 'BOX' : esc(item.rarity || 'カード')}</span></span>
+        <span><span class="h-name">${esc(item.name)}</span><br><span class="h-date">${kind === 'box' ? 'BOX' : kind === 'psa' ? 'PSA10' : esc(item.rarity || 'カード')}</span></span>
         <span class="price">${yen(b ? b.price : null)}</span>
       </button>`;
     }).join('') : '<div class="empty">まだ履歴がありません〜</div>'}`;

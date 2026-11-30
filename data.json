@@ -1,11 +1,16 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.5.0",
-    "updatedAt": "2026-11-30T16:05:00+09:00",
-    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+    "version": "0.6.0",
+    "updatedAt": "2026-11-30T16:40:00+09:00",
+    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "シンソク X @shinsoku_price 11/30 減額なしPSA買取情報（ポケカPSA10 サポート表・高額ピカチュウ表／https://x.com/shinsoku_price/status/2127031060366303720）",
+      "PSA専用アカウント @shinsoku_psa（11/30時点でX上404のため、同内容を @shinsoku_price の上記投稿で確認）",
+      "リプレイ名古屋大須店 X @replay_oosu 11/30 PSA10超強化買取表7枚（当日のみ有効・受付13:30〜／https://x.com/replay_oosu/status/2127255354816037142）",
+      "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 11/30 ワンピースPSA10買取表（https://x.com/PDG_nagoya/status/2127249504512758159）",
+      "買取番長 X @KaitoriBancho 11/30 ポケカPSA保証（PSA10 AR/CHR ¥4,000・PSA9 ¥2,000／https://x.com/KaitoriBancho/status/2127267748011253942）",
       "トレカマスター大須万松寺通店 X @TCG_Master_Osu 買取表（2026-11-28/29）",
       "買取EXPO X @kaitoriexpo 11月29日買取価格（2026-11-29）",
       "買取ホムラ 公式サイト ポケカBOX買取表 最終更新 2026-11-29 15:36",
@@ -41,6 +46,22 @@
       "Vault名古屋 X @Vault_Nagoya 店舗・買取案内（プロフィール／https://x.com/Vault_Nagoya、公式HP https://pdg-collectorsshop.com/ 名古屋駅前店、買取状況シート）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "PSA10買取比較",
+        "game": "pokeca",
+        "storeId": "",
+        "title": "PSA10買取比較を追加しました💎",
+        "body": "シンソク・リプレイ大須・PDG名駅の11/30買取表からPSA10の実価格を収録。検索タブの「PSA10」とホームの「PSA10 買取ランキング」で比べられます。同じカードは店舗差も表示します。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "PSA10買取比較",
+        "game": "onepiece",
+        "storeId": "",
+        "title": "ワンピPSA10（PDG名駅）を追加しました💎",
+        "body": "PDG名駅の11/30ワンピPSA10表から上位20枚を収録（モンキー・D・ルフィ ¥2,334,000 ほか）。"
+      },
       {
         "date": "2026-11-30",
         "shop": "買取ひよこ🐣郵送買取店",
@@ -566,7 +587,7 @@
         "onepiece"
       ],
       "lastChecked": "2026-11-30",
-      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。11/30投稿：AR/CHR保証¥180（MEGAシリーズ除く・同一カード30枚まで）、PSA10（AR/CHR）¥4,000／PSA9 ¥2,000。",
+      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。11/30投稿：AR/CHR保証¥180（MEGAシリーズ除く・同一カード30枚まで）、PSA10（AR/CHR）¥4,000保証／PSA9（AR/CHR）¥2,000保証（画像更新日2026.11.16・同一カードお一人5枚まで・状態により減額）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -656,7 +677,7 @@
         "pokeca"
       ],
       "lastChecked": "2026-11-29",
-      "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。ハドウシーカー¥6,800・151¥47,000は11/29 16:06に受付終了。旧裏BOXは別枠の高額買取表（最高¥24,000,000）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。",
+      "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。ハドウシーカー¥6,800・151¥47,000は11/29 16:06に受付終了。旧裏BOXは別枠の高額買取表（最高¥24,000,000）。11/29のPSA表はピカチュウのプロモ約96枚のみで、札に型番がなく同一名の別絵柄が多いためPSA10比較には収録していない（BOXとシングルのみ）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -680,7 +701,7 @@
         "onepiece"
       ],
       "lastChecked": "2026-11-30",
-      "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。",
+      "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。",
       "sourceType": "actual",
       "methods": [
         "郵送買取",
@@ -727,7 +748,7 @@
         "onepiece"
       ],
       "lastChecked": "2026-11-30",
-      "note": "店頭買取。買取受付は当日のX告知どおり（11/30は13:30〜・当日のみ有効）。11/30の買取表はPSA10鑑定品の「超強化買取表」7枚のみで、未開封BOX・未鑑定シングルの価格表は公開されていない。PSA10は1枚から高額買取、状態・相場・在庫で変動、ダメージ大は買取不可。",
+      "note": "店頭買取。買取受付は当日のX告知どおり（11/30は13:30〜・当日のみ有効）。11/30の買取表はPSA10鑑定品の「超強化買取表」7枚のみで、未開封BOX・未鑑定シングルの価格表は公開されていない。PSA10は1枚から高額買取、状態・相場・在庫で変動、ダメージ大は買取不可。11/30のPSA10表70枚のうち、名古屋の店頭で扱う主要50枚（サポート・ブイズVMAX・TAG TEAM・ポンチョピカチュウ・リザードン系）を収録。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -750,7 +771,7 @@
         "onepiece"
       ],
       "lastChecked": "2026-11-30",
-      "note": "PSA鑑定品とシングル中心の買取（旧裏・カードeも買取）。11/30の買取表はPSA10のワンピース表と遊戯王表のみで、ポケカBOX・未鑑定シングルの表はこの日の投稿からは確認できず価格は未収録。買取表に載っていない商品は買取対象外、枚数限定。販売品の全国郵送対応あり（送料別）。",
+      "note": "PSA鑑定品とシングル中心の買取（旧裏・カードeも買取）。11/30はPSA10のワンピース表（50枚）と遊戯王表を公開。ポケカBOX・未鑑定シングルの表はこの日の投稿からは確認できず価格は未収録。ワンピPSA10表は上位20枚（2,334,000〜25,000）を収録。買取表に載っていない商品は買取対象外、枚数限定。販売品の全国郵送対応あり（送料別）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -6762,6 +6783,40 @@
   },
   "guarantees": [
     {
+      "storeId": "bancho",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（AR・CHRのみ）",
+      "amount": 4000,
+      "conditions": [
+        "AR・CHRのPSA10が対象",
+        "同一カードはお一人5枚まで",
+        "状態により減額の場合あり",
+        "画像の更新日は2026.11.16",
+        "規定数集まり次第終了"
+      ],
+      "note": "PSA保証（11/30投稿）",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/KaitoriBancho/status/2127267748011253942"
+    },
+    {
+      "storeId": "bancho",
+      "game": "pokeca",
+      "label": "PSA9 鑑定品（AR・CHRのみ）",
+      "amount": 2000,
+      "conditions": [
+        "AR・CHRのPSA9が対象",
+        "同一カードはお一人5枚まで",
+        "状態により減額の場合あり",
+        "画像の更新日は2026.11.16",
+        "規定数集まり次第終了"
+      ],
+      "note": "PSA保証（11/30投稿）",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/KaitoriBancho/status/2127267748011253942"
+    },
+    {
       "storeId": "sanyodo",
       "game": "pokeca",
       "label": "SAR・SR・UR・HR・CSR",
@@ -6959,6 +7014,1769 @@
       "asOf": "2026-11-17",
       "source": "actual",
       "sourceUrl": "https://x.com/shikatsu_card/status/2122913098994790718"
+    }
+  ],
+  "psaCards": [
+    {
+      "id": "psa-sk-lillie-397",
+      "game": "pokeca",
+      "name": "リーリエ",
+      "code": "#397",
+      "set": "SM PROMO / Extra Battle Day",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-00.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 9100000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-royalmask-085",
+      "game": "pokeca",
+      "name": "ロイヤルマスク",
+      "code": "#085",
+      "set": "SM PROMO / Shining Legends",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-01.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 10000000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-acerola-395",
+      "game": "pokeca",
+      "name": "アセロラ",
+      "code": "#395",
+      "set": "SM PROMO / Extra Battle Day",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-02.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 2790000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-acerola-056",
+      "game": "pokeca",
+      "name": "アセロラ",
+      "code": "#056",
+      "set": "SUN & MOON / S.E.P. Facing a New Trial",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-03.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 1410000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-lillie-119",
+      "game": "pokeca",
+      "name": "リーリエ",
+      "code": "#119",
+      "set": "SUN & MOON / GX Battle Boost",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-04.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 1940000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-guzma-396",
+      "game": "pokeca",
+      "name": "グズマ",
+      "code": "#396",
+      "set": "SM PROMO / Extra Battle Day",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-07.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 310000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-mallow-055",
+      "game": "pokeca",
+      "name": "マオ",
+      "code": "#055",
+      "set": "SUN & MOON / Alolan Moonlight",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-11.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 144000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-lana-118",
+      "game": "pokeca",
+      "name": "スイレン",
+      "code": "#118",
+      "set": "SUN & MOON / GX Battle Boost",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-12.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 185000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-erika-190",
+      "game": "pokeca",
+      "name": "エリカのおもてなし",
+      "code": "#190",
+      "set": "SUN & MOON / Tag Team GX All Stars",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-14.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 158000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-sk-erika-107",
+      "game": "pokeca",
+      "name": "エリカのおもてなし",
+      "code": "#107",
+      "set": "SUN & MOON / Tag Bolt",
+      "grade": "PSA10",
+      "image": "./assets/psa/sk-15.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 47700,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        }
+      ],
+      "note": "札のラベル（セット名・番号）まで照合"
+    },
+    {
+      "id": "psa-lillie-moon",
+      "game": "pokeca",
+      "name": "リーリエ",
+      "code": "#066",
+      "set": "SUN & MOON / Collection Moon",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-02.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 1050000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1150000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-alola-friends",
+      "game": "pokeca",
+      "name": "アローラの仲間たち",
+      "code": "#401",
+      "set": "SM PROMO / Lmt.Ed.Coll. Master Battle Set",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-04.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 510000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 550000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-lusamine-120",
+      "game": "pokeca",
+      "name": "ルザミーネ",
+      "code": "#120",
+      "set": "SUN & MOON / GX Battle Boost",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-06.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 382000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 410000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-lusamine-055",
+      "game": "pokeca",
+      "name": "ルザミーネ",
+      "code": "#055",
+      "set": "SUN & MOON / Ultradimensional Beasts",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-09.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 245000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-lisia-104",
+      "game": "pokeca",
+      "name": "ルチア",
+      "code": "#104",
+      "set": "SUN & MOON / Sky-Splitting Charisma",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-07.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 227000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 240000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-sightseer-192",
+      "game": "pokeca",
+      "name": "かんこうきゃく",
+      "code": "#192",
+      "set": "SUN & MOON / Tag Team GX All Stars",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-08.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 210000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-pikachu-279",
+      "game": "pokeca",
+      "name": "ピカチュウ（20th Anniversary）",
+      "code": "#279",
+      "set": "XY PROMO / 20th Anniversary Festa",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-00.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 4600000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 4000000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-mario-pikachu-294",
+      "game": "pokeca",
+      "name": "マリオピカチュウ",
+      "code": "#294",
+      "set": "XY PROMO / Mario Pikachu Special Box",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-01.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 4810000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 5100000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-luigi-pikachu-296",
+      "game": "pokeca",
+      "name": "ルイージピカチュウ",
+      "code": "#296",
+      "set": "XY PROMO / Luigi Pikachu Special Box",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-02.jpg",
+      "offers": [
+        {
+          "storeId": "shinsoku",
+          "type": "buy",
+          "price": 2540000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/shinsoku_price/status/2127031060366303720",
+          "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
+        },
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2720000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
+    },
+    {
+      "id": "psa-rp-lillie-a",
+      "game": "pokeca",
+      "name": "リーリエ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-00.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2150000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-acerola",
+      "game": "pokeca",
+      "name": "アセロラ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-01.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1530000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-occultmania",
+      "game": "pokeca",
+      "name": "オカルトマニア",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-03.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 670000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-sana",
+      "game": "pokeca",
+      "name": "サナ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp1-05.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 400000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-vaporeon",
+      "game": "pokeca",
+      "name": "シャワーズVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-00.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 970000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-jolteon",
+      "game": "pokeca",
+      "name": "サンダースVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-01.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 950000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-flareon",
+      "game": "pokeca",
+      "name": "ブースターVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-02.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 720000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-rayquaza-vmax",
+      "game": "pokeca",
+      "name": "レックウザVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-03.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 920000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-umbreon-vmax",
+      "game": "pokeca",
+      "name": "ブラッキーVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-04.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 710000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-gengar-vmax",
+      "game": "pokeca",
+      "name": "ゲンガーVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-05.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 354000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-sylveon-vmax",
+      "game": "pokeca",
+      "name": "ニンフィアVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-06.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 183000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-glaceon",
+      "game": "pokeca",
+      "name": "グレイシアVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-07.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 113000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-leafeon",
+      "game": "pokeca",
+      "name": "リーフィアVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-08.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 95000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-espeon",
+      "game": "pokeca",
+      "name": "エーフィVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp2-09.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 55000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-latias",
+      "game": "pokeca",
+      "name": "ラティアス&ラティオスGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-00.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 930000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-pikachu-zekrom-a",
+      "game": "pokeca",
+      "name": "ピカチュウ&ゼクロムGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-01.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 650000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-gengar-mimikyu",
+      "game": "pokeca",
+      "name": "ゲンガー&ミミッキュGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-02.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 505000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mewtwo-mew",
+      "game": "pokeca",
+      "name": "ミュウツー&ミュウGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-03.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 415000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-pikachu-zekrom-b",
+      "game": "pokeca",
+      "name": "ピカチュウ&ゼクロムGX（レインボー）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-04.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 475000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-reshiram-charizard",
+      "game": "pokeca",
+      "name": "レシラム&リザードンGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-05.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 280000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-umbreon-darkrai",
+      "game": "pokeca",
+      "name": "ブラッキー&ダークライGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-06.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 255000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-gardevoir-sylveon",
+      "game": "pokeca",
+      "name": "サーナイト&ニンフィアGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-07.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-magikarp-wailord",
+      "game": "pokeca",
+      "name": "コイキング&ホエルオーGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-08.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 305000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-arceus-trio",
+      "game": "pokeca",
+      "name": "アルセウス&ディアルガ&パルキアGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp3-09.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 190000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-poncho-greninja",
+      "game": "pokeca",
+      "name": "ポンチョを着たピカチュウ（ゲッコウガ）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-03.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 3270000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-poncho-charizard",
+      "game": "pokeca",
+      "name": "ポンチョを着たピカチュウ（リザードン）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-04.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2610000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-poncho-tyranitar",
+      "game": "pokeca",
+      "name": "ポンチョを着たピカチュウ（バンギラス）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-05.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2580000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-poncho-rayquaza",
+      "game": "pokeca",
+      "name": "ポンチョを着たピカチュウ（レックウザ）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-06.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2280000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-poncho-magikarp",
+      "game": "pokeca",
+      "name": "コイキングのポンチョを着たピカチュウ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-07.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1950000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-gyarados-pikachu",
+      "game": "pokeca",
+      "name": "ギャラドスごっこピカチュウ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-08.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1920000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-skull-pikachu",
+      "game": "pokeca",
+      "name": "スカル団ごっこピカチュウ",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp4-09.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 2200000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-charizard-vmax",
+      "game": "pokeca",
+      "name": "リザードンVMAX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-00.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1700000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-charizard-v",
+      "game": "pokeca",
+      "name": "リザードンV",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-01.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1030000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-charizard-gx",
+      "game": "pokeca",
+      "name": "リザードンGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-02.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 910000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mewtwo-gx-a",
+      "game": "pokeca",
+      "name": "ミュウツーGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-03.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 620000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mewtwo-gx-b",
+      "game": "pokeca",
+      "name": "ミュウツーGX（別絵柄）",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-04.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 440000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-gengar-gx",
+      "game": "pokeca",
+      "name": "ゲンガーGX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-05.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 1250000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mega-charizard",
+      "game": "pokeca",
+      "name": "メガリザードンEX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-06.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 850000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mega-lucario",
+      "game": "pokeca",
+      "name": "メガルカリオEX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-07.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 326000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mega-gardevoir",
+      "game": "pokeca",
+      "name": "メガサーナイトEX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-08.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 115000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-rp-mega-venusaur",
+      "game": "pokeca",
+      "name": "メガフシギバナEX",
+      "code": "",
+      "set": "リプレイ大須 PSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/rp5-09.jpg",
+      "offers": [
+        {
+          "storeId": "replay",
+          "type": "buy",
+          "price": 103000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
+          "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-00",
+      "game": "onepiece",
+      "name": "モンキー・D・ルフィ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-00.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 2334000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-01",
+      "game": "onepiece",
+      "name": "ポートガス・D・エース",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-01.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 877000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-02",
+      "game": "onepiece",
+      "name": "マーシャル・D・ティーチ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-02.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 271000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-03",
+      "game": "onepiece",
+      "name": "しらほし",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-03.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 261000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-04",
+      "game": "onepiece",
+      "name": "ボア・ハンコック",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-04.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 248000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-05",
+      "game": "onepiece",
+      "name": "ウソップ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-05.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 213000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-06",
+      "game": "onepiece",
+      "name": "シャーロット・プリン",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-06.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 212000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-07",
+      "game": "onepiece",
+      "name": "ボルサリーノ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-07.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 194000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-08",
+      "game": "onepiece",
+      "name": "ジュラキュール・ミホーク",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-08.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 164000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-09",
+      "game": "onepiece",
+      "name": "トラファルガー・ロー",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-09.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 121000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-10",
+      "game": "onepiece",
+      "name": "モンキー・D・ルフィ（別絵柄）",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-10.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 120000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-11",
+      "game": "onepiece",
+      "name": "コビー",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-11.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 87000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-12",
+      "game": "onepiece",
+      "name": "シャーロット・プリン（別絵柄）",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-12.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 73000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-13",
+      "game": "onepiece",
+      "name": "Sanji",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-13.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 57000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-14",
+      "game": "onepiece",
+      "name": "ロロノア・ゾロ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-14.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 46000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-15",
+      "game": "onepiece",
+      "name": "ナミ",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-15.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 40000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-16",
+      "game": "onepiece",
+      "name": "シャーロット・リンリン",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-16.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 34000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-17",
+      "game": "onepiece",
+      "name": "コビー（別絵柄）",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-17.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 32000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-18",
+      "game": "onepiece",
+      "name": "ジュエリー・ボニー",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-18.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 26000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-pdg-19",
+      "game": "onepiece",
+      "name": "ポートガス・D・エース（別絵柄）",
+      "code": "",
+      "set": "PDG名駅 ワンピPSA10表（型番記載なし）",
+      "grade": "PSA10",
+      "image": "./assets/psa/pdg-19.jpg",
+      "offers": [
+        {
+          "storeId": "pdg",
+          "type": "buy",
+          "price": 25000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/PDG_nagoya/status/2127249504512758159",
+          "note": "PDG名駅 11/30 ワンピPSA10買取表"
+        }
+      ],
+      "note": "札の印刷名で照合（表に型番なし）"
     }
   ]
 }
