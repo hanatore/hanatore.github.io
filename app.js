@@ -217,7 +217,7 @@ function pushHist(kind, id) {
 /* ---------------- shared parts ---------------- */
 
 function thumb(item, kind, cls) {
-  if (item.image) return `<div class="thumb ${cls || ''}"><img src="${esc(item.image)}" alt=""></div>`;
+  if (item.image) return `<div class="thumb has-photo ${cls || ''}"><img src="${esc(item.image)}" alt="${esc(item.name || '')}" loading="lazy"></div>`;
   return `<div class="thumb ${cls || ''}" style="background:${gradOf(item.id)}">${kind === 'box' ? '📦' : '🎴'}</div>`;
 }
 
@@ -293,7 +293,7 @@ function shortcutsHtml() {
 }
 
 function noticeCardHtml() {
-  const notices = (state.data.meta.notices || []);
+  const notices = (state.data.meta.notices || []).filter((x) => !x.game || x.game === state.game);
   if (!notices.length) return '';
   const n = notices[0];
   return `<div class="notice-card">
@@ -403,6 +403,19 @@ function boxesFiltered() {
     });
 }
 
+function listMeta(kind, item) {
+  if (kind === 'box') return ['BOX', `${storeCount(item)}店舗`].join('・');
+  return [item.rarity, item.code]
+    .filter((v) => v && String(v).trim() && v !== '—')
+    .map((v) => String(v).trim())
+    .join('・');
+}
+
+function detailSub(item, isBox) {
+  if (isBox) return item.release ? `${String(item.release).replace(/-/g, '/')} 発売` : '';
+  return item.set || '';
+}
+
 function listRow(kind, item) {
   const buy = kind === 'box' ? bestBuy(item, state.game === 'pokeca' ? state.boxCond : 'sealed') : bestBuy(item);
   const st = buy ? storeById(buy.storeId) : null;
@@ -411,7 +424,7 @@ function listRow(kind, item) {
     ${thumb(item, kind)}
     <span class="list-main">
       <span class="list-name">${esc(item.name)}</span>
-      <span class="list-meta">${kind === 'box' ? `BOX・${storeCount(item)}店舗` : `${esc(item.rarity || '')}・${esc(item.code)}`}${m.m ? `・メルカリ ${yen(m.m)}` : ''}</span>
+      <span class="list-meta">${listMeta(kind, item)}${m.m ? `・メルカリ ${yen(m.m)}` : ''}</span>
     </span>
     <span class="list-right"><span class="price">${buy ? yen(buy.price) : '—'}</span><span class="sub">${st ? esc(st.short) : '未登録'}</span></span>
     ${icon('chevron', 'chev')}
@@ -782,7 +795,7 @@ function screenDetail() {
       ${thumb(item, kind)}
       <div class="detail-info">
         <div class="detail-name">${esc(item.name)}</div>
-        <div class="detail-dash">—</div>
+        ${detailSub(item, isBox) ? `<div class="detail-dash">${esc(detailSub(item, isBox))}</div>` : ''}
         <div class="chip-row">
           <span class="chip2">${isBox ? 'BOX' : 'カード'}</span>
           ${item.rarity ? `<span class="chip2">${esc(item.rarity)}</span>` : ''}
