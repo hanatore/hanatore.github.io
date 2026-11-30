@@ -166,6 +166,7 @@ const snkrdunkUrl = (kw) => `https://snkrdunk.com/search?keywords=${encodeURICom
 
 function xBuyUrl(storeId) {
   const s = storeById(storeId);
+  if (s && s.buybackUrl) return s.buybackUrl;
   const word = (gameObj(state.game) || {}).searchWord || 'トレカ';
   const q = `from:${s ? s.x : ''} 買取 ${word}`;
   return `https://x.com/search?q=${encodeURIComponent(q)}&f=live`;
