@@ -2,7 +2,7 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.5.0",
-    "updatedAt": "2026-11-30T15:25:00+09:00",
+    "updatedAt": "2026-11-30T16:05:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -34,9 +34,53 @@
       "三洋堂トレカ館 大須店 X @sanyodoTCG_osu ポケカ買取保証（2026-11-30 12:28・SAR/SR/UR/HR/CSR ¥250・AR/CHR ¥100・RR ¥20）",
       "宝島 師勝店 X @shikatsu_card 固定ポストのポケカ買取保証表（2026-11-17更新）",
       "AMTAF 名古屋店 X @AMTAF_SHOP_2 ハドウシーカーAR 300円買取保証（2026-11-29 11:54）",
-      "買取番長 X @KaitoriBancho 11/30買取表（ポケカ画像3枚・ワンピ画像3枚・30th CELEBRATION・OP-17強化買取、https://x.com/KaitoriBancho/status/2127268945325588777）"
+      "買取番長 X @KaitoriBancho 11/30買取表（ポケカ画像3枚・ワンピ画像3枚・30th CELEBRATION・OP-17強化買取、https://x.com/KaitoriBancho/status/2127268945325588777）",
+      "買取ひよこ🐣郵送買取店 X @kaitorihiyoko 11/30買取価格表（ポケカBOX29種＋パック＋シングル／ワンピBOX13種／ドラゴンボール・その他カード、https://x.com/kaitorihiyoko/status/2127257919360217481）と同日の価格更新（ハドウシーカー 6,600／5,900・パック120：https://x.com/kaitorihiyoko/status/2127284850701033859、30th パック320：https://x.com/kaitorihiyoko/status/2127292222618189970）",
+      "トレカ専門店 リプレイ名古屋大須店 X @replay_oosu 11/30 PSA10超強化買取表7枚（当日のみ有効・https://x.com/replay_oosu/status/2127255354816037142）",
+      "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 11/30 ワンピースPSA10買取表・遊戯王買取表（https://x.com/PDG_nagoya/status/2127249504512758159）",
+      "Vault名古屋 X @Vault_Nagoya 店舗・買取案内（プロフィール／https://x.com/Vault_Nagoya、公式HP https://pdg-collectorsshop.com/ 名古屋駅前店、買取状況シート）"
     ],
     "notices": [
+      {
+        "date": "2026-11-30",
+        "shop": "買取ひよこ🐣郵送買取店",
+        "storeId": "hiyoko",
+        "game": "pokeca",
+        "title": "郵送買取の買取ひよこを追加（11/30表：ハドウシーカー6,600／5,900・151が39,800）",
+        "body": "ハドウシーカー シュリ有¥6,600・無¥5,900（15:13に表の6,800／6,000から値下げ・パック120円）、30th CELEBRATION ¥15,200／¥14,300（パック320円）、151 ¥39,800、超電ブレイカー ¥25,800、ブラックボルト ¥21,000、ホワイトフレア ¥20,200、ロケット団の栄光 ¥20,000、熱風のアリーナ ¥17,500、テラスタルフェスex ¥15,500、楽園ドラゴーナ ¥14,700、インフェルノX ¥14,000、メガドリームex ¥10,000、ムニキスゼロ ¥7,000、ニンジャスピナー ¥6,800、メガブレイブ ¥6,600、アビスアイ ¥6,300、メガシンフォニア ¥6,200、ストームエメラルダ ¥5,800。パック買取は各10パックから、LINE予約→到着翌日から3営業日以内に振込。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "買取ひよこ🐣郵送買取店",
+        "storeId": "hiyoko",
+        "game": "onepiece",
+        "title": "郵送買取の買取ひよこを追加（11/30表：OP-05 40,000／OP-01 32,000／EB-02 27,000）",
+        "body": "OP-05 新時代の主役¥40,000、OP-01 ロマンスドーン¥32,000、EB-02 Anime 25th¥27,000、EB-01 ¥20,000、PRB-01 ¥20,000、OP-16 決戦の刻¥7,400、OP-14 ¥7,300、OP-15 ¥7,200、OP-18 神の支配¥6,000、OP-17 ¥5,600、EB-05 ¥6,500、EB-03 ¥10,300、EB-04 ¥14,300、PRB-02 ¥9,300、HEROINES PRECIOUS BOX¥13,200。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "トレカ専門店 リプレイ名古屋大須店",
+        "storeId": "replay",
+        "game": "pokeca",
+        "title": "リプレイ名古屋大須店を追加（大須・店頭買取／11/30はPSA10買取表のみ）",
+        "body": "名古屋市中区大須3-30-1 中日大須ビル2F、12:00-20:00・不定休、TEL 052-228-3665。11/30の買取表はPSA10鑑定品の「超強化買取表」7枚（当日のみ有効・買取受付13:30〜）で、未開封BOX・未鑑定シングルの価格表は出ていないため価格は未収録。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "PDG Collector's Shop 名古屋駅前店",
+        "storeId": "pdg",
+        "game": "pokeca",
+        "title": "PDG名古屋駅前店を追加（名駅・PSA/旧裏の買取／未開封BOX表は確認できず）",
+        "body": "名古屋市中村区椿町14-12 セントラルWEST名駅ビル5F、13:00-20:00（買取受付19:30まで）・月曜は15:00開店。PSA鑑定品と旧裏・カードeなどのシングル買取が中心。11/30はワンピースPSA10表と遊戯王表のみで、ポケカBOX・未鑑定シングルの表は確認できず価格は未収録。買取表に載っていない商品は買取対象外、枚数限定。"
+      },
+      {
+        "date": "2026-11-30",
+        "shop": "Vault名古屋",
+        "storeId": "vault",
+        "game": "pokeca",
+        "title": "Vault名古屋を追加（大須・PSA買取／全国郵送買取・即日現金）",
+        "body": "名古屋市中区大須3-11-29 ハユネ山田2F、13:00-20:00（受付19:30まで）。PSA鑑定品の買取が中心でGoldin公式パートナー。全国郵送買取はLINE（lin.ee/MyGvEhM）で申込。XはPSA10の入荷情報が中心で価格表の画像はなく、公開の「買取状況」シートは査定ステータスのため価格は未収録。"
+      },
       {
         "date": "2026-11-30",
         "shop": "買取番長",
@@ -645,6 +689,99 @@
       "areaKey": "郵送",
       "xBuy": "shinsoku_price",
       "buybackUrl": "https://shinsoku-tcg.com/yuso-kaitori"
+    },
+    {
+      "id": "hiyoko",
+      "name": "買取ひよこ🐣（郵送買取専門店）",
+      "short": "買取ひよこ",
+      "area": "郵送（全国）／実店舗なし",
+      "address": "郵送先は公式LINEの予約時に案内（店舗なし）",
+      "hours": "公式LINEで24時間受付（発送は予約番号の返信後）",
+      "tel": "",
+      "x": "kaitorihiyoko",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "郵送買取専門（店頭なし・全国対応）。公式LINEで「予約」と商品名・数量・価格を送り、予約番号の返信後に発送する方式。商品到着の翌日から3営業日以内に振込（平均1.2日実績）。パック買取は各10パックから。11/30の表はポケカBOX29種＋ワンピBOX13種を掲載し、BOXはシュリンク有／無の2価格、または単一価格。",
+      "sourceType": "actual",
+      "methods": [
+        "郵送買取"
+      ],
+      "areaKey": "郵送",
+      "xBuy": "kaitorihiyoko",
+      "buybackUrl": "https://lin.ee/LlLFcrD"
+    },
+    {
+      "id": "replay",
+      "name": "トレカ専門店 リプレイ名古屋大須店",
+      "short": "リプレイ大須",
+      "area": "大須",
+      "address": "名古屋市中区大須3-30-1 中日大須ビル 2F",
+      "hours": "12:00-20:00（不定休）",
+      "tel": "052-228-3665",
+      "x": "replay_oosu",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "店頭買取。買取受付は当日のX告知どおり（11/30は13:30〜・当日のみ有効）。11/30の買取表はPSA10鑑定品の「超強化買取表」7枚のみで、未開封BOX・未鑑定シングルの価格表は公開されていない。PSA10は1枚から高額買取、状態・相場・在庫で変動、ダメージ大は買取不可。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "replay_oosu",
+      "buybackUrl": "https://replay052.base.shop/"
+    },
+    {
+      "id": "pdg",
+      "name": "PDG Collector's Shop 名古屋駅前店",
+      "short": "PDG名駅",
+      "area": "名駅（名古屋駅 徒歩3分）",
+      "address": "名古屋市中村区椿町14-12 セントラルWEST名駅ビル 5F",
+      "hours": "13:00-20:00（買取受付19:30まで）／月曜は15:00開店",
+      "tel": "",
+      "x": "PDG_nagoya",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "PSA鑑定品とシングル中心の買取（旧裏・カードeも買取）。11/30の買取表はPSA10のワンピース表と遊戯王表のみで、ポケカBOX・未鑑定シングルの表はこの日の投稿からは確認できず価格は未収録。買取表に載っていない商品は買取対象外、枚数限定。販売品の全国郵送対応あり（送料別）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "名駅",
+      "xBuy": "PDG_nagoya",
+      "buybackUrl": "https://pdg-collectorsshop.com/"
+    },
+    {
+      "id": "vault",
+      "name": "Vault名古屋（PSA買取・Goldin公式パートナー）",
+      "short": "Vault名古屋",
+      "area": "大須",
+      "address": "名古屋市中区大須3-11-29 ハユネ山田 2F",
+      "hours": "13:00-20:00（受付19:30まで）",
+      "tel": "",
+      "x": "Vault_Nagoya",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-11-30",
+      "note": "PSA鑑定品の買取が中心（Goldin公式パートナー）。高価買取・即日現金対応、全国郵送買取あり（LINEで申込）。XはPSA10の入荷・販売情報が中心で価格表の画像投稿はなく、プロフィールの「最新買取状況」は買取番号ごとの査定ステータス表のため価格は未収録。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "Vault_Nagoya",
+      "buybackUrl": "https://lin.ee/MyGvEhM"
     }
   ],
   "cards": [
@@ -2437,6 +2574,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（11/29 17:45の¥6,500／¥6,000を据え置き）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127284850701033859",
+          "note": "15:13の価格更新（表画像は6,800／6,000）／パック120円"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5900,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127284850701033859",
+          "note": "15:13の価格更新（表画像は6,800／6,000）／パック120円"
         }
       ]
     },
@@ -2614,6 +2771,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127269132844580944",
           "note": "11/30 14:10投稿（前日はシュリ有¥15,500／無¥14,500）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック280円→15:42に320円へ更新"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック280円→15:42に320円へ更新"
         }
       ]
     },
@@ -2781,6 +2958,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）・シュリンク無は買取不可（表で×）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック80円"
         }
       ]
     },
@@ -2939,6 +3126,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック150円"
         }
       ]
     },
@@ -3088,6 +3285,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック680円"
         }
       ]
     },
@@ -3236,6 +3443,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 39800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック1,500円"
         }
       ]
     },
@@ -3394,6 +3611,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 25800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック310円"
         }
       ]
     },
@@ -3553,6 +3780,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14700,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック200円"
         }
       ]
     },
@@ -3721,6 +3958,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック410円"
         }
       ]
     },
@@ -3879,6 +4126,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック370円"
         }
       ]
     },
@@ -4028,6 +4285,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック200円"
         }
       ]
     },
@@ -4186,6 +4453,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック280円"
         }
       ]
     },
@@ -4363,6 +4640,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック100円"
         }
       ]
     },
@@ -4540,6 +4827,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック90円"
         }
       ]
     },
@@ -4717,6 +5014,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック80円"
         }
       ]
     },
@@ -4884,6 +5191,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格（シュリンク有無の区別なし）／パック70円"
         }
       ]
     },
@@ -5051,6 +5368,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）・シュリンク無は買取不可（表で×）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック90円"
         }
       ]
     },
@@ -5228,6 +5555,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268945325588777",
           "note": "11/30 14:10 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "表記は単一価格／パック550円"
         }
       ]
     },
@@ -5330,6 +5667,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（前日¥6,500から-¥100・カートン¥78,000）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック70円"
         }
       ]
     },
@@ -5412,6 +5759,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥124,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック90円"
         }
       ]
     },
@@ -5505,6 +5862,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥85,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック60円"
         }
       ]
     },
@@ -5522,7 +5889,18 @@
         "snkrdunkAsOf": "2026-11-29",
         "note": "tcg-chusen BOX相場（11/29）"
       },
-      "offers": []
+      "offers": [
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13200,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック買取なし"
+        }
+      ]
     },
     {
       "id": "op17",
@@ -5603,6 +5981,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（前日¥7,000から-¥200・カートン¥82,000）"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5600,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック40円"
         }
       ]
     },
@@ -5685,6 +6073,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥96,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7400,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック50円"
         }
       ]
     },
@@ -5767,6 +6165,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥145,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック240円"
         }
       ]
     },
@@ -5849,6 +6257,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥246,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 27000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック610円"
         }
       ]
     },
@@ -5921,6 +6339,16 @@
           "asOf": "2026-11-30",
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2127266215307641165"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック260円"
         }
       ]
     },
@@ -5994,6 +6422,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥460,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック買取なし"
         }
       ]
     },
@@ -6076,6 +6514,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥365,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 32000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック買取なし"
         }
       ]
     },
@@ -6158,6 +6606,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥187,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック買取なし"
         }
       ]
     },
@@ -6240,6 +6698,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2127268299197338047",
           "note": "11/30 14:07 ワンピ買取表（BOX・テープ付き）・カートン¥188,000"
+        },
+        {
+          "storeId": "hiyoko",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9300,
+          "asOf": "2026-11-30",
+          "source": "actual",
+          "sourceUrl": "https://x.com/kaitorihiyoko/status/2127257919360217481",
+          "note": "パック買取なし"
         }
       ]
     }
