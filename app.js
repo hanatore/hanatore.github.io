@@ -1013,7 +1013,7 @@ function screenSetPage() {
 function screenGuaranteePage() {
   const ids = guaranteeStoreIds();
   return `<div class="page-wrap">
-    <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証です。条件外・傷あり・上限枚数で対象外になることがあります。</p>
+    <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証です。条件外・上限枚数で対象外になることがあり、傷ありの扱いは店ごと（キズ有保証あり／対象外）です。</p>
     ${ids.length ? ids.map((id) => guaranteeBlock(id, false)).join('') : '<div class="empty">確認できた最低保証はまだありません。</div>'}
     <p class="hint">掲載は店のX・公式サイトで内容を確認できた店だけです（推測は載せていません）。未掲載の店は店頭でご確認ください。</p>
   </div>`;
