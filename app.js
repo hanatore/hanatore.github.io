@@ -1216,7 +1216,7 @@ function screenDetail() {
           ${avatar(s)}
           <div class="store-main">
             <div class="store-name">${esc(s.name)}${icon('verify', 'verify')}</div>
-            <div class="store-line">${isBox ? (o.cond === 'opened' ? 'シュリンク無し' : '未開封BOX') : 'シングル買取'}・${esc(s.areaKey)}</div>
+            <div class="store-line">${isBox ? (o.cond === 'opened' ? 'シュリンク無し' : '未開封BOX') : isPsa ? 'PSA10買取' : 'シングル買取'}・${esc(s.areaKey)}</div>
             <div class="store-tags">${(s.methods || []).map((mm) => `<span class="tag2 ${mm.indexOf('郵送') >= 0 ? '' : 'pink'}">${esc(mm)}</span>`).join('')}</div>
           </div>
           <div class="store-price"><div class="p">${yen(o.price)}</div><div class="t">${esc(ago(o.asOf))}${o.source === 'sample' ? '・サンプル' : ''}</div></div>
