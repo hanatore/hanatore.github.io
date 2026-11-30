@@ -60,8 +60,11 @@ const state = {
   query: '',
   setFilter: 'all',
   boxCond: 'sealed',
+  band: 'all',
   minDiff: 0,
   open: new Set(),
+  page: null,
+  storeKind: 'card',
   detail: null,
   detailTab: 'buy',
   detailMail: false,
@@ -74,6 +77,13 @@ const state = {
 };
 
 const AREAS = ['すべて', '大須', '上前津', '栄', '名駅', '堀田', '清水', '豊橋', '北名古屋', '郵送'];
+
+const BANDS = [
+  { id: 'all', label: 'すべて' },
+  { id: 'u1', label: '〜1万円' },
+  { id: 'u5', label: '〜5万円' },
+  { id: 'o5', label: '5万円〜' }
+];
 
 /* ---------------- utils ---------------- */
 
@@ -155,6 +165,65 @@ const marketOf = (item) => {
   return { m, s: item.snkrdunkPrice, mNet: m ? Math.floor(m * 0.9) : null };
 };
 const storeCount = (item) => new Set(buyOffers(item).map((o) => o.storeId)).size;
+const boxCond = () => (state.game === 'pokeca' ? state.boxCond : 'sealed');
+
+/* 価格帯フィルタ（最高買取価格で絞り込み） */
+function inBand(price) {
+  if (state.band === 'all') return true;
+  if (price == null) return false;
+  if (state.band === 'u1') return price <= 10000;
+  if (state.band === 'u5') return price > 10000 && price <= 50000;
+  return price > 50000;
+}
+
+/* 店舗ごとの最高買取を比べ、最高値と最安値の差を返す（2店舗以上のときだけ） */
+function buySpread(item, cond) {
+  let list = buyOffers(item);
+  if (cond) list = list.filter((o) => (o.cond || 'sealed') === cond);
+  const byStore = {};
+  list.forEach((o) => {
+    const cur = byStore[o.storeId];
+    if (!cur || o.price > cur.price) byStore[o.storeId] = o;
+  });
+  const offers = Object.keys(byStore).map((k) => byStore[k]).sort((a, b) => b.price - a.price);
+  if (offers.length < 2) return null;
+  const hi = offers[0];
+  const lo = offers[offers.length - 1];
+  return { hi, lo, diff: hi.price - lo.price, stores: offers.length };
+}
+
+const allItems = (g) => cardsFor(g).map((item) => ({ kind: 'card', item }))
+  .concat(boxesFor(g).map((item) => ({ kind: 'box', item })));
+
+function gapRows() {
+  return allItems(state.game)
+    .map(({ kind, item }) => ({
+      kind,
+      item,
+      g: buySpread(item, kind === 'box' ? boxCond() : undefined),
+      p: bestBuy(item, kind === 'box' ? boxCond() : undefined)
+    }))
+    .filter((x) => x.g && x.g.diff > 0)
+    .filter((x) => inBand(x.p ? x.p.price : null))
+    .sort((a, b) => b.g.diff - a.g.diff);
+}
+
+const guaranteesAll = () => (state.data.guarantees || []).filter((g) => !g.game || g.game === state.game);
+const guaranteesFor = (storeId) => guaranteesAll().filter((g) => g.storeId === storeId);
+function guaranteeStoreIds() {
+  const ids = [];
+  guaranteesAll().forEach((g) => { if (!ids.includes(g.storeId)) ids.push(g.storeId); });
+  return ids;
+}
+function latestSets() {
+  const map = state.data.latestSets || {};
+  return map[state.game] || [];
+}
+function setItems(ls) {
+  const cards = cardsFor(state.game).filter((c) => (ls.set ? c.set === ls.set : false));
+  const boxes = boxesFor(state.game).filter((b) => b.id === ls.boxId);
+  return { cards, boxes };
+}
 
 function searchKeyword(item, kind) {
   if (kind === 'box') return item.name;
@@ -228,7 +297,25 @@ function avatar(store, size) {
   return `<div class="avatar" style="background:${STORE_COLORS[i % STORE_COLORS.length]}${size ? `;width:${size}px;height:${size}px` : ''}">${esc(ch)}</div>`;
 }
 
+function pageTitle() {
+  if (!state.page) return '';
+  if (state.page.type === 'store') {
+    const s = storeById(state.page.id);
+    return s ? s.name : '店舗';
+  }
+  if (state.page.type === 'set') return `${state.page.label}${state.page.code ? '【' + state.page.code + '】' : ''}`;
+  if (state.page.type === 'guarantee') return '最低保証まとめ';
+  return '';
+}
+
 function headerHtml() {
+  if (state.page) {
+    return `<div class="hd">
+      <div class="hd-left"><button class="back-btn" type="button" data-act="back">${icon('chevronL')}戻る</button></div>
+      <div class="hd-title">${esc(pageTitle())}</div>
+      <div class="hd-right"></div>
+    </div>`;
+  }
   if (state.detail) {
     const { kind, id } = state.detail;
     const item = findItem(kind, id);
@@ -256,12 +343,12 @@ function headerHtml() {
 }
 
 function tabbarHtml() {
-  return TABS.map((t) => `<button class="tab" type="button" role="tab" data-act="tab" data-tab="${t.id}" aria-selected="${state.tab === t.id && !state.detail}">
+  return TABS.map((t) => `<button class="tab" type="button" role="tab" data-act="tab" data-tab="${t.id}" aria-selected="${state.tab === t.id && !state.detail && !state.page}">
     ${icon(t.icon)}<span>${t.label}</span></button>`).join('');
 }
 
 function ctaHtml() {
-  if (state.tab !== 'home' || state.detail) return '';
+  if (state.tab !== 'home' || state.detail || state.page) return '';
   return `<div class="cta"><div class="cta-row">
     <button class="cta-main" type="button" data-act="cta-quote">${icon('cam')}手持ちの査定合計を出す</button>
     <button class="cta-hist" type="button" data-act="hist-sheet">${icon('history')}<span>履歴</span></button>
@@ -291,6 +378,74 @@ function shortcutsHtml() {
       <span class="tile" style="background:${it.bg}">${it.ico}</span>
       <span>${it.label}</span>
     </button>`).join('')}</div>`;
+}
+
+function latestSetHtml() {
+  const sets = latestSets();
+  if (!sets.length) return '';
+  return `<div class="latest-sets">
+    <div class="ls-head"><span class="ic">🔥</span>最新弾</div>
+    <div class="chips" style="padding:0">${sets.map((ls) => {
+    const { cards, boxes } = setItems(ls);
+    const n = cards.length + boxes.length;
+    return `<button class="latest-btn" type="button" data-act="set-page" data-key="${esc(ls.code || ls.boxId)}">
+        <span class="lb-ico">🆕</span>
+        <span class="lb-txt">${esc(ls.label)}${ls.code ? `【${esc(ls.code)}】` : ''} <b>${n}件</b></span>
+        ${icon('chevron', 'chev')}
+      </button>`;
+  }).join('')}</div>
+  </div>`;
+}
+
+function gapBadge(g) {
+  return `<span class="gap-badge">最大${yen(g.diff)}差・${g.stores}店</span>`;
+}
+
+function homeGapHtml() {
+  const rows = gapRows().slice(0, 6);
+  if (!rows.length) {
+    return `<section class="section">
+      ${sectionHead('差がある順（比べると得）', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"')}
+      <div class="empty">2店舗以上で買取価格がある商品がまだありません。</div>
+    </section>`;
+  }
+  return `<section class="section">
+    ${sectionHead('差がある順（比べると得）', 'chart', 'すべて見る', 'shortcut', 'data-mode="gap"')}
+    <div class="rail">${rows.map(({ kind, item, g, p }) => `
+      <button class="rank-card" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
+        <span class="rank-tag gap">${yen(g.diff)}差</span>
+        ${thumb(item, kind)}
+        <span class="rank-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
+        <span><span class="price">${yen(p ? p.price : null)}</span></span>
+        <span class="sub">${gapBadge(g)}</span>
+      </button>`).join('')}</div>
+    <p class="hint">最高買取の店と最安の店の差額が大きい順。同じカードでも店でここまで違います。</p>
+  </section>`;
+}
+
+function homeGuaranteeHtml() {
+  const ids = guaranteeStoreIds();
+  if (!ids.length) return '';
+  const rows = ids.map((id) => {
+    const s = storeById(id);
+    if (!s) return '';
+    const list = guaranteesFor(id).slice().sort((a, b) => b.amount - a.amount);
+    const top = list[0];
+    return `<button class="g-row" type="button" data-act="store" data-id="${esc(id)}">
+      ${avatar(s)}
+      <span class="g-main">
+        <span class="g-name">${esc(s.short || s.name)}</span>
+        <span class="g-label">${esc(top.label)} <b>${yen(top.amount)}〜</b>${list.length > 1 ? `<span class="g-more">ほか${list.length - 1}種</span>` : ''}</span>
+      </span>
+      <span class="g-date">${esc(md(top.asOf))}確認</span>
+      ${icon('chevron', 'chev')}
+    </button>`;
+  }).join('');
+  return `<section class="section">
+    ${sectionHead('最低保証まとめ', 'verify', 'すべて見る', 'guarantee-page')}
+    <div class="panel">${rows}</div>
+    <p class="hint">店が公式に告知している「このレアリティなら最低この金額」だけを掲載。条件外は減額・対象外になります。</p>
+  </section>`;
 }
 
 function noticeCardHtml() {
@@ -375,8 +530,11 @@ function homeSellHtml() {
 
 function screenHome() {
   return `${shortcutsHtml()}
+    ${latestSetHtml()}
     ${noticeCardHtml()}
+    ${homeGapHtml()}
     ${homeRankingHtml()}
+    ${homeGuaranteeHtml()}
     ${homeArbHtml()}
     ${homeSellHtml()}
     <p class="hint">${esc(state.data.meta.disclaimer)}</p>`;
@@ -389,6 +547,7 @@ function cardsFiltered() {
   return cardsFor(state.game)
     .filter((c) => state.setFilter === 'all' || c.set === state.setFilter)
     .filter((c) => !q || [c.name, c.code, c.set, c.rarity].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); })
     .sort((a, b) => {
       const pa = bestBuy(a); const pb = bestBuy(b);
       return (pb ? pb.price : -1) - (pa ? pa.price : -1);
@@ -398,10 +557,26 @@ function boxesFiltered() {
   const q = state.query.trim().toLowerCase();
   return boxesFor(state.game)
     .filter((b) => !q || [b.name, b.release].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); })
     .sort((a, b) => {
-      const pa = bestBuy(a, state.boxCond); const pb = bestBuy(b, state.boxCond);
+      const pa = bestBuy(a, boxCond()); const pb = bestBuy(b, boxCond());
       return (pb ? pb.price : -1) - (pa ? pa.price : -1);
     });
+}
+
+function gapRowHtml({ kind, item, g, p }) {
+  const hi = storeById(g.hi.storeId) || {};
+  const lo = storeById(g.lo.storeId) || {};
+  return `<button class="list-row" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
+    ${thumb(item, kind)}
+    <span class="list-main">
+      <span class="list-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
+      <span class="list-meta">${esc(hi.short || '')} ${yen(g.hi.price)} ↔ ${esc(lo.short || '')} ${yen(g.lo.price)}</span>
+      <span class="list-badge">${gapBadge(g)}</span>
+    </span>
+    <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">最高買取・${g.stores}店</span></span>
+    ${icon('chevron', 'chev')}
+  </button>`;
 }
 
 function listMeta(kind, item) {
@@ -463,6 +638,11 @@ function searchResultsHtml() {
     if (!list.length) return '<div class="empty">一致するBOXがありません。</div>';
     return list.map((b) => listRow('box', b)).join('');
   }
+  if (state.mode === 'gap') {
+    const rows = gapRows();
+    if (!rows.length) return '<div class="empty">条件に合う「差がある商品」がありません。</div>';
+    return rows.map(gapRowHtml).join('');
+  }
   const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff >= state.minDiff).sort((a, b) => b.a.diff - a.a.diff);
   if (!rows.length) return `<div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングルはまだデータがありません。' : '条件に合うサヤ取り候補がありません。'}</div>`;
   return rows.map((x) => arbRow(x.c)).join('');
@@ -471,8 +651,11 @@ function searchResultsHtml() {
 function resultCountText() {
   const n = state.mode === 'card' ? cardsFiltered().length
     : state.mode === 'box' ? boxesFiltered().length
-      : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
-  const order = state.mode === 'arb' ? '仕入れ→買取の差額順' : state.mode === 'box' ? 'BOXの最高買取順' : '最高買取の高い順';
+      : state.mode === 'gap' ? gapRows().length
+        : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
+  const order = state.mode === 'arb' ? '仕入れ→買取の差額順'
+    : state.mode === 'box' ? 'BOXの最高買取順'
+      : state.mode === 'gap' ? '店舗差の大きい順' : '最高買取の高い順';
   return `${n}件・${order}`;
 }
 
@@ -492,6 +675,9 @@ function screenSearch() {
         <button class="chip" type="button" data-act="box-cond" data-cond="sealed" aria-pressed="${state.boxCond === 'sealed'}">シュリンク有</button>
         <button class="chip" type="button" data-act="box-cond" data-cond="opened" aria-pressed="${state.boxCond === 'opened'}">シュリンク無</button>
       </div>` : '';
+  const bandChips = ['card', 'box', 'gap'].includes(state.mode)
+    ? `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`
+    : '';
   return `<div class="searchbar">
       <div class="search-input-wrap">
         ${icon('search', 'mag')}
@@ -499,12 +685,13 @@ function screenSearch() {
         ${state.query ? `<button class="search-clear" type="button" data-act="clear-query" aria-label="クリア">✕</button>` : ''}
       </div>
     </div>
-    <div class="seg3" role="tablist">
+    <div class="seg3 four" role="tablist">
       <button type="button" role="tab" data-act="mode" data-mode="card" aria-selected="${state.mode === 'card'}">カード</button>
       <button type="button" role="tab" data-act="mode" data-mode="box" aria-selected="${state.mode === 'box'}">BOX</button>
+      <button type="button" role="tab" data-act="mode" data-mode="gap" aria-selected="${state.mode === 'gap'}">差がある順</button>
       <button type="button" role="tab" data-act="mode" data-mode="arb" aria-selected="${state.mode === 'arb'}">サヤ取り</button>
     </div>
-    ${chips}${diffChips}${boxCond}
+    ${chips}${bandChips}${diffChips}${boxCond}
     <div class="count-line" id="countLine">${resultCountText()}</div>
     <div class="panel" id="searchResults" style="margin-bottom:14px">${searchResultsHtml()}</div>`;
 }
@@ -641,11 +828,12 @@ function screenStores() {
   const stores = storesFor(state.game).map((s) => `
     <div class="store-row">
       ${avatar(s)}
-      <div class="sr-main">
-        <div class="sr-name">${esc(s.name)}</div>
-        <div class="sr-meta">${esc(s.areaKey)}・${esc(s.hours)}<br>買取表更新: ${esc(md(s.lastChecked))}</div>
-        <div class="store-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}</div>
-      </div>
+      <button class="sr-main" type="button" data-act="store" data-id="${esc(s.id)}">
+        <span class="sr-name">${esc(s.name)}</span>
+        <span class="sr-meta">${esc(s.areaKey)}・${esc(s.hours)}<br>買取表更新: ${esc(md(s.lastChecked))}</span>
+        <span class="store-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}</span>
+        <span class="sr-more">この店の買取一覧 ${icon('chevron', 'chev')}</span>
+      </button>
       <div class="sr-links">
         <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
         <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
@@ -680,6 +868,148 @@ function screenStores() {
       </div>
       <p class="hint">${esc(meta.disclaimer)}</p>
     </section>`;
+}
+
+/* ---------------- store page ---------------- */
+
+function storeBuyOffer(item, storeId, kind) {
+  let list = buyOffers(item).filter((o) => o.storeId === storeId);
+  if (kind === 'box') list = list.filter((o) => (o.cond || 'sealed') === boxCond());
+  return list.sort((a, b) => b.price - a.price)[0] || null;
+}
+
+function storePageRows(kind) {
+  const pool = kind === 'box' ? boxesFor(state.game) : cardsFor(state.game);
+  return pool.map((item) => ({
+    item,
+    o: storeBuyOffer(item, state.page.id, kind),
+    best: bestBuy(item, kind === 'box' ? boxCond() : undefined),
+    sp: buySpread(item, kind === 'box' ? boxCond() : undefined)
+  })).filter((x) => x.o).filter((x) => inBand(x.best ? x.best.price : x.o.price))
+    .sort((a, b) => b.o.price - a.o.price);
+}
+
+function storeItemRow(kind, item, o, best, sp) {
+  const other = best && best.storeId !== state.page.id ? storeById(best.storeId) : null;
+  return `<button class="list-row" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
+    ${thumb(item, kind)}
+    <span class="list-main">
+      <span class="list-name">${esc(item.name)} ${esc(item.rarity || '')}</span>
+      <span class="list-meta">${listMeta(kind, item)}${other ? `・他店最高 ${yen(best.price)}（${esc(other.short || '')}）` : '・この店が最高'}</span>
+      ${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}
+    </span>
+    <span class="list-right"><span class="price">${yen(o.price)}</span><span class="sub">この店の買取</span></span>
+    ${icon('chevron', 'chev')}
+  </button>`;
+}
+
+function guaranteeBlock(storeId) {
+  const list = guaranteesFor(storeId);
+  if (!list.length) return '';
+  const s = storeById(storeId);
+  if (!s) return '';
+  const sorted = list.slice().sort((a, b) => b.amount - a.amount);
+  const src = sorted[0].sourceUrl || `https://x.com/${s.x}`;
+  return `<section class="section">
+    ${sectionHead('最低保証', 'verify')}
+    <div class="panel">
+      <div class="g-head">
+        ${avatar(s)}
+        <div class="g-head-main"><div class="g-store">${esc(s.name)}</div><div class="g-src">${esc(md(sorted[0].asOf))}時点・店の公式告知${sorted[0].note ? '・' + esc(sorted[0].note) : ''}</div></div>
+        <a class="mini x" style="flex:none;padding:7px 10px" href="${esc(src)}" target="_blank" rel="noopener noreferrer">告知</a>
+      </div>
+      ${sorted.map((g) => `<div class="g-tier">
+        <div class="g-tier-top"><span class="g-tier-label">${esc(g.label)}</span><span class="g-tier-amt">${g.amount == null ? '実施中' : yen(g.amount) + '〜'}</span></div>
+        ${(g.conditions || []).length ? `<ul class="g-cond">${g.conditions.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+      </div>`).join('')}
+    </div>
+  </section>`;
+}
+
+function screenStorePage() {
+  const s = storeById(state.page.id);
+  if (!s) return '<div class="empty">店舗が見つかりません。</div>';
+  const kind = state.storeKind;
+  const rows = storePageRows(kind);
+  const cards = storePageRows('card').length;
+  const boxes = storePageRows('box').length;
+  const gCount = guaranteesFor(s.id).length;
+  const bandChips = `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
+  return `<div class="store-hero">
+    <div class="sh-top">${avatar(s, 46)}
+      <div class="sh-main"><div class="sh-name">${esc(s.name)}</div><div class="sh-meta">${esc(s.areaKey)}・${esc(s.hours)}</div></div>
+    </div>
+    <div class="sh-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}<span class="tag2 gray">買取表 ${esc(md(s.lastChecked))}更新</span></div>
+    ${s.address ? `<div class="sh-line">${esc(s.address)}${s.tel ? `・<a href="tel:${esc(s.tel)}">${esc(s.tel)}</a>` : ''}</div>` : ''}
+    ${s.note ? `<div class="sh-note">${esc(s.note)}</div>` : ''}
+    <div class="sh-links">
+      <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
+      <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
+      <a class="mini blue" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
+    </div>
+  </div>
+  ${guaranteeBlock(s.id)}
+  <section class="section">
+    ${sectionHead('この店の買取アイテム', 'tag')}
+    <div class="seg2">
+      <button type="button" data-act="store-kind" data-kind="box" aria-selected="${kind === 'box'}">BOX ${boxes}件</button>
+      <button type="button" data-act="store-kind" data-kind="card" aria-selected="${kind === 'card'}">シングル ${cards}件</button>
+    </div>
+    ${bandChips}
+    <div class="count-line">${rows.length}件・この店の買取が高い順</div>
+    <div class="panel">${rows.length ? rows.map((r) => storeItemRow(kind, r.item, r.o, r.best, r.sp)).join('') : `<div class="empty" style="border-radius:0">この店の${kind === 'box' ? 'BOX' : 'シングル'}買取はまだ登録がありません。</div>`}</div>
+    <p class="hint">価格は各店の買取表で確認した実データです（保証キャンペーンは最低保証まとめの条件を確認）。</p>
+  </section>`;
+}
+
+function screenSetPage() {
+  const ls = state.page;
+  const { cards, boxes } = setItems(ls);
+  const sortedCards = cards.slice().sort((a, b) => {
+    const pa = bestBuy(a); const pb = bestBuy(b);
+    return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+  }).filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); });
+  const boxRows = boxes.filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); });
+  const bandChips = `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
+  const boxHtml = boxRows.map((b) => {
+    const p = bestBuy(b, boxCond()); const st = p ? storeById(p.storeId) : null;
+    const sp = buySpread(b, boxCond());
+    return `<button class="list-row" type="button" data-act="detail" data-kind="box" data-id="${esc(b.id)}">
+      ${thumb(b, 'box')}
+      <span class="list-main"><span class="list-name">${esc(b.name)} BOX</span><span class="list-meta">${p ? esc(st ? st.short : '') + ' 最高買取' : '買取未登録'}</span>${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}</span>
+      <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">${sp ? sp.stores + '店比較' : ''}</span></span>
+      ${icon('chevron', 'chev')}
+    </button>`;
+  }).join('');
+  const cardHtml = sortedCards.map((c) => {
+    const p = bestBuy(c); const st = p ? storeById(p.storeId) : null;
+    const sp = buySpread(c);
+    return `<button class="list-row" type="button" data-act="detail" data-kind="card" data-id="${esc(c.id)}">
+      ${thumb(c, 'card')}
+      <span class="list-main"><span class="list-name">${esc(c.name)} ${esc(c.rarity || '')}</span><span class="list-meta">${esc(c.code || '')}${p ? '・' + esc(st ? st.short : '') : ''}</span>${sp && sp.diff > 0 ? `<span class="list-badge">${gapBadge(sp)}</span>` : ''}</span>
+      <span class="list-right"><span class="price">${yen(p ? p.price : null)}</span><span class="sub">${sp ? sp.stores + '店比較' : ''}</span></span>
+      ${icon('chevron', 'chev')}
+    </button>`;
+  }).join('');
+  const total = sortedCards.length + boxRows.length;
+  return `<div class="set-hero">
+      <div class="set-hero-k">🆕 ${esc(state.game === 'onepiece' ? 'ワンピース' : 'ポケモンカード')}最新弾</div>
+      <div class="set-hero-t">${esc(ls.label)}${ls.code ? `【${esc(ls.code)}】` : ''}</div>
+      <div class="set-hero-s">シングル ${cards.length}件・BOX ${boxes.length}件${ls.release ? `・${esc(String(ls.release).replace(/-/g, '/'))} 発売` : ''}</div>
+    </div>
+    ${bandChips}
+    <div class="count-line">${total}件・BOX→買取の高い順</div>
+    <div class="panel">${boxHtml}${cardHtml || '<div class="empty" style="border-radius:0">この弾のシングル買取はまだ登録がありません。<br>BOXの買取は上の行から見られます。</div>'}</div>
+    <p class="hint">同じ弾のシングルとBOXをまとめて比較できます。行を押すと店舗別の買取ランキングへ。</p>`;
+}
+
+function screenGuaranteePage() {
+  const ids = guaranteeStoreIds();
+  return `<div class="page-wrap">
+    <p class="page-intro">お店が公式に告知している「このレアリティなら、買取表に載っていなくても最低この金額で買い取る」保証です。条件外・傷あり・上限枚数で対象外になることがあります。</p>
+    ${ids.length ? ids.map((id) => guaranteeBlock(id)).join('') : '<div class="empty">確認できた最低保証はまだありません。</div>'}
+    <p class="hint">掲載は店のX・公式サイトで内容を確認できた店だけです（推測は載せていません）。未掲載の店は店頭でご確認ください。</p>
+  </div>`;
 }
 
 /* ---------------- detail ---------------- */
@@ -789,6 +1119,15 @@ function screenDetail() {
 
   const sellBlock = isBox ? boxCompare : ((sellCards || arbCard) ? sellCards + arbCard : '<div class="empty">販売価格のデータがありません。</div>');
 
+  const spread = buySpread(item, isBox ? state.detailCond : undefined);
+  const spreadBanner = spread && spread.diff > 0 ? `<div class="gap-banner">
+      <span class="gb-ico">📊</span>
+      <span class="gb-main">
+        <span class="gb-big">店舗差 最大${yen(spread.diff)}</span>
+        <span class="gb-sub">最高 ${esc((storeById(spread.hi.storeId) || {}).short || '')} ${yen(spread.hi.price)} ↔ 最安 ${esc((storeById(spread.lo.storeId) || {}).short || '')} ${yen(spread.lo.price)}・${spread.stores}店で比較</span>
+      </span>
+    </div>` : '';
+
   const rows = state.detailTab === 'buy' ? buyRows : sellBlock;
 
   return `<div class="detail-wrap">
@@ -811,6 +1150,7 @@ function screenDetail() {
       <button class="act blue" type="button" data-act="detail-quote">${icon('calc')}売るナビ</button>
     </div>
     <div class="summary2">${sumLeft}${sumRight}</div>
+    ${spreadBanner}
     ${segTabs}
     <div class="filter-row">
       <button class="fchip" type="button" data-act="detail-mail" aria-pressed="${state.detailMail}"><span class="box" style="${state.detailMail ? 'background:#1f6bff;border-color:#1f6bff;color:#fff' : ''}">${state.detailMail ? '✓' : ''}</span>郵送買取</button>
@@ -871,6 +1211,9 @@ function render(scroll) {
   document.body.classList.toggle('has-cta', state.tab === 'home' && !state.detail);
   const view = document.getElementById('view');
   if (state.detail) view.innerHTML = screenDetail();
+  else if (state.page && state.page.type === 'store') view.innerHTML = screenStorePage();
+  else if (state.page && state.page.type === 'set') view.innerHTML = screenSetPage();
+  else if (state.page && state.page.type === 'guarantee') view.innerHTML = screenGuaranteePage();
   else if (state.tab === 'home') view.innerHTML = screenHome();
   else if (state.tab === 'search') view.innerHTML = screenSearch();
   else if (state.tab === 'favs') view.innerHTML = screenFavs();
@@ -910,14 +1253,23 @@ function goDetail(kind, id) {
   render(true);
 }
 
-function goBack() {
-  if (history.state && history.state.detail) { history.back(); return; }
+function openPage(page) {
+  state.page = page;
   state.detail = null;
+  history.pushState({ page: page.type }, '');
+  render(true);
+}
+
+function goBack() {
+  if (history.state && (history.state.detail || history.state.page)) { history.back(); return; }
+  state.detail = null;
+  state.page = null;
   render(true);
 }
 
 window.addEventListener('popstate', () => {
   if (state.detail) { state.detail = null; render(true); }
+  else if (state.page) { state.page = null; render(true); }
 });
 
 /* ---------------- events ---------------- */
@@ -936,6 +1288,7 @@ document.addEventListener('click', (e) => {
     case 'tab': {
       state.tab = el.getAttribute('data-tab');
       state.detail = null;
+      state.page = null;
       state.open.clear();
       if (e.target.closest('.sheet')) closeSheet();
       render(true);
@@ -943,10 +1296,20 @@ document.addEventListener('click', (e) => {
     }
     case 'shortcut': {
       const mode = el.getAttribute('data-mode');
-      if (mode) { state.mode = mode; state.tab = 'search'; state.query = ''; state.setFilter = 'all'; state.detail = null; }
+      if (mode) { state.mode = mode; state.tab = 'search'; state.query = ''; state.setFilter = 'all'; state.detail = null; state.page = null; }
       render(true);
       return;
     }
+    case 'store': openPage({ type: 'store', id: el.getAttribute('data-id') }); return;
+    case 'set-page': {
+      const key = el.getAttribute('data-key');
+      const ls = latestSets().find((x) => String(x.code || x.boxId) === String(key));
+      if (ls) openPage({ type: 'set', label: ls.label, code: ls.code, set: ls.set, boxId: ls.boxId, release: ls.release });
+      return;
+    }
+    case 'guarantee-page': openPage({ type: 'guarantee' }); return;
+    case 'store-kind': state.storeKind = el.getAttribute('data-kind'); render(); return;
+    case 'band': state.band = el.getAttribute('data-band') || 'all'; render(); return;
     case 'game-sheet': openSheet(gameSheetHtml()); return;
     case 'game-set': {
       const g = el.getAttribute('data-game');
@@ -956,6 +1319,9 @@ document.addEventListener('click', (e) => {
         state.setFilter = 'all';
         state.detail = null;
         state.mode = 'card';
+        state.page = null;
+        state.band = 'all';
+        state.storeKind = 'card';
         try { localStorage.setItem(LS.game, g); } catch (err) { /* noop */ }
       }
       closeSheet();

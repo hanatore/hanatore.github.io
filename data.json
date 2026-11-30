@@ -1,8 +1,8 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.4.3",
-    "updatedAt": "2026-11-30T14:25:00+09:00",
+    "version": "0.5.0",
+    "updatedAt": "2026-11-30T14:34:54+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -31,7 +31,10 @@
       "シンソク X @shinsoku_price 11/30 ポケカ未開封BOX買取表（https://x.com/shinsoku_price/status/2127244224798380397）",
       "シンソク X @shinsoku_price 11/30 ワンピ未開封BOX買取表（https://x.com/shinsoku_price/status/2127216669793931486）",
       "シンソク公式サイト 店舗一覧・秋葉原本店（営業時間12:30-20:30／買取13:00-19:45）https://shinsoku-tcg.com/stores",
-      "買取サムライ X @kaitori_samurai 11/30買取表（ポケモン①・②／ワンピBOX／シングル、https://x.com/kaitori_samurai/status/2127266215307641165）"
+      "買取サムライ X @kaitori_samurai 11/30買取表（ポケモン①・②／ワンピBOX／シングル、https://x.com/kaitori_samurai/status/2127266215307641165）",
+      "三洋堂トレカ館 大須店 X @sanyodoTCG_osu ポケカ買取保証（2026-11-30 12:28・SAR/SR/UR/HR/CSR ¥250・AR/CHR ¥100・RR ¥20）",
+      "宝島 師勝店 X @shikatsu_card 固定ポストのポケカ買取保証表（2026-11-17更新）",
+      "AMTAF 名古屋店 X @AMTAF_SHOP_2 ハドウシーカーAR 300円買取保証（2026-11-29 11:54）"
     ],
     "notices": [
       {
@@ -5883,5 +5886,182 @@
       }
     ],
     "onepiece": []
-  }
+  },
+  "latestSets": {
+    "pokeca": [
+      {
+        "label": "ハドウシーカー",
+        "code": "M7",
+        "set": "M7 ハドウシーカー",
+        "boxId": "hadou",
+        "release": "2026-11-27"
+      }
+    ],
+    "onepiece": [
+      {
+        "label": "神の支配",
+        "code": "OP-18",
+        "boxId": "op18",
+        "release": "2026-11-21"
+      }
+    ]
+  },
+  "guarantees": [
+    {
+      "storeId": "sanyodo",
+      "game": "pokeca",
+      "label": "SAR・SR・UR・HR・CSR",
+      "amount": 250,
+      "conditions": [
+        "各種エネルギー・グッズ・スタジアム・ポケモンのどうぐのSRは対象外",
+        "キズ有は対象外",
+        "予告なく終了する場合あり",
+        "買取UPキャンペーンは対象外"
+      ],
+      "note": "大須店限定キャンペーン",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/sanyodoTCG_osu/status/2127243235064213658"
+    },
+    {
+      "storeId": "sanyodo",
+      "game": "pokeca",
+      "label": "AR・CHR",
+      "amount": 100,
+      "conditions": [
+        "各種エネルギー・グッズ・スタジアム・ポケモンのどうぐのSRは対象外",
+        "キズ有は対象外",
+        "予告なく終了する場合あり",
+        "買取UPキャンペーンは対象外"
+      ],
+      "note": "大須店限定キャンペーン",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/sanyodoTCG_osu/status/2127243235064213658"
+    },
+    {
+      "storeId": "sanyodo",
+      "game": "pokeca",
+      "label": "RR（レギュH以降）",
+      "amount": 20,
+      "conditions": [
+        "各種エネルギー・グッズ・スタジアム・ポケモンのどうぐのSRは対象外",
+        "キズ有は対象外",
+        "予告なく終了する場合あり",
+        "買取UPキャンペーンは対象外"
+      ],
+      "note": "大須店限定キャンペーン",
+      "asOf": "2026-11-30",
+      "source": "actual",
+      "sourceUrl": "https://x.com/sanyodoTCG_osu/status/2127243235064213658"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "SAR・SR（レギュH以降）",
+      "amount": 200,
+      "conditions": [
+        "レギュレーションH以降のみ対象",
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "AR（レギュH以降）",
+      "amount": 100,
+      "conditions": [
+        "30th CELEBRATION（M6a）のARは70円保証",
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "RR（レギュH以降）",
+      "amount": 10,
+      "conditions": [
+        "レギュレーションH以降のみ対象",
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "SR・SAR（レギュG以前）",
+      "amount": 100,
+      "conditions": [
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "AR・CHR（レギュG以前）",
+      "amount": 50,
+      "conditions": [
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "takarajima",
+      "game": "pokeca",
+      "label": "RR・RRR（レギュG以前）",
+      "amount": 5,
+      "conditions": [
+        "SRはポケモンとサポートのみ対象",
+        "状態によってはお返しする場合あり",
+        "上限枚数に達し次第終了"
+      ],
+      "note": "店頭掲示の買取保証表",
+      "asOf": "2026-11-17",
+      "source": "actual",
+      "sourceUrl": "https://x.com/shikatsu_card"
+    },
+    {
+      "storeId": "amtaf",
+      "game": "pokeca",
+      "label": "ハドウシーカー（M7）AR",
+      "amount": 300,
+      "conditions": [
+        "数量限定・美品のみ対象",
+        "相場変動により予告なく終了・表示価格の適用外となる場合あり",
+        "カードの状態によっては表示価格より大幅に減額する場合あり"
+      ],
+      "note": "M7 AR全種の買取保証",
+      "asOf": "2026-11-29",
+      "source": "actual",
+      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979"
+    }
+  ]
 }
