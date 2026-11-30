@@ -107,6 +107,30 @@ data['guarantees'] = [
         'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
+        'storeId': 'takarajima', 'game': 'pokeca',
+        'label': 'キズ有 SR・SAR', 'amount': 100,
+        'conditions': ['キズ有でも保証', 'SRはポケモンとサポートのみ対象', '上限枚数に達し次第終了'],
+        'note': '店頭掲示の買取保証表',
+        'asOf': '2026-11-17', 'source': 'actual',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
+    },
+    {
+        'storeId': 'takarajima', 'game': 'pokeca',
+        'label': 'キズ有 AR・CHR', 'amount': 50,
+        'conditions': ['キズ有でも保証', '上限枚数に達し次第終了'],
+        'note': '店頭掲示の買取保証表',
+        'asOf': '2026-11-17', 'source': 'actual',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
+    },
+    {
+        'storeId': 'takarajima', 'game': 'pokeca',
+        'label': 'キズ有 RR・RRR', 'amount': 5,
+        'conditions': ['キズ有でも保証', '上限枚数に達し次第終了'],
+        'note': '店頭掲示の買取保証表',
+        'asOf': '2026-11-17', 'source': 'actual',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
+    },
+    {
         'storeId': 'amtaf', 'game': 'pokeca',
         'label': 'ハドウシーカー（M7）AR', 'amount': 300,
         'conditions': [
