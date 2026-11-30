@@ -71,6 +71,16 @@ kihada_sp = buy_spread(kihada)
 m7_cards = [c for c in pk_cards if c.get('set') == 'M7 ハドウシーカー']
 m7_boxes = [b for b in pk_boxes if b['id'] == 'hadou']
 
+def matches(c, q):
+    return any(q in str(v) for v in [c.get('name'), c.get('code'), c.get('set'), c.get('rarity')] if v)
+NANJAMO_COUNT = len([c for c in pk_cards if matches(c, 'ナンジャモ')])
+m6_cards = [c for c in pk_cards if c.get('set') == 'M6 ストームエメラルダ']
+m5_cards = [c for c in pk_cards if c.get('set') == 'M5 アビスアイ']
+girafile_cards = [c for c in pk_cards if any(o['storeId'] == 'girafull' and o['type'] == 'buy' for o in c['offers'])]
+rayquaza = next(c for c in data['cards'] if c['id'] == 'm6-rayquaza-mur')
+rayquaza_sp = buy_spread(rayquaza)
+lugia = next(c for c in data['cards'] if c['id'] == 'm6a-lugia')
+lugia_sp = buy_spread(lugia)
 cards_all = len(pk_cards)
 over5 = [c for c in pk_cards if (best_buy(c) or 0) > 50000]
 over5_name = [c['name'] for c in over5]
@@ -86,11 +96,11 @@ scenarios = [
     ("search/card", "state.tab='search'; state.mode='card'; state.query=''; render();", ['キハダ','メルカリ','最高買取']),
     ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの最高買取順']),
     ("search/arb", "state.mode='arb'; render();", ['+¥1,020','仕入れ→買取']),
-    ("search/query", "state.mode='card'; state.query='ナンジャモ'; render();", ['ナンジャモ','1件']),
+    ("search/query", "state.mode='card'; state.query='ナンジャモ'; render();", ['ナンジャモ', f'{NANJAMO_COUNT}件']),
     ("search/empty", "state.query='zzz'; render();", ['あれっ、見つかりませんでした']),
     ("favs", "state.tab='favs'; render();", ['お気に入り']),
     ("quote", "state.tab='quote'; render();", ['ハドウシーカー','いま売るなら','店ごとの査定合計']),
-    ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','店舗からのお知らせ']),
+    ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','GIRAFULL','竜星の嵐 名古屋店','トレカプラザ55 大須アメ横店','店舗からのお知らせ']),
     ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','郵送 最高買取','🏆 1位','has-ribbon','ネクストジェン']),
     ("detail card", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; render();", ['キハダ','メルカリ相場','¥7,000','🏆 1位','名古屋・大須 最高買取']),
     ("detail card playze", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; state.detailArea='all'; render();", ['プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店']),
@@ -124,6 +134,13 @@ scenarios = [
     # 商品詳細の最大差額表示
     ("v2 detail spread box", "state.page=null; state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='all'; render();", [f"店舗差 最大¥{comma(hadou_sp['diff'])}", f"{hadou_sp['stores']}店で比較"]),
     ("v2 detail spread card", "state.detail={kind:'card',id:'kihada-sar'}; render();", [f"店舗差 最大¥{comma(kihada_sp['diff'])}", f"{kihada_sp['stores']}店で比較"]),
+    # ---- 愛知シングル拡充（11/30）----
+    ("aichi search m6", "state.detail=null; state.page=null; state.tab='search'; state.mode='card'; state.setFilter='M6 ストームエメラルダ'; state.band='all'; state.query=''; render();", ['メガレックウザex', f'{len(m6_cards)}件']),
+    ("aichi search m5", "state.setFilter='M5 アビスアイ'; render();", ['メガダークライex', f'{len(m5_cards)}件']),
+    ("aichi rayquaza detail", "state.setFilter='all'; state.detail={kind:'card',id:'m6-rayquaza-mur'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガレックウザex', '竜星名古屋', '¥60,000', f"店舗差 最大¥{comma(rayquaza_sp['diff'])}"]),
+    ("aichi lugia detail", "state.detail={kind:'card',id:'m6a-lugia'}; render();", ['ルギア', '晴れる屋2', '¥17,000', f"店舗差 最大¥{comma(lugia_sp['diff'])}"]),
+    ("aichi girafull store", "state.detail=null; state.page={type:'store',id:'girafull'}; state.storeKind='card'; state.band='all'; state.query=''; render();", ['GIRAFULL', f'シングル {len(girafile_cards)}件', 'メガルカリオZex']),
+    ("aichi arashi store", "state.page={type:'store',id:'arashi'}; state.storeKind='card'; render();", ['竜星の嵐 名古屋店', 'シングル', '¥40,000']),
     # ---- v2 onepiece gap ----
     ("v2 onepiece gap", "state.detail=null; state.page=null; state.game='onepiece'; state.mode='gap'; state.band='all'; state.tab='search'; render();", ['価格差の大きい順','神の支配', f"差額 ¥{comma(op18_sp['diff'])} · {op18_sp['stores']}店"]),
 ]
