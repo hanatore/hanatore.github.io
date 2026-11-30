@@ -64,7 +64,7 @@ data['guarantees'] = [
         'conditions': TAKARAJIMA_COND,
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'takarajima', 'game': 'pokeca',
@@ -72,7 +72,7 @@ data['guarantees'] = [
         'conditions': ['30th CELEBRATION（M6a）のARは70円保証'] + TAKARAJIMA_COND[1:],
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'takarajima', 'game': 'pokeca',
@@ -80,7 +80,7 @@ data['guarantees'] = [
         'conditions': TAKARAJIMA_COND,
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'takarajima', 'game': 'pokeca',
@@ -88,7 +88,7 @@ data['guarantees'] = [
         'conditions': TAKARAJIMA_COND[1:],
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'takarajima', 'game': 'pokeca',
@@ -96,7 +96,7 @@ data['guarantees'] = [
         'conditions': TAKARAJIMA_COND[1:],
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'takarajima', 'game': 'pokeca',
@@ -104,7 +104,7 @@ data['guarantees'] = [
         'conditions': TAKARAJIMA_COND[1:],
         'note': '店頭掲示の買取保証表',
         'asOf': '2026-11-17', 'source': 'actual',
-        'sourceUrl': 'https://x.com/shikatsu_card',
+        'sourceUrl': 'https://x.com/shikatsu_card/status/2122913098994790718',
     },
     {
         'storeId': 'amtaf', 'game': 'pokeca',
