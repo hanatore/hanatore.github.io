@@ -1,0 +1,1088 @@
+'use strict';
+
+/* =========================================================
+   トレカナビ名古屋 — 個人用プロトタイプ (v0.3)
+   ・data.json を差し替えるだけで全画面が更新される
+   ・お気に入り／手持ち／履歴は localStorage（端末内のみ）
+   ========================================================= */
+
+const LS = {
+  game: 'ttn.game',
+  favs: 'ttn.favs.v1',
+  holdings: 'ttn.holdings.v1',
+  hist: 'ttn.hist.v1'
+};
+
+const TABS = [
+  { id: 'home', label: 'ホーム', icon: 'home' },
+  { id: 'search', label: '検索', icon: 'search' },
+  { id: 'favs', label: 'お気に入り', icon: 'heart' },
+  { id: 'quote', label: '見積もり', icon: 'calc' },
+  { id: 'stores', label: '設定', icon: 'gear' }
+];
+
+const TAB_TITLE = { home: 'ホーム', search: '検索', favs: 'お気に入り', quote: '見積もり', stores: '店舗・設定' };
+
+const GAME_ICON = { pokeca: '🎴', onepiece: '🏴‍☠️' };
+
+const ICON_PATHS = {
+  home: '<path d="M3.5 10.6 12 3.6l8.5 7v9.1a1.3 1.3 0 0 1-1.3 1.3h-4.6v-6.2H9.4V21H4.8a1.3 1.3 0 0 1-1.3-1.3z"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m16.4 16.4 4.1 4.1"/>',
+  heart: '<path d="M12 20.4s-7.4-4.6-9.1-9C1.4 7.9 3.3 4.9 6.6 4.9c2 0 3.7 1.1 4.6 2.6l.8 1.2.8-1.2c.9-1.5 2.6-2.6 4.6-2.6 3.3 0 5.2 3 3.7 6.5-1.7 4.4-9.1 9-9.1 9z"/>',
+  calc: '<rect x="5" y="3" width="14" height="18" rx="2.2"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/>',
+  gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 7.8l2 1.2M17.4 15l2 1.2M4.6 16.2l2-1.2M17.4 9l2-1.2"/>',
+  chevron: '<path d="m9 5 7 7-7 7"/>',
+  chevronL: '<path d="m15 5-7 7 7 7"/>',
+  star: '<path d="m12 3.6 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9-5.3-2.9-5.3 2.9 1.1-5.9L3.5 9.8l5.9-.8z"/>',
+  map: '<path d="M12 21s6.5-6 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/>',
+  clock: '<circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.8"/>',
+  verify: '<path d="m5 12.6 4.2 4.2L19 6.8"/>',
+  cam: '<path d="M4 8.5h2.2l1.4-2h8.8l1.4 2H20a1.4 1.4 0 0 1 1.4 1.4v8.2A1.4 1.4 0 0 1 20 19.5H4a1.4 1.4 0 0 1-1.4-1.4v-8.2A1.4 1.4 0 0 1 4 8.5z"/><circle cx="12" cy="13.6" r="3.4"/>',
+  building: '<path d="M4 20.5V6.4L12 3l8 3.4v14.1"/><path d="M9 20.5v-5h6v5M8 9.5h.01M12 9.5h.01M16 9.5h.01M8 12.5h.01M12 12.5h.01M16 12.5h.01"/>',
+  tag: '<path d="M20.2 12.8 12.8 20.2a1.8 1.8 0 0 1-2.5 0L3 12.9V3h9.9l7.3 7.3a1.8 1.8 0 0 1 0 2.5z"/><circle cx="7.6" cy="7.6" r="1.2"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  coin: '<circle cx="12" cy="12" r="8.6"/><path d="M12 7.4v9.2M9.6 9.4h3.6a1.9 1.9 0 0 1 0 3.8H9.6a1.9 1.9 0 0 0 0 3.8h4"/>',
+  history: '<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/><path d="M12 8v4.4l3 1.8"/>',
+  x: '<path d="M4 4l16 16M20 4 4 20"/>'
+};
+
+function icon(name, cls) {
+  return `<svg class="${cls || ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name] || ''}</svg>`;
+}
+
+/* ---------------- state ---------------- */
+
+const state = {
+  data: null,
+  game: 'pokeca',
+  tab: 'home',
+  mode: 'card',
+  query: '',
+  setFilter: 'all',
+  boxCond: 'sealed',
+  minDiff: 0,
+  open: new Set(),
+  detail: null,
+  detailTab: 'buy',
+  detailMail: false,
+  detailArea: 'all',
+  detailCond: 'sealed',
+  favs: { pokeca: [], onepiece: [] },
+  holdings: { pokeca: [], onepiece: [] },
+  hist: { pokeca: [], onepiece: [] },
+  sheet: null
+};
+
+const AREAS = ['すべて', '大須', '栄', '上前津', '豊橋', '北名古屋'];
+
+/* ---------------- utils ---------------- */
+
+const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const comma = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+const yen = (n) => (n == null || n === '' ? '—' : '¥' + comma(Number(n)));
+const num = (n) => comma(Number(n));
+const clone = (v) => JSON.parse(JSON.stringify(v));
+
+function ago(iso) {
+  if (!iso) return '';
+  const base = new Date(state.data ? state.data.meta.updatedAt : Date.now());
+  const d = new Date(String(iso).length <= 10 ? iso + 'T12:00:00+09:00' : iso);
+  if (Number.isNaN(d.getTime())) return '';
+  const days = Math.round((new Date(base.getFullYear(), base.getMonth(), base.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
+  if (days <= 0) return '今日';
+  if (days === 1) return '昨日';
+  return `${days}日前`;
+}
+
+function md(iso) {
+  if (!iso) return '—';
+  const p = String(iso).split('-');
+  return p.length === 3 ? `${Number(p[1])}/${Number(p[2])}` : iso;
+}
+
+const GRADS = [
+  'linear-gradient(140deg,#eaf1ff,#cfe0ff)',
+  'linear-gradient(140deg,#fff0e6,#ffd9bf)',
+  'linear-gradient(140deg,#e9f7ee,#c9ecd9)',
+  'linear-gradient(140deg,#fdecf2,#ffd4e3)',
+  'linear-gradient(140deg,#f3edff,#ddd0ff)',
+  'linear-gradient(140deg,#e8f7f9,#c6e9ef)'
+];
+
+function gradOf(seed) {
+  let h = 0;
+  const s = String(seed);
+  for (let i = 0; i < s.length; i += 1) h = (h * 31 + s.charCodeAt(i)) % 997;
+  return GRADS[h % GRADS.length];
+}
+
+const STORE_COLORS = ['#1f6bff', '#e0453f', '#0e9f6e', '#8b5cf6', '#f59e0b', '#0ea5e9', '#db2777', '#475569', '#16a34a', '#ea580c', '#4f46e5'];
+
+/* ---------------- data accessors ---------------- */
+
+const gameObj = (id) => state.data.games.find((g) => g.id === id);
+const storeById = (id) => state.data.stores.find((s) => s.id === id);
+const storesFor = (g) => state.data.stores.filter((s) => s.games.includes(g));
+const cardsFor = (g) => state.data.cards.filter((c) => c.game === g);
+const boxesFor = (g) => state.data.boxes.filter((b) => b.game === g);
+
+function findItem(kind, id) {
+  const pool = kind === 'box' ? state.data.boxes : state.data.cards;
+  return pool.find((x) => x.id === id) || null;
+}
+const itemKey = (kind, id) => `${kind}:${id}`;
+const parseKey = (k) => { const [kind, ...rest] = String(k).split(':'); return { kind, id: rest.join(':') }; };
+
+const buyOffers = (item) => item.offers.filter((o) => o.type === 'buy');
+const sellOffers = (item) => item.offers.filter((o) => o.type === 'sell');
+
+function bestBuy(item, cond) {
+  let list = buyOffers(item);
+  if (cond) list = list.filter((o) => (o.cond || 'sealed') === cond);
+  return list.slice().sort((a, b) => b.price - a.price)[0] || null;
+}
+function cheapestSell(item) {
+  return sellOffers(item).slice().sort((a, b) => a.price - b.price)[0] || null;
+}
+function arbOf(card) {
+  const sell = cheapestSell(card);
+  const buy = bestBuy(card);
+  if (!sell || !buy || sell.storeId === buy.storeId) return null;
+  return { sell, buy, diff: buy.price - sell.price };
+}
+const marketOf = (item) => {
+  const m = item.mercariPrice;
+  return { m, s: item.snkrdunkPrice, mNet: m ? Math.floor(m * 0.9) : null };
+};
+const storeCount = (item) => new Set(buyOffers(item).map((o) => o.storeId)).size;
+
+function searchKeyword(item, kind) {
+  if (kind === 'box') return item.name;
+  if (item.code && item.code !== '—') return `${item.name} ${item.code}`;
+  return `${item.name} ${item.rarity || ''}`.trim();
+}
+const mercariUrl = (kw) => `https://jp.mercari.com/search?keyword=${encodeURIComponent(kw)}`;
+const snkrdunkUrl = (kw) => `https://snkrdunk.com/search?keywords=${encodeURIComponent(kw)}`;
+
+function xBuyUrl(storeId) {
+  const s = storeById(storeId);
+  const word = (gameObj(state.game) || {}).searchWord || 'トレカ';
+  const q = `from:${s ? s.x : ''} 買取 ${word}`;
+  return `https://x.com/search?q=${encodeURIComponent(q)}&f=live`;
+}
+const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name} ${s.address || ''}`)}`;
+
+/* ---------------- persistence ---------------- */
+
+function save(key, val) {
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* noop */ }
+}
+function loadPrefs() {
+  try {
+    const g = localStorage.getItem(LS.game);
+    if (g && gameObj(g)) state.game = g;
+    const f = JSON.parse(localStorage.getItem(LS.favs) || 'null');
+    if (f) { state.favs.pokeca = Array.isArray(f.pokeca) ? f.pokeca : []; state.favs.onepiece = Array.isArray(f.onepiece) ? f.onepiece : []; }
+    const h = JSON.parse(localStorage.getItem(LS.holdings) || 'null');
+    if (h) {
+      state.holdings.pokeca = sanitizeHoldings(h.pokeca);
+      state.holdings.onepiece = sanitizeHoldings(h.onepiece);
+    } else {
+      state.holdings.pokeca = clone((state.data.demoHoldings || {}).pokeca || []);
+      state.holdings.onepiece = clone((state.data.demoHoldings || {}).onepiece || []);
+      save(LS.holdings, state.holdings);
+    }
+    const hi = JSON.parse(localStorage.getItem(LS.hist) || 'null');
+    if (hi) { state.hist.pokeca = Array.isArray(hi.pokeca) ? hi.pokeca : []; state.hist.onepiece = Array.isArray(hi.onepiece) ? hi.onepiece : []; }
+  } catch (e) { /* localStorage 不可でも動く */ }
+}
+function sanitizeHoldings(list) {
+  if (!Array.isArray(list)) return [];
+  return list.filter((h) => h && (h.kind === 'box' || h.kind === 'card') && typeof h.id === 'string')
+    .map((h) => ({ kind: h.kind, id: h.id, qty: Math.max(1, Math.min(99, Number(h.qty) || 1)), cond: h.kind === 'box' ? (h.cond === 'opened' ? 'opened' : 'sealed') : '' }));
+}
+const holdingsNow = () => { if (!state.holdings[state.game]) state.holdings[state.game] = []; return state.holdings[state.game]; };
+const favsNow = () => { if (!state.favs[state.game]) state.favs[state.game] = []; return state.favs[state.game]; };
+const histNow = () => { if (!state.hist[state.game]) state.hist[state.game] = []; return state.hist[state.game]; };
+const isFav = (kind, id) => favsNow().includes(itemKey(kind, id));
+
+function pushHist(kind, id) {
+  const key = itemKey(kind, id);
+  const arr = histNow().filter((k) => k !== key);
+  arr.unshift(key);
+  state.hist[state.game] = arr.slice(0, 12);
+  save(LS.hist, state.hist);
+}
+
+/* ---------------- shared parts ---------------- */
+
+function thumb(item, kind, cls) {
+  if (item.image) return `<div class="thumb ${cls || ''}"><img src="${esc(item.image)}" alt=""></div>`;
+  return `<div class="thumb ${cls || ''}" style="background:${gradOf(item.id)}">${kind === 'box' ? '📦' : '🎴'}</div>`;
+}
+
+function avatar(store, size) {
+  const i = state.data.stores.findIndex((s) => s.id === store.id);
+  const ch = (store.short || store.name || '?').trim().slice(0, 1);
+  return `<div class="avatar" style="background:${STORE_COLORS[i % STORE_COLORS.length]}${size ? `;width:${size}px;height:${size}px` : ''}">${esc(ch)}</div>`;
+}
+
+function headerHtml() {
+  if (state.detail) {
+    const { kind, id } = state.detail;
+    const item = findItem(kind, id);
+    const fav = item ? isFav(kind, id) : false;
+    return `<div class="hd">
+      <div class="hd-left"><button class="back-btn" type="button" data-act="back">${icon('chevronL')}戻る</button></div>
+      <div class="hd-title">商品詳細</div>
+      <div class="hd-right">
+        <button class="fav-toggle ${fav ? 'on' : ''}" type="button" data-act="fav" data-kind="${esc(kind)}" data-id="${esc(id)}">${icon('star')}${fav ? '保存済み' : '保存'}</button>
+      </div>
+    </div>`;
+  }
+  const g = gameObj(state.game) || { label: 'トレカ' };
+  return `<div class="hd">
+    <div class="hd-left"></div>
+    <div class="hd-title">${esc(TAB_TITLE[state.tab] || 'ホーム')}</div>
+    <div class="hd-right">
+      <button class="game-pill" type="button" data-act="game-sheet">
+        <span class="gp-ico">${GAME_ICON[state.game] || '🎴'}</span>
+        <span>${esc(g.label === 'ポケカ' ? 'ポケモン' : g.label)}</span>
+        ${icon('chevron', 'chev')}
+      </button>
+    </div>
+  </div>`;
+}
+
+function tabbarHtml() {
+  return TABS.map((t) => `<button class="tab" type="button" role="tab" data-act="tab" data-tab="${t.id}" aria-selected="${state.tab === t.id && !state.detail}">
+    ${icon(t.icon)}<span>${t.label}</span></button>`).join('');
+}
+
+function ctaHtml() {
+  if (state.tab !== 'home' || state.detail) return '';
+  return `<div class="cta"><div class="cta-row">
+    <button class="cta-main" type="button" data-act="cta-quote">${icon('cam')}手持ちの査定合計を出す</button>
+    <button class="cta-hist" type="button" data-act="hist-sheet">${icon('history')}<span>履歴</span></button>
+  </div></div>`;
+}
+
+function sectionHead(title, iconName, moreLabel, moreAct, moreAttr) {
+  return `<div class="section-head">
+    <div class="section-title"><span class="ic">${icon(iconName)}</span>${esc(title)}</div>
+    ${moreLabel ? `<button class="more" type="button" data-act="${moreAct}" ${moreAttr || ''}>${esc(moreLabel)}${icon('chevron')}</button>` : ''}
+  </div>`;
+}
+
+/* ---------------- home ---------------- */
+
+function shortcutsHtml() {
+  const items = [
+    { label: 'サヤ取り', ico: '📈', bg: 'var(--red-soft)', act: 'shortcut', mode: 'arb' },
+    { label: 'BOX買取', ico: '📦', bg: '#e9f7ee', act: 'shortcut', mode: 'box' },
+    { label: '店舗一覧', ico: '🏪', bg: '#fdf3e6', act: 'tab', tab: 'stores' },
+    { label: 'お気に入り', ico: '❤️', bg: '#fdeaf3', act: 'tab', tab: 'favs' },
+    { label: '見積もり', ico: '🧮', bg: '#eaf2ff', act: 'tab', tab: 'quote' },
+    { label: '全カード', ico: '🔍', bg: '#f1ecff', act: 'shortcut', mode: 'card' }
+  ];
+  return `<div class="shortcuts" style="grid-template-columns:repeat(6,1fr)">${items.map((it) => `
+    <button class="shortcut" type="button" data-act="${it.act}" ${it.mode ? `data-mode="${it.mode}"` : ''} ${it.tab ? `data-tab="${it.tab}"` : ''}>
+      <span class="tile" style="background:${it.bg}">${it.ico}</span>
+      <span>${it.label}</span>
+    </button>`).join('')}</div>`;
+}
+
+function noticeCardHtml() {
+  const notices = (state.data.meta.notices || []);
+  if (!notices.length) return '';
+  const n = notices[0];
+  return `<div class="notice-card">
+    <div class="notice-head"><span class="ic">📣</span><span class="t">店舗からのお知らせ</span><span class="c">1/${notices.length}</span>
+      <button class="more" type="button" data-act="tab" data-tab="stores">すべて見る${icon('chevron')}</button></div>
+    <button class="notice-body" type="button" data-act="tab" data-tab="stores" style="width:100%;text-align:left">
+      <span class="notice-thumb">${GAME_ICON[state.game] || '🎴'}</span>
+      <span class="notice-text">
+        <span class="notice-title">${esc(n.title)}</span>
+        <span class="notice-sub">${esc(n.body)}</span>
+      </span>
+      ${icon('chevron', 'chev')}
+    </button>
+  </div>`;
+}
+
+function homeRankingHtml() {
+  const cond = 'sealed';
+  const boxes = boxesFor(state.game)
+    .map((b) => ({ b, p: bestBuy(b, cond) }))
+    .filter((x) => x.p)
+    .sort((a, b) => b.p.price - a.p.price)
+    .slice(0, 6);
+  if (!boxes.length) return '';
+  return `<section class="section">
+    ${sectionHead('買取ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="box"')}
+    <div class="rail">${boxes.map(({ b, p }, i) => `
+      <button class="rank-card" type="button" data-act="detail" data-kind="box" data-id="${esc(b.id)}">
+        <span class="rank-num">${i + 1}</span>
+        ${thumb(b, 'box')}
+        <span class="rank-name">${esc(b.name)}</span>
+        <span><span class="price">${yen(p.price)}</span></span>
+        <span class="sub">買取最高・${storeCount(b)}店舗</span>
+      </button>`).join('')}</div>
+  </section>`;
+}
+
+function homeArbHtml() {
+  const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff > 0)
+    .sort((a, b) => b.a.diff - a.a.diff).slice(0, 6);
+  if (!rows.length) {
+    return `<section class="section">
+      ${sectionHead('サヤ取り候補', 'coin', 'すべて見る', 'shortcut', 'data-mode="arb"')}
+      <div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングル価格はまだ未登録です。<br>検索タブの「BOX」でBOX買取を確認できます。' : 'サヤ取り候補はまだありません。'}</div>
+    </section>`;
+  }
+  return `<section class="section">
+    ${sectionHead('サヤ取り候補', 'coin', 'すべて見る', 'shortcut', 'data-mode="arb"')}
+    <div class="rail">${rows.map(({ c, a }) => `
+      <button class="rank-card" type="button" data-act="detail" data-kind="card" data-id="${esc(c.id)}">
+        <span class="rank-tag">+${yen(a.diff)}</span>
+        ${thumb(c, 'card')}
+        <span class="rank-name">${esc(c.name)} ${esc(c.rarity || '')}</span>
+        <span><span class="price">${yen(a.buy.price)}</span></span>
+        <span class="sub">${esc((storeById(a.buy.storeId) || {}).short || '')} 買取</span>
+      </button>`).join('')}</div>
+  </section>`;
+}
+
+function homeSellHtml() {
+  const rows = cardsFor(state.game)
+    .map((c) => ({ c, s: cheapestSell(c) }))
+    .filter((x) => x.s)
+    .sort((a, b) => a.s.price - b.s.price)
+    .slice(0, 6);
+  if (!rows.length) return '';
+  return `<section class="section">
+    ${sectionHead('お得な販売価格', 'tag', 'すべて見る', 'shortcut', 'data-mode="card"')}
+    <div class="rail">${rows.map(({ c, s }) => `
+      <button class="rank-card" type="button" data-act="detail" data-kind="card" data-id="${esc(c.id)}">
+        ${thumb(c, 'card')}
+        <span class="rank-name">${esc(c.name)} ${esc(c.rarity || '')}</span>
+        <span><span class="price">${yen(s.price)}</span></span>
+        <span class="sub">${esc((storeById(s.storeId) || {}).short || '')} 販売${s.cond ? '・' + esc(s.cond) : ''}</span>
+      </button>`).join('')}</div>
+  </section>`;
+}
+
+function screenHome() {
+  return `${shortcutsHtml()}
+    ${noticeCardHtml()}
+    ${homeRankingHtml()}
+    ${homeArbHtml()}
+    ${homeSellHtml()}
+    <p class="hint">${esc(state.data.meta.disclaimer)}</p>`;
+}
+
+/* ---------------- search ---------------- */
+
+function cardsFiltered() {
+  const q = state.query.trim().toLowerCase();
+  return cardsFor(state.game)
+    .filter((c) => state.setFilter === 'all' || c.set === state.setFilter)
+    .filter((c) => !q || [c.name, c.code, c.set, c.rarity].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .sort((a, b) => {
+      const pa = bestBuy(a); const pb = bestBuy(b);
+      return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+    });
+}
+function boxesFiltered() {
+  const q = state.query.trim().toLowerCase();
+  return boxesFor(state.game)
+    .filter((b) => !q || [b.name, b.release].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .sort((a, b) => {
+      const pa = bestBuy(a, state.boxCond); const pb = bestBuy(b, state.boxCond);
+      return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+    });
+}
+
+function listRow(kind, item) {
+  const buy = kind === 'box' ? bestBuy(item, state.game === 'pokeca' ? state.boxCond : 'sealed') : bestBuy(item);
+  const st = buy ? storeById(buy.storeId) : null;
+  const m = marketOf(item);
+  return `<button class="list-row" type="button" data-act="detail" data-kind="${kind}" data-id="${esc(item.id)}">
+    ${thumb(item, kind)}
+    <span class="list-main">
+      <span class="list-name">${esc(item.name)}</span>
+      <span class="list-meta">${kind === 'box' ? `BOX・${storeCount(item)}店舗` : `${esc(item.rarity || '')}・${esc(item.code)}`}${m.m ? `・メルカリ ${yen(m.m)}` : ''}</span>
+    </span>
+    <span class="list-right"><span class="price">${buy ? yen(buy.price) : '—'}</span><span class="sub">${st ? esc(st.short) : '未登録'}</span></span>
+    ${icon('chevron', 'chev')}
+  </button>`;
+}
+
+function arbRow(card) {
+  const a = arbOf(card);
+  if (!a) return '';
+  const ss = storeById(a.sell.storeId) || {}; const bs = storeById(a.buy.storeId) || {};
+  const rate = a.sell.price > 0 ? Math.round((a.diff / a.sell.price) * 100) : 0;
+  return `<button class="list-row" type="button" data-act="detail" data-kind="card" data-id="${esc(card.id)}">
+    ${thumb(card, 'card')}
+    <span class="list-main">
+      <span class="list-name">${esc(card.name)} ${esc(card.rarity || '')}</span>
+      <span class="list-meta">${esc(ss.short || '')} ${yen(a.sell.price)} → ${esc(bs.short || '')} ${yen(a.buy.price)}・約${rate}%</span>
+    </span>
+    <span class="list-right"><span class="price">+${yen(a.diff)}</span><span class="sub">差額</span></span>
+    ${icon('chevron', 'chev')}
+  </button>`;
+}
+
+function searchResultsHtml() {
+  if (state.mode === 'card') {
+    const list = cardsFiltered();
+    if (!list.length) {
+      return `<div class="empty">${state.game === 'onepiece'
+        ? 'ワンピースのシングル価格はまだ未登録です。<br>「BOX」に切り替えると、主要BOXの買取を比較できます。'
+        : '一致するカードがありません。'}${state.query ? `<br><small>「${esc(state.query)}」</small>` : ''}</div>`;
+    }
+    return list.map((c) => listRow('card', c)).join('');
+  }
+  if (state.mode === 'box') {
+    const list = boxesFiltered();
+    if (!list.length) return '<div class="empty">一致するBOXがありません。</div>';
+    return list.map((b) => listRow('box', b)).join('');
+  }
+  const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff >= state.minDiff).sort((a, b) => b.a.diff - a.a.diff);
+  if (!rows.length) return `<div class="empty">${state.game === 'onepiece' ? 'ワンピースのシングルはまだデータがありません。' : '条件に合うサヤ取り候補がありません。'}</div>`;
+  return rows.map((x) => arbRow(x.c)).join('');
+}
+
+function resultCountText() {
+  const n = state.mode === 'card' ? cardsFiltered().length
+    : state.mode === 'box' ? boxesFiltered().length
+      : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
+  const order = state.mode === 'arb' ? '仕入れ→買取の差額順' : state.mode === 'box' ? 'BOXの最高買取順' : '最高買取の高い順';
+  return `${n}件・${order}`;
+}
+
+function screenSearch() {
+  const sets = [];
+  cardsFor(state.game).forEach((c) => { if (!sets.includes(c.set)) sets.push(c.set); });
+  const showSets = state.mode === 'card' && sets.length > 1;
+  const chips = showSets
+    ? `<div class="chips">${[`<button class="chip" type="button" data-act="set-filter" data-set="all" aria-pressed="${state.setFilter === 'all'}">すべて</button>`]
+      .concat(sets.map((s) => `<button class="chip" type="button" data-act="set-filter" data-set="${esc(s)}" aria-pressed="${state.setFilter === s}">${esc(s.replace('サンプル枠（弾は未登録）', 'サンプル枠'))}</button>`)).join('')}</div>`
+    : '';
+  const diffChips = state.mode === 'arb'
+    ? `<div class="chips">${[0, 300, 1000, 5000].map((v) => `<button class="chip" type="button" data-act="min-diff" data-v="${v}" aria-pressed="${state.minDiff === v}">${v === 0 ? 'すべて' : '+' + num(v) + '円以上'}</button>`).join('')}</div>`
+    : '';
+  const boxCond = state.mode === 'box' && state.game === 'pokeca'
+    ? `<div class="chips">
+        <button class="chip" type="button" data-act="box-cond" data-cond="sealed" aria-pressed="${state.boxCond === 'sealed'}">シュリンク有</button>
+        <button class="chip" type="button" data-act="box-cond" data-cond="opened" aria-pressed="${state.boxCond === 'opened'}">シュリンク無</button>
+      </div>` : '';
+  return `<div class="searchbar">
+      <div class="search-input-wrap">
+        ${icon('search', 'mag')}
+        <input class="search-input" id="query" type="search" inputmode="search" autocomplete="off" placeholder="カード名・型番・BOX名で検索" value="${esc(state.query)}" aria-label="検索">
+        ${state.query ? `<button class="search-clear" type="button" data-act="clear-query" aria-label="クリア">✕</button>` : ''}
+      </div>
+    </div>
+    <div class="seg3" role="tablist">
+      <button type="button" role="tab" data-act="mode" data-mode="card" aria-selected="${state.mode === 'card'}">カード</button>
+      <button type="button" role="tab" data-act="mode" data-mode="box" aria-selected="${state.mode === 'box'}">BOX</button>
+      <button type="button" role="tab" data-act="mode" data-mode="arb" aria-selected="${state.mode === 'arb'}">サヤ取り</button>
+    </div>
+    ${chips}${diffChips}${boxCond}
+    <div class="count-line" id="countLine">${resultCountText()}</div>
+    <div class="panel" id="searchResults" style="margin-bottom:14px">${searchResultsHtml()}</div>`;
+}
+
+/* ---------------- favorites ---------------- */
+
+function screenFavs() {
+  const keys = favsNow();
+  const items = keys.map((k) => { const { kind, id } = parseKey(k); return { kind, item: findItem(kind, id) }; }).filter((x) => x.item);
+  if (!items.length) {
+    return `<div class="empty" style="margin-top:16px">お気に入りはまだありません。<br><br>商品詳細の右上「保存」を押すと、ここにたまります。</div>`;
+  }
+  const rows = items.map(({ kind, item }) => {
+    const buy = kind === 'box' ? bestBuy(item, 'sealed') : bestBuy(item);
+    return `<div style="display:flex;align-items:center">
+      <div style="flex:1;min-width:0">${listRow(kind, item)}</div>
+      <button class="mini" type="button" data-act="fav" data-kind="${esc(kind)}" data-id="${esc(item.id)}" style="flex:none;margin:0 10px 0 0;padding:8px 10px">解除</button>
+    </div>`;
+  }).join('');
+  return `<div class="count-line">${items.length}件を保存中</div><div class="panel" style="margin-top:10px">${rows}</div>`;
+}
+
+/* ---------------- quote (手持ち見積もり) ---------------- */
+
+function priceAt(item, storeId, cond) {
+  let list = buyOffers(item).filter((o) => o.storeId === storeId);
+  if (item.offers.some((o) => o.type === 'buy' && o.cond === 'sealed')) {
+    list = list.filter((o) => (o.cond || 'sealed') === (cond === 'opened' ? 'opened' : 'sealed'));
+  }
+  return list.length ? Math.max.apply(null, list.map((o) => o.price)) : null;
+}
+
+function quoteTotals() {
+  const list = holdingsNow();
+  const rows = storesFor(state.game).map((s) => {
+    let total = 0; let covered = 0; let units = 0;
+    list.forEach((h) => {
+      const item = findItem(h.kind, h.id);
+      if (!item) return;
+      const p = priceAt(item, s.id, h.cond);
+      if (p != null) { total += p * h.qty; covered += 1; units += h.qty; }
+    });
+    return { store: s, total, covered, units };
+  });
+  return { list, rows };
+}
+
+function holdRow(h, idx) {
+  const item = findItem(h.kind, h.id);
+  if (!item) return '';
+  const buy = bestBuy(item, h.kind === 'box' ? h.cond : undefined);
+  return `<div class="hold-row">
+    ${thumb(item, h.kind)}
+    <div class="hold-main">
+      <div class="hold-name">${esc(item.name)}</div>
+      <div class="hold-meta">${h.kind === 'box' ? `BOX・${h.cond === 'opened' ? 'シュリンク無' : 'シュリンク有'}` : 'カード'}・最高 ${buy ? yen(buy.price) : '—'}</div>
+      ${h.kind === 'box' ? `<button class="cond-btn" type="button" data-act="hold-cond" data-idx="${idx}">${h.cond === 'opened' ? 'シュリンク有で計算' : 'シュリンク無で計算'}</button>` : ''}
+    </div>
+    <div class="qty">
+      <button type="button" data-act="qty-minus" data-idx="${idx}" aria-label="減らす">−</button>
+      <span class="n">${h.qty}</span>
+      <button type="button" data-act="qty-plus" data-idx="${idx}" aria-label="増やす">＋</button>
+      <button type="button" data-act="qty-del" data-idx="${idx}" aria-label="削除" style="font-size:12px;color:#8a8a8e">✕</button>
+    </div>
+  </div>`;
+}
+
+function screenQuote() {
+  const { list, rows } = quoteTotals();
+  const full = rows.filter((r) => list.length > 0 && r.covered === list.length && r.total > 0).sort((a, b) => b.total - a.total);
+  const ranked = rows.slice().sort((a, b) => (b.covered - a.covered) || (b.total - a.total));
+  const best = full[0] || ranked.find((r) => r.total > 0) || null;
+
+  let mTotal = 0; let mUnits = 0; let sTotal = 0; let sUnits = 0; let units = 0;
+  list.forEach((h) => {
+    const item = findItem(h.kind, h.id);
+    if (!item) return;
+    units += h.qty;
+    const { m, s } = marketOf(item);
+    if (m) { mTotal += Math.floor(m * 0.9) * h.qty; mUnits += h.qty; }
+    if (s) { sTotal += s * h.qty; sUnits += h.qty; }
+  });
+
+  const options = [
+    `<optgroup label="BOX">${boxesFor(state.game).map((b) => `<option value="box:${esc(b.id)}">${esc(b.name)}</option>`).join('')}</optgroup>`,
+    cardsFor(state.game).length ? `<optgroup label="カード">${cardsFor(state.game).map((c) => `<option value="card:${esc(c.id)}">${esc(c.name)}${c.rarity ? ' ' + esc(c.rarity) : ''}</option>`).join('')}</optgroup>` : ''
+  ].join('');
+
+  const hero = `<div class="hero">
+    <div class="k">${best ? `いま売るなら ${esc(best.store.name)}` : '手持ちを入れると査定合計が出ます'}</div>
+    <div class="v">${best ? yen(best.total) : '—'}</div>
+    <div class="s">${best ? `${best.units}点・全${list.length}種類` : '下の「追加」からBOX・カードを入れてください'}</div>
+    <div class="row">
+      <span>メルカリ手取り ${mUnits ? yen(mTotal) : '—'}</span>
+      <span>スニダン ${sUnits ? yen(sTotal) : '—'}</span>
+      <span>${full.length ? '全点OK ' + full.length + '店' : '全点OKの店なし'}</span>
+    </div>
+  </div>`;
+
+  const totals = ranked.filter((r) => r.total > 0).map((r) => `
+    <div class="total-row${best && r.store.id === best.store.id ? ' top' : ''}">
+      <div>
+        <div class="total-name">${esc(r.store.short)}${best && r.store.id === best.store.id ? '<span class="crown">いちばん高い</span>' : ''}</div>
+        <div class="total-meta">${esc(r.store.areaKey || r.store.area)}・対応 ${r.covered}/${list.length}種${r.covered < list.length ? '（未対応あり）' : ''}</div>
+      </div>
+      <div class="total-amt">${yen(r.total)}</div>
+    </div>`).join('');
+
+  return `${hero}
+    <section class="section">
+      ${sectionHead('手持ちのBOX・カード', 'calc', list.length ? 'すべて消す' : '', 'hold-clear')}
+      <div class="panel">
+        ${list.map(holdRow).filter(Boolean).join('') || '<div class="empty">まだ空です。下から追加するか、サンプルを入れて試せます。</div>'}
+        ${list.length ? '' : ''}
+        <div class="hold-actions">
+          <button class="btn" type="button" data-act="hold-sample">サンプルを入れる</button>
+        </div>
+        <div class="add-form">
+          <select id="addSelect" aria-label="追加するBOX・カード">${options}</select>
+          <button type="button" data-act="hold-add">追加</button>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      ${sectionHead('店ごとの査定合計', 'building')}
+      <div class="panel">${totals || '<div class="empty">手持ちを入れると、店ごとの合計が出ます。</div>'}</div>
+      <p class="hint">買取価格が登録されている店だけで計算しています。メルカリは販売手数料10%を引いた概算（送料別）。${esc(state.data.meta.marketNote)}</p>
+    </section>`;
+}
+
+/* ---------------- stores & settings ---------------- */
+
+function screenStores() {
+  const stores = storesFor(state.game).map((s) => `
+    <div class="store-row">
+      ${avatar(s)}
+      <div class="sr-main">
+        <div class="sr-name">${esc(s.name)}</div>
+        <div class="sr-meta">${esc(s.areaKey)}・${esc(s.hours)}<br>買取表更新: ${esc(md(s.lastChecked))}</div>
+        <div class="store-tags">${(s.methods || []).map((m) => `<span class="tag2 blue">${esc(m)}</span>`).join('')}</div>
+      </div>
+      <div class="sr-links">
+        <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
+        <a class="mini" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">地図</a>
+      </div>
+    </div>`).join('');
+
+  const notices = (state.data.meta.notices || []).map((n) => `
+    <div class="notice-row">
+      <div class="n-title">${esc(n.title)}</div>
+      <div class="n-body">${esc(n.body)}</div>
+      <div class="n-date">${esc(n.shop)}・${esc(md(n.date))}</div>
+    </div>`).join('');
+
+  const meta = state.data.meta;
+  return `<section class="section">
+      ${sectionHead('店舗一覧', 'building')}
+      <div class="panel">${stores}</div>
+      <p class="hint">愛知の宝島は一宮・稲沢・師勝・長久手・小牧・高蔵寺。大須店は公式の店舗一覧にありません（未確認）。</p>
+    </section>
+    <section class="section">
+      ${sectionHead('店舗からのお知らせ', 'tag')}
+      <div class="panel">${notices || '<div class="empty">お知らせはありません。</div>'}</div>
+    </section>
+    <section class="section">
+      ${sectionHead('このアプリについて', 'gear')}
+      <div class="panel">
+        <div class="settings-row"><span>データ更新</span><span class="val">${esc(meta.updatedAt.slice(0, 16).replace('T', ' '))}</span></div>
+        <div class="settings-row"><span>収録店舗</span><span class="val">${state.data.stores.length}店</span></div>
+        <div class="settings-row"><span>バージョン</span><span class="val">v${esc(meta.version)}・プロトタイプ</span></div>
+        <div class="settings-row"><span>手持ちデータ</span><button class="btn ghost" type="button" data-act="hold-reset" style="padding:6px 10px">初期化</button></div>
+      </div>
+      <p class="hint">${esc(meta.disclaimer)}</p>
+    </section>`;
+}
+
+/* ---------------- detail ---------------- */
+
+function detailOffers(item, kind) {
+  let list = buyOffers(item);
+  if (kind === 'box') list = list.filter((o) => (o.cond || 'sealed') === state.detailCond);
+  if (state.detailMail) list = list.filter((o) => {
+    const s = storeById(o.storeId);
+    return s && (s.methods || []).some((m) => m.indexOf('郵送') >= 0 || m.indexOf('宅配') >= 0);
+  });
+  if (state.detailArea !== 'all') list = list.filter((o) => { const s = storeById(o.storeId); return s && s.areaKey === state.detailArea; });
+  return list.slice().sort((a, b) => b.price - a.price);
+}
+
+function screenDetail() {
+  const { kind, id } = state.detail;
+  const item = findItem(kind, id);
+  if (!item) return '<div class="empty">商品が見つかりません。</div>';
+  pushHist(kind, id);
+
+  const isBox = kind === 'box';
+  const m = marketOf(item);
+  const sealed = isBox ? bestBuy(item, 'sealed') : bestBuy(item);
+  const opened = isBox ? bestBuy(item, 'opened') : null;
+  const best = sealed || bestBuy(item);
+  const bestStore = best ? storeById(best.storeId) : null;
+  const kw = searchKeyword(item, kind);
+
+  const sumLeft = `<div class="sum-card">
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>フリマ相場</span><span class="det">詳細${icon('chevron')}</span></div>
+      <div class="sum-kind">${isBox ? '未開封BOX' : 'シングル'}</div>
+      <div class="sum-big">${yen(m.m)}</div>
+      <div class="sum-note">${m.m ? `手取り目安 ${yen(m.mNet)}・${md(item.marketMeta && item.marketMeta.mercariAsOf)}確認` : 'メルカリ相場は未設定'}</div>
+      ${m.s ? `<div class="sum-mini">スニダン ${yen(m.s)}（${md(item.marketMeta && item.marketMeta.snkrdunkAsOf)}）</div>` : ''}
+    </div>`;
+
+  const sumRight = `<div class="sum-card">
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>名古屋・大須 最高買取</span><span class="det">詳細${icon('chevron')}</span></div>
+      <div class="sum-kind">${isBox ? (state.detailCond === 'opened' ? 'シュリンク無し' : '未開封BOX') : '店頭買取'}</div>
+      <div class="sum-big">${yen(best ? best.price : null)}</div>
+      <div class="sum-note">${bestStore ? `${esc(bestStore.short)}・${storeCount(item)}店舗比較` : '買取価格は未登録'}</div>
+      ${isBox && opened ? `<div class="sum-mini">シュリンク無し ${yen(opened.price)}（${esc((storeById(opened.storeId) || {}).short || '')}）</div>` : ''}
+    </div>`;
+
+  const segTabs = `<div class="seg2">
+      <button type="button" data-act="detail-tab" data-tab="buy" aria-selected="${state.detailTab === 'buy'}">買取価格</button>
+      <button type="button" data-act="detail-tab" data-tab="sell" aria-selected="${state.detailTab === 'sell'}">${isBox ? 'シュリンク比較' : '販売価格・サヤ取り'}</button>
+    </div>`;
+
+  const offers = detailOffers(item, kind);
+  const sellList = sellOffers(item).slice().sort((a, b) => a.price - b.price);
+
+  const buyRows = offers.length
+    ? offers.map((o, i) => {
+      const s = storeById(o.storeId);
+      if (!s) return '';
+      const medal = i === 0 ? '🏆 1位' : i === 1 ? '2位' : i === 2 ? '3位' : '';
+      const ribbon = medal ? `<span class="ribbon" style="${i === 1 ? 'background:linear-gradient(180deg,#e6e9ef,#c9ced9);color:#3c4350' : i === 2 ? 'background:linear-gradient(180deg,#f0d0b3,#d9a97e);color:#4a2c00' : ''}">${medal}</span>` : '';
+      return `<div class="store-card${i === 0 ? ' top' : ''}">
+        ${ribbon}
+        <div class="store-top">
+          ${avatar(s)}
+          <div class="store-main">
+            <div class="store-name">${esc(s.name)}${icon('verify', 'verify')}</div>
+            <div class="store-line">${isBox ? (o.cond === 'opened' ? 'シュリンク無し' : '未開封BOX') : 'シングル買取'}・${esc(s.areaKey)}</div>
+            <div class="store-tags">${(s.methods || []).map((mm) => `<span class="tag2 ${mm.indexOf('郵送') >= 0 ? '' : 'blue'}">${esc(mm)}</span>`).join('')}</div>
+          </div>
+          <div class="store-price"><div class="p">${yen(o.price)}</div><div class="t">${esc(ago(o.asOf))}${o.source === 'sample' ? '・サンプル' : ''}</div></div>
+        </div>
+        <div class="store-actions">
+          <a class="mini x" href="https://x.com/${esc(s.x)}" target="_blank" rel="noopener noreferrer">X</a>
+          <a class="mini" href="${esc(xBuyUrl(s.id))}" target="_blank" rel="noopener noreferrer">買取表</a>
+          <a class="mini blue" href="${esc(mapUrl(s))}" target="_blank" rel="noopener noreferrer">${icon('map')}地図</a>
+        </div>
+      </div>`;
+    }).join('')
+    : '<div class="empty">条件に合う店舗がありません。フィルタを外してみてください。</div>';
+
+  const sellCards = sellList.map((o) => {
+    const s = storeById(o.storeId);
+    if (!s) return '';
+    return `<div class="store-card">
+      <div class="store-top">
+        ${avatar(s)}
+        <div class="store-main"><div class="store-name">${esc(s.name)}</div><div class="store-line">販売価格${o.cond ? '・状態' + esc(o.cond) : ''}</div></div>
+        <div class="store-price"><div class="p">${yen(o.price)}</div><div class="t">${esc(ago(o.asOf))}</div></div>
+      </div>
+    </div>`;
+  }).join('');
+
+  const arb = arbOf(item);
+  const arbCard = arb ? `<div class="store-card top">
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>サヤ取り</span></div>
+      <div class="sum-big">+${yen(arb.diff)}</div>
+      <div class="sum-note">${esc((storeById(arb.sell.storeId) || {}).short || '')} ${yen(arb.sell.price)} で仕入れ → ${esc((storeById(arb.buy.storeId) || {}).short || '')} ${yen(arb.buy.price)} で売却</div>
+    </div>` : '';
+
+  const boxCompare = `<div class="store-card">
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>シュリンク有無の比較</span></div>
+      <div class="sum-mini" style="font-size:13.5px;line-height:2">
+        未開封 ${yen(sealed ? sealed.price : null)}（${esc((storeById(sealed ? sealed.storeId : '') || {}).short || '—')}）<br>
+        シュリンク無し ${yen(opened ? opened.price : null)}（${esc((storeById(opened ? opened.storeId : '') || {}).short || '—')}）
+      </div>
+      <p class="hint" style="padding:8px 0 0">ホムラはシュリンク有BOXが原則減額ゼロ対象。シュリ無は状態で減額されます。</p>
+    </div>`;
+
+  const sellBlock = isBox ? boxCompare : ((sellCards || arbCard) ? sellCards + arbCard : '<div class="empty">販売価格のデータがありません。</div>');
+
+  const rows = state.detailTab === 'buy' ? buyRows : sellBlock;
+
+  return `<div class="detail-wrap">
+    <div class="detail-product">
+      ${thumb(item, kind)}
+      <div class="detail-info">
+        <div class="detail-name">${esc(item.name)}</div>
+        <div class="detail-dash">—</div>
+        <div class="chip-row">
+          <span class="chip2">${isBox ? 'BOX' : 'カード'}</span>
+          ${item.rarity ? `<span class="chip2">${esc(item.rarity)}</span>` : ''}
+          ${item.code && item.code !== '—' ? `<span class="chip2">${esc(item.code)}</span>` : ''}
+        </div>
+        <div class="fav-count">${storeCount(item)}店舗で買取・${sellOffers(item).length}件の販売価格</div>
+      </div>
+    </div>
+    <div class="actions3">
+      <a class="act red" href="${mercariUrl(kw)}" target="_blank" rel="noopener noreferrer">${icon('tag')}メルカリ相場</a>
+      <a class="act black" href="${snkrdunkUrl(kw)}" target="_blank" rel="noopener noreferrer">スニダン で検索</a>
+      <button class="act blue" type="button" data-act="detail-quote">${icon('calc')}売るナビ</button>
+    </div>
+    <div class="summary2">${sumLeft}${sumRight}</div>
+    ${segTabs}
+    <div class="filter-row">
+      <button class="fchip" type="button" data-act="detail-mail" aria-pressed="${state.detailMail}"><span class="box" style="${state.detailMail ? 'background:#1f6bff;border-color:#1f6bff;color:#fff' : ''}">${state.detailMail ? '✓' : ''}</span>郵送買取</button>
+      <select id="areaSelect" class="fchip" aria-label="エリア" style="appearance:none;padding-right:26px;background-image:none">
+        ${AREAS.map((a) => `<option value="${a === 'すべて' ? 'all' : a}" ${state.detailArea === (a === 'すべて' ? 'all' : a) ? 'selected' : ''}>エリア ${a}</option>`).join('')}
+      </select>
+      <a class="map-btn" href="${bestStore ? esc(mapUrl(bestStore)) : '#'}" target="_blank" rel="noopener noreferrer">${icon('map')}地図表示</a>
+    </div>
+    ${isBox ? `<div class="filter-row" style="border-top:.5px solid var(--line)">
+      <button class="fchip" type="button" data-act="detail-cond" data-cond="sealed" aria-pressed="${state.detailCond === 'sealed'}">未開封</button>
+      <button class="fchip" type="button" data-act="detail-cond" data-cond="opened" aria-pressed="${state.detailCond === 'opened'}">シュリンク無し</button>
+    </div>` : ''}
+    <div class="rank-list">${rows}</div>
+    <p class="hint">${esc(state.data.meta.disclaimer)}</p>
+  </div>`;
+}
+
+/* ---------------- sheet ---------------- */
+
+function openSheet(html) {
+  state.sheet = html;
+  const wrap = document.getElementById('sheetWrap');
+  document.getElementById('sheetBody').innerHTML = html;
+  wrap.hidden = false;
+}
+function closeSheet() {
+  state.sheet = null;
+  document.getElementById('sheetWrap').hidden = true;
+}
+
+function gameSheetHtml() {
+  return `<div class="sheet-handle"></div><div class="sheet-title">トレカを切り替え</div>
+    ${state.data.games.map((g) => `<button class="sheet-item" type="button" data-act="game-set" data-game="${esc(g.id)}" aria-selected="${state.game === g.id}">
+      <span class="gp-ico">${GAME_ICON[g.id] || '🎴'}</span><span>${esc(g.label === 'ポケカ' ? 'ポケモンカード' : 'ワンピースカード')}</span>
+      ${state.game === g.id ? `<span class="check">✓</span>` : ''}
+    </button>`).join('')}`;
+}
+
+function histSheetHtml() {
+  const keys = histNow();
+  const rows = keys.map((k) => { const { kind, id } = parseKey(k); return { kind, item: findItem(kind, id) }; }).filter((x) => x.item);
+  return `<div class="sheet-handle"></div><div class="sheet-title">最近見た商品</div>
+    ${rows.length ? rows.map(({ kind, item }) => {
+      const b = kind === 'box' ? bestBuy(item, 'sealed') : bestBuy(item);
+      return `<button class="history-item" type="button" data-act="detail" data-kind="${esc(kind)}" data-id="${esc(item.id)}">
+        <span><span class="h-name">${esc(item.name)}</span><br><span class="h-date">${kind === 'box' ? 'BOX' : esc(item.rarity || 'カード')}</span></span>
+        <span class="price">${yen(b ? b.price : null)}</span>
+      </button>`;
+    }).join('') : '<div class="empty">まだ履歴がありません。</div>'}`;
+}
+
+/* ---------------- render ---------------- */
+
+function render(scroll) {
+  document.getElementById('appHeader').innerHTML = headerHtml();
+  document.getElementById('tabbar').innerHTML = tabbarHtml();
+  document.getElementById('ctaSlot').innerHTML = ctaHtml();
+  document.body.classList.toggle('has-cta', state.tab === 'home' && !state.detail);
+  const view = document.getElementById('view');
+  if (state.detail) view.innerHTML = screenDetail();
+  else if (state.tab === 'home') view.innerHTML = screenHome();
+  else if (state.tab === 'search') view.innerHTML = screenSearch();
+  else if (state.tab === 'favs') view.innerHTML = screenFavs();
+  else if (state.tab === 'quote') view.innerHTML = screenQuote();
+  else view.innerHTML = screenStores();
+  if (scroll) window.scrollTo(0, 0);
+}
+
+function renderSearchResults() {
+  const el = document.getElementById('searchResults');
+  if (!el) { render(); return; }
+  el.innerHTML = searchResultsHtml();
+  const c = document.getElementById('countLine');
+  if (c) c.textContent = resultCountText();
+}
+
+/* ---------------- toast ---------------- */
+
+let toastTimer = null;
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 1700);
+}
+
+/* ---------------- navigation ---------------- */
+
+function goDetail(kind, id) {
+  state.detail = { kind, id };
+  state.detailTab = 'buy';
+  state.detailMail = false;
+  state.detailArea = 'all';
+  state.detailCond = 'sealed';
+  history.pushState({ detail: itemKey(kind, id) }, '');
+  render(true);
+}
+
+function goBack() {
+  if (history.state && history.state.detail) { history.back(); return; }
+  state.detail = null;
+  render(true);
+}
+
+window.addEventListener('popstate', () => {
+  if (state.detail) { state.detail = null; render(true); }
+});
+
+/* ---------------- events ---------------- */
+
+function idxOf(el) {
+  const row = el.closest('[data-idx]');
+  return row ? Number(row.getAttribute('data-idx')) : -1;
+}
+
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-act]');
+  if (!el) return;
+  const act = el.getAttribute('data-act');
+
+  switch (act) {
+    case 'tab': {
+      state.tab = el.getAttribute('data-tab');
+      state.detail = null;
+      state.open.clear();
+      if (e.target.closest('.sheet')) closeSheet();
+      render(true);
+      return;
+    }
+    case 'shortcut': {
+      const mode = el.getAttribute('data-mode');
+      if (mode) { state.mode = mode; state.tab = 'search'; state.query = ''; state.setFilter = 'all'; state.detail = null; }
+      render(true);
+      return;
+    }
+    case 'game-sheet': openSheet(gameSheetHtml()); return;
+    case 'game-set': {
+      const g = el.getAttribute('data-game');
+      if (g !== state.game) {
+        state.game = g;
+        state.query = '';
+        state.setFilter = 'all';
+        state.detail = null;
+        state.mode = 'card';
+        try { localStorage.setItem(LS.game, g); } catch (err) { /* noop */ }
+      }
+      closeSheet();
+      render(true);
+      return;
+    }
+    case 'sheet-close': closeSheet(); return;
+    case 'hist-sheet': openSheet(histSheetHtml()); return;
+    case 'cta-quote': state.tab = 'quote'; state.detail = null; render(true); return;
+    case 'detail': goDetail(el.getAttribute('data-kind'), el.getAttribute('data-id')); if (state.sheet) closeSheet(); return;
+    case 'back': goBack(); return;
+    case 'fav': {
+      const kind = el.getAttribute('data-kind');
+      const id = el.getAttribute('data-id');
+      const arr = favsNow();
+      const key = itemKey(kind, id);
+      const i = arr.indexOf(key);
+      if (i >= 0) { arr.splice(i, 1); toast('お気に入りから外しました'); }
+      else { arr.push(key); toast('お気に入りに保存しました'); }
+      save(LS.favs, state.favs);
+      render();
+      return;
+    }
+    case 'detail-tab': state.detailTab = el.getAttribute('data-tab'); render(); return;
+    case 'detail-mail': state.detailMail = !state.detailMail; render(); return;
+    case 'detail-cond': state.detailCond = el.getAttribute('data-cond'); render(); return;
+    case 'detail-quote': {
+      const { kind, id } = state.detail;
+      const list = holdingsNow();
+      const cond = kind === 'box' ? 'sealed' : '';
+      const found = list.find((h) => h.kind === kind && h.id === id && h.cond === cond);
+      if (found) found.qty = Math.min(99, found.qty + 1);
+      else list.push({ kind, id, qty: 1, cond });
+      save(LS.holdings, state.holdings);
+      state.detail = null;
+      state.tab = 'quote';
+      render(true);
+      toast('見積もりに追加しました');
+      return;
+    }
+    case 'mode': state.mode = el.getAttribute('data-mode'); render(true); return;
+    case 'set-filter': state.setFilter = el.getAttribute('data-set'); render(); return;
+    case 'min-diff': state.minDiff = Number(el.getAttribute('data-v')) || 0; render(); return;
+    case 'box-cond': state.boxCond = el.getAttribute('data-cond'); render(); return;
+    case 'clear-query': state.query = ''; render(); {
+      const q = document.getElementById('query'); if (q) q.focus();
+    } return;
+    case 'qty-plus': case 'qty-minus': {
+      const i = idxOf(el);
+      const list = holdingsNow();
+      if (!list[i]) return;
+      list[i].qty += act === 'qty-plus' ? 1 : -1;
+      if (list[i].qty < 1) list.splice(i, 1);
+      save(LS.holdings, state.holdings);
+      render();
+      return;
+    }
+    case 'qty-del': {
+      const i = idxOf(el);
+      const list = holdingsNow();
+      if (!list[i]) return;
+      list.splice(i, 1);
+      save(LS.holdings, state.holdings);
+      render();
+      return;
+    }
+    case 'hold-cond': {
+      const i = idxOf(el);
+      const list = holdingsNow();
+      if (!list[i]) return;
+      list[i].cond = list[i].cond === 'opened' ? 'sealed' : 'opened';
+      save(LS.holdings, state.holdings);
+      render();
+      return;
+    }
+    case 'hold-add': {
+      const sel = document.getElementById('addSelect');
+      if (!sel || !sel.value) return;
+      const [kind, id] = sel.value.split(':');
+      const list = holdingsNow();
+      const cond = kind === 'box' ? 'sealed' : '';
+      const found = list.find((h) => h.kind === kind && h.id === id && h.cond === cond);
+      if (found) found.qty = Math.min(99, found.qty + 1);
+      else list.push({ kind, id, qty: 1, cond });
+      save(LS.holdings, state.holdings);
+      render();
+      toast('追加しました');
+      return;
+    }
+    case 'hold-sample': {
+      state.holdings[state.game] = clone((state.data.demoHoldings || {})[state.game] || []);
+      save(LS.holdings, state.holdings);
+      render();
+      toast('サンプルを入れました');
+      return;
+    }
+    case 'hold-clear': {
+      state.holdings[state.game] = [];
+      save(LS.holdings, state.holdings);
+      render();
+      toast('空にしました');
+      return;
+    }
+    case 'hold-reset': {
+      state.holdings[state.game] = clone((state.data.demoHoldings || {})[state.game] || []);
+      save(LS.holdings, state.holdings);
+      render();
+      toast('手持ちを初期化しました');
+      return;
+    }
+    default: return;
+  }
+});
+
+document.addEventListener('change', (e) => {
+  if (e.target && e.target.id === 'areaSelect') {
+    state.detailArea = e.target.value;
+    render();
+  }
+});
+
+document.addEventListener('input', (e) => {
+  if (e.target && e.target.id === 'query') {
+    state.query = e.target.value;
+    renderSearchResults();
+  }
+});
+
+/* ---------------- boot ---------------- */
+
+async function init() {
+  try {
+    const res = await fetch('data.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    state.data = await res.json();
+  } catch (err) {
+    document.getElementById('view').innerHTML = `<div class="empty" style="margin-top:20px">データ（data.json）を読み込めませんでした。<br><br>ローカルで見るときは、このフォルダで<br><b>python3 -m http.server</b><br>を実行してから開いてください。<br><br><small>${esc(err.message)}</small></div>`;
+    return;
+  }
+  loadPrefs();
+  render();
+}
+
+init();

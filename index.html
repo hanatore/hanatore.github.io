@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f7f9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="トレカナビ名古屋">
+<meta name="description" content="名古屋・大須のトレカ買取価格とフリマ相場をまとめて比較する個人用アプリ（プロトタイプ）">
+<title>トレカナビ名古屋</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header" id="appHeader"></header>
+<main id="view" class="view" aria-live="polite"></main>
+<div id="ctaSlot"></div>
+<nav class="tabbar" id="tabbar" aria-label="メインメニュー"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="sheet-backdrop" data-act="sheet-close"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="メニュー"><div id="sheetBody"></div></div>
+</div>
+<noscript><p style="padding:24px;text-align:center">この画面はJavaScriptを有効にすると表示されます。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
