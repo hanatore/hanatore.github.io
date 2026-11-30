@@ -911,18 +911,18 @@ function guaranteeBlock(storeId, withHead) {
   if (!list.length) return '';
   const s = storeById(storeId);
   if (!s) return '';
-  const sorted = list.slice().sort((a, b) => b.amount - a.amount);
-  const src = sorted[0].sourceUrl || `https://x.com/${s.x}`;
+  const first = list[0];
+  const src = first.sourceUrl || `https://x.com/${s.x}`;
   const shown = new Set();
   return `<section class="section">
     ${withHead === false ? '' : sectionHead('最低保証', 'verify')}
     <div class="panel">
       <div class="g-head">
         ${avatar(s)}
-        <div class="g-head-main"><div class="g-store">${esc(s.name)}</div><div class="g-src">${esc(md(sorted[0].asOf))}時点・店の公式告知${sorted[0].note ? '・' + esc(sorted[0].note) : ''}</div></div>
+        <div class="g-head-main"><div class="g-store">${esc(s.name)}</div><div class="g-src">${esc(md(first.asOf))}時点・店の公式告知${first.note ? '・' + esc(first.note) : ''}</div></div>
         <a class="mini x" style="flex:none;padding:7px 10px" href="${esc(src)}" target="_blank" rel="noopener noreferrer">告知</a>
       </div>
-      ${sorted.map((g) => {
+      ${list.map((g) => {
     const conds = (g.conditions || []).filter((c) => { if (shown.has(c)) return false; shown.add(c); return true; });
     return `<div class="g-tier">
         <div class="g-tier-top"><span class="g-tier-label">${esc(g.label)}</span><span class="g-tier-amt">${g.amount == null ? '実施中' : yen(g.amount) + '〜'}</span></div>
