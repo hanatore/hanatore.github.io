@@ -2,8 +2,8 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.0",
-  "updatedAt": "2026-11-30T17:52:00+09:00",
-  "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜30に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+  "updatedAt": "2026-12-01T11:15:00+09:00",
+  "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-01に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
    "シンソク X @shinsoku_price 11/30 減額なしPSA買取情報（ポケカPSA10 サポート表・高額ピカチュウ表／https://x.com/shinsoku_price/status/2127031060366303720）",
@@ -57,9 +57,26 @@
    "トレカプラザ55 大須アメ横店 X @tp_evolution 11/27 ハドウシーカー買取（MUR 30,000）・11/28 新弾WANTED（SAR 7,000）（https://x.com/tp_evolution/status/2126179287615279173）",
    "トレカキャンプ大須 X @Torecacamp_buy 11/30 14:16 ハドウシーカー買取表（MUR/SR/SAR/AR／https://x.com/Torecacamp_buy/status/2127270536845926834）",
    "トレカキャンプ大須 X @Torecacamp_buy 11/29 MEGAシリーズ ポケモンSAR買取更新（https://x.com/Torecacamp_buy/status/2126987179897569383）",
-   "プレイズ（お宝創庫グループ）シングル買取価格検索 本部POS価格（2026-11-30 17:21 時点・状態A・https://www.otakarasouko.com/traca_kaitori/）"
+   "プレイズ（お宝創庫グループ）シングル買取価格検索 本部POS価格（2026-11-30 17:21 時点・状態A・https://www.otakarasouko.com/traca_kaitori/）",
+   "シンソク X @shinsoku_price 12/01 ポケカ未開封BOX買取表（https://x.com/shinsoku_price/status/2127397400117703078）",
+   "ラントゥ（Runto）公式HP 買取カート価格（2026-12-01 10:40取得・在庫あり分）",
+   "買取ルデヤ 公式 ポケモンカード買取価格表（2026-12-01 10:41現在）",
+   "トレカバンク 郵送買取リスト（2026-12-01取得）",
+   "晴れる屋2 公式ポケカ買取リスト（2026-12-01 09:41更新）",
+   "森森買取 公式サイト（2026-12-01 更新・据え置き確認）",
+   "プレイズ（お宝創庫グループ）本部POS価格（2026-12-01 10:22 生成・状態A）",
+   "おたちゅう。秋葉原5号店 買取価格表（行更新11/27のまま・据え置き確認）",
+   "トレカキャンプ X @Torecacamp_buy 11/30 ハドウシーカー買取表（2026.11.30／据え置き確認済み）"
   ],
   "notices": [
+   {
+    "date": "2026-12-01",
+    "shop": "朝の10:30組",
+    "game": "pokeca",
+    "storeId": "",
+    "title": "12/01朝の更新：ハドウシーカーが朝の店でそろって値下げ📉／晴れる屋2はメガレックウザMURが¥41,000に",
+    "body": "シンソク12/01表・ラントゥHP・ルデヤ（10:41現在）・トレカバンク・晴れる屋2（09:41更新）を反映しました。ハドウシーカーはシンソク¥6,500→¥6,000、ルデヤ¥6,200→¥6,000、トレカバンク¥6,700→¥6,200、ラントゥ¥6,500→¥6,200と朝の店はそろって下げ。名古屋の最高値は据え置きのネクストジェン¥6,800（11/29）とサムライ¥6,700（11/30）なので、売るならこの2店がまだ上です。インフェルノXはシンソクが¥17,000→¥13,500（-3,500）と大きく下げ、最高値はコダック屋¥16,000（11/29）。シングルは晴れる屋2でメガレックウザex MURが¥40,000→¥41,000、リーリエの決心SARが¥9,500→¥10,000で名古屋1位に。ピカチュウex SARは¥16,000→¥15,000に下がりました。"
+   },
    {
     "date": "2026-11-30",
     "shop": "愛知の店頭シングル拡充",
@@ -147,14 +164,6 @@
     "game": "pokeca",
     "title": "Vault名古屋を追加（大須・PSA買取／全国郵送買取・即日現金）",
     "body": "名古屋市中区大須3-11-29 ハユネ山田2F、13:00-20:00（受付19:30まで）。PSA鑑定品の買取が中心でGoldin公式パートナー。全国郵送買取はLINE（lin.ee/MyGvEhM）で申込。XはPSA10の入荷情報が中心で価格表の画像はなく、公開の「買取状況」シートは査定ステータスのため価格は未収録。"
-   },
-   {
-    "date": "2026-11-30",
-    "shop": "買取番長",
-    "storeId": "bancho",
-    "game": "pokeca",
-    "title": "11/30買取表：30th CELEBRATION 15,200／14,200（-300）・ハドウシーカーは据え置き6,500／6,000",
-    "body": "30th CELEBRATION シュリ有¥15,200・無¥14,200（前日¥15,500／¥14,500から-¥300）、ハドウシーカー ¥6,500／¥6,000（据え置き）、ストームエメラルダ ¥6,400／¥5,400、アビスアイ ¥6,200／¥5,500、ニンジャスピナー ¥6,800／¥6,200、ムニキスゼロ ¥7,000／¥6,500、インフェルノX ¥14,000／¥9,000、メガブレイブ ¥6,500（シュリ無は買取不可）、メガシンフォニア ¥6,000（シュリ無不可）、超電ブレイカー ¥26,000／¥16,000、楽園ドラゴーナ ¥14,500／¥10,000、メガドリームex ¥9,800／¥9,400、ブラックボルト ¥21,000／¥16,000、ホワイトフレア ¥21,000／¥15,000、熱風のアリーナ ¥17,200／¥12,000、ロケット団の栄光 ¥20,800／¥17,000、テラスタルフェスex ¥15,000／¥13,500。151 BOXは表になし。30th関連：FUTURISTIC BOX ¥43,000、エーフィ&ブラッキー プレミアムデッキセット ¥8,000、9種セット ¥10,800。営業14:30-20:30。"
    }
   ]
  },
@@ -206,7 +215,7 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。",
    "sourceType": "actual",
    "methods": [
@@ -271,7 +280,7 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "ポケカ専門。サイトで在庫・販売価格を確認（連続アクセスは429）。",
    "sourceType": "actual",
    "methods": [
@@ -293,7 +302,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "Xは @osu_clabo（旧 @oosu_clabo）。ポケカ・ワンピ両方の買取表を投稿。",
    "sourceType": "actual",
    "methods": [
@@ -315,7 +324,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-29",
+   "lastChecked": "2026-12-01",
    "note": "当選品の店頭受取はX当選DM直接提示＋前金。代理は規約上不可。",
    "sourceType": "actual",
    "methods": [
@@ -428,7 +437,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "お宝創庫グループ。2026-07-09オープン。買取価格はグループ本部POS価格をWebで公開（全店共通・状態A）。Xで最新弾の買取表を投稿。",
    "sourceType": "actual",
    "methods": [
@@ -451,7 +460,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "お宝創庫堀田店の2F。対戦スペース64席・駐車場54台（お宝創庫と共用）。買取はグループ本部POS価格（全店共通・状態A）。",
    "sourceType": "actual",
    "methods": [
@@ -474,7 +483,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "名古屋駅太閤通口から徒歩3分（1Fすき家が目印）。買取はグループ本部POS価格（全店共通・状態A）。",
    "sourceType": "actual",
    "methods": [
@@ -564,7 +573,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "名古屋に店舗はなく、店頭買取は神田店・西川口店のみ。全国から郵送買取を受け付け（ポケカBOX6個以上・カートン1箱から着払い可、連絡なしの着払いは拒否）。申込時の価格で買取し翌日午前着まで価格保証、入金は到着後3〜5営業日。再シュリンク品は着払い返送。",
    "sourceType": "actual",
    "methods": [
@@ -587,7 +596,7 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。ハドウシーカー¥6,800・151¥47,000は11/29 16:06に受付終了。旧裏BOXは別枠の高額買取表（最高¥24,000,000）。11/29のPSA表はピカチュウのプロモ約96枚のみで、札に型番がなく同一名の別絵柄が多いためPSA10比較には収録していない（BOXとシングルのみ）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。",
    "sourceType": "actual",
    "methods": [
@@ -611,7 +620,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。",
    "sourceType": "actual",
    "methods": [
@@ -728,7 +737,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "PSA10と未開封BOXだけを買い取る郵送専門店。買取5万円以上で全国送料無料（着払い・沖縄離島も可、5万円未満は当社負担の送料を差し引き）。申込時の価格を翌々日17時まで保証、到着当日に査定〜振込（最短30分・混雑時最大4営業日）、振込手数料は店負担。LINE完結・会員登録不要・24時間申込OKで、身分証もLINEで画像送付。買取表に残数（募集点数）が出るので締切判断ができる。",
    "sourceType": "actual",
    "methods": [
@@ -751,7 +760,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-29",
+   "lastChecked": "2026-12-01",
    "note": "ポケカBOX約450種＋PSA10＋シングルで計2万点以上をWebに掲載（シュリンクなしBOXも別価格）。買取合計3,000円以上で送料無料（基本は客負担・レターパック/ダンボール対象、初回はキャッシュバック特典あり）。支払いは振込ではなく本人限定現金書留で、承諾から3営業日以内・手数料なし。LINE申込で会員登録不要、18歳以上（高校生可）。棚卸などで買取を一時停止する日があるので、発送前にXの告知を確認。",
    "sourceType": "actual",
    "methods": [
@@ -775,7 +784,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-29",
+   "lastChecked": "2026-12-01",
    "note": "公式サイトの買取商品一覧が現在0件のため、価格の一次情報はX @ko7kory の毎日画像表（11/29投稿）。郵送は事前予約→注文番号をLINE送信→受付確認後に発送。12BOX以上（または1カートン）・シングル合計10万円以上はヤマト着払い可。到着日検品後に当日中振込（遅くとも翌日）。価格保証は12:00〜18:30の予約＋当日発送＋翌日14〜16時着の3条件で、初回は住民票（3ヶ月以内）同梱が必要。PSA10の取扱は表になし（BOX・シングル・旧裏が中心）。",
    "sourceType": "actual",
    "methods": [
@@ -799,7 +808,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "ポケカBOX＋PSA10＋ワンピBOXを毎日Webで更新。PSA10と高額シングルは郵送買取のみの専用窓口（九段北のポケカシングル買取センター宛・他カテゴリと同梱不可、対象はPSA10のみ）。着払いOK（ヤマト160サイズ以下、新品は5点以上かつ10万円以上などの条件あり）。入金は金額連絡メールから2〜5営業日。店頭なら即フリ（手数料0.5%・最短10分）や預かり（最大12ヶ月・年率上乗せ）も選べる。",
    "sourceType": "actual",
    "methods": [
@@ -825,7 +834,7 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
+   "lastChecked": "2026-12-01",
    "note": "承認メールが出た時点で価格保証（承認後は値上がり・値下がりとも変更なし、キャンセル不可）。送料は元払いの自己負担で、着払いは受取拒否。承認当日中に「翌日午前中着」指定で発送するのが保証条件。初回は住民票の原本を同梱、会員登録＋Web申込が必要。入金は到着後 翌営業日〜7営業日・振込手数料無料。",
    "sourceType": "actual",
    "methods": [
@@ -3106,11 +3115,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 40000,
-     "asOf": "2026-11-30",
+     "price": 41000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M6 113/076 MUR"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／113/076 MUR"
     },
     {
      "storeId": "playze_osu",
@@ -3169,11 +3178,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 16000,
-     "asOf": "2026-11-30",
+     "price": 17000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M6 110/076 SAR"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／110/076 SAR"
     },
     {
      "storeId": "playze_osu",
@@ -3781,11 +3790,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 16000,
-     "asOf": "2026-11-30",
+     "price": 15000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M2a 234/193 SAR"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／234/193 SAR"
     },
     {
      "storeId": "playze_osu",
@@ -3961,11 +3970,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 7200,
-     "asOf": "2026-11-30",
+     "price": 7500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M2a 237/193 SAR"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／237/193 SAR"
     },
     {
      "storeId": "playze_osu",
@@ -4213,11 +4222,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 9500,
-     "asOf": "2026-11-30",
+     "price": 10000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M1L 091/063 SAR"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／091/063 SAR"
     },
     {
      "storeId": "playze_osu",
@@ -4393,11 +4402,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 17000,
-     "asOf": "2026-11-30",
+     "price": 16000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（11/30 11:11更新）／M6a 142/103 -"
+     "note": "晴れる屋2 公式ポケカ買取リスト（12/01 09:41更新）／142/103 -"
     },
     {
      "storeId": "playze_osu",
@@ -4520,31 +4529,31 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6200,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-30",
+     "price": 5600,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -4608,11 +4617,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 6700,
-     "asOf": "2026-11-30",
+     "price": 6200,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "未開封BOX（シュリンク付き）／残り80点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（シュリンク付き）／残り2010点"
     },
     {
      "storeId": "otachu",
@@ -4658,11 +4667,11 @@
      "storeId": "rudeya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
-     "note": "11/30 公式買取価格"
+     "note": "ルデヤ公式 ポケモンカード買取価格表（2026-12-01 10:41現在）"
     }
    ]
   },
@@ -4767,21 +4776,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-30",
+     "price": 15000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c30th-celebration%e3%80%8d/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥13,500（HP表記は¥13,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 13000,
-     "asOf": "2026-11-30",
+     "price": 14000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c30th-celebration%e3%80%8d/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥13,500（HP表記は¥13,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -4798,10 +4807,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14800,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -4905,11 +4914,11 @@
      "storeId": "rudeya",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-11-30",
+     "price": 13500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
-     "note": "11/30 公式買取価格"
+     "note": "ルデヤ公式 ポケモンカード買取価格表（2026-12-01 10:41現在）"
     }
    ]
   },
@@ -5015,20 +5024,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%83%96%e3%83%ac%e3%82%a4/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-11-30",
+     "price": 5500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%83%96%e3%83%ac%e3%82%a4/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -5044,11 +5053,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-11-30",
+     "price": 6200,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -5222,21 +5231,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-30",
+     "price": 14000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a7%e3%83%ab/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPではシュリンク有は在庫切れ表示（X 11/30は¥15,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 11000,
-     "asOf": "2026-11-30",
+     "price": 12500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%a4%e3%83%b3%e3%83%95%e3%82%a7%e3%83%ab/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPではシュリンク有は在庫切れ表示（X 11/30は¥15,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -5252,11 +5261,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 17000,
-     "asOf": "2026-11-30",
+     "price": 13500,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -5432,20 +5441,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac-3/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 13500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac-3/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -5462,10 +5471,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -5650,20 +5659,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 43000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83%e3%83%88/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 38000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83%e3%83%88/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -5680,10 +5689,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 40000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -5838,20 +5847,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 26000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 18000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%ef%bc%86%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -5868,10 +5877,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 26000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -6056,20 +6065,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-18/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-18/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -6085,11 +6094,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-30",
+     "price": 14800,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -6258,7 +6267,7 @@
      "asOf": "2026-11-30",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-22/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000"
+     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000／12/01もHPの同一URLは「拡張パックデラックス」商品（ボックス23,000/20,000）で通常BOX価格は未確認"
     },
     {
      "storeId": "runto",
@@ -6268,7 +6277,7 @@
      "asOf": "2026-11-30",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-22/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000"
+     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／HPに『拡張パックデラックス』表記の別商品¥23,000あり／X 11/30は有¥21,500・無¥19,000／12/01もHPの同一URLは「拡張パックデラックス」商品（ボックス23,000/20,000）で通常BOX価格は未確認"
     },
     {
      "storeId": "koduckya",
@@ -6285,10 +6294,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 21000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -6466,7 +6475,7 @@
      "asOf": "2026-11-30",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-21/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／12/01もHPの同一URLは「拡張パックデラックス」商品（ボックス23,000/20,000）で通常BOX価格は未確認"
     },
     {
      "storeId": "runto",
@@ -6476,7 +6485,7 @@
      "asOf": "2026-11-30",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-21/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／12/01もHPの同一URLは「拡張パックデラックス」商品（ボックス23,000/20,000）で通常BOX価格は未確認"
     },
     {
      "storeId": "koduckya",
@@ -6493,10 +6502,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -6681,20 +6690,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-20/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-20/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -6710,11 +6719,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 19300,
-     "asOf": "2026-11-30",
+     "price": 19000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -6880,20 +6889,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 17000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-19/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 14000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%b9%e3%82%ab%e3%83%bc%e3%83%ac%e3%83%83%e3%83%88%e3%83%90%e3%82%a4%e3%82%aa%e3%83%ac%e3%83%83-19/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -6909,11 +6918,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 17000,
-     "asOf": "2026-11-30",
+     "price": 16800,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -7107,20 +7116,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a0%e3%83%8b%e3%82%ad%e3%82%b9%e3%82%bc/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 6500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a0%e3%83%8b%e3%82%ad%e3%82%b9%e3%82%bc/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -7136,11 +7145,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-30",
+     "price": 6900,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -7343,21 +7352,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6800,
-     "asOf": "2026-11-30",
+     "price": 6500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%8b%e3%83%b3%e3%82%b8%e3%83%a3%e3%82%b9/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥6,000表記（HPは¥6,500・ペリペリ無¥6,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6200,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%8b%e3%83%b3%e3%82%b8%e3%83%a3%e3%82%b9/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30投稿はシュリンク無¥6,000表記（HPは¥6,500・ペリペリ無¥6,000）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -7374,10 +7383,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -7471,11 +7480,11 @@
      "storeId": "rudeya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
-     "note": "11/30 公式買取価格"
+     "note": "ルデヤ公式 ポケモンカード買取価格表（2026-12-01 10:41現在）"
     }
    ]
   },
@@ -7581,20 +7590,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%82%a2%e3%83%93%e3%82%b9%e3%82%a2%e3%82%a4-5-21/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af-%e3%82%a2%e3%83%93%e3%82%b9%e3%82%a2%e3%82%a4-5-21/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -7611,10 +7620,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -7807,21 +7816,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-11-30",
+     "price": 6200,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a0%e3%82%a8/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-30",
+     "price": 5500,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a0%e3%82%a8/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -7837,11 +7846,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-30",
+     "price": 5800,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -7935,11 +7944,11 @@
      "storeId": "rudeya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://kaitori-rudeya.com/category/detail/114",
-     "note": "11/30 公式買取価格"
+     "note": "ルデヤ公式 ポケモンカード買取価格表（2026-12-01 10:41現在）"
     }
    ]
   },
@@ -8044,21 +8053,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-30",
+     "price": 6000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%82%b7%e3%83%b3%e3%83%95/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-mega-%e6%8b%a1%e5%bc%b5%e3%83%91%e3%83%83%e3%82%af%e3%80%8c%e3%83%a1%e3%82%ac%e3%82%b7%e3%83%b3%e3%83%95/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -8075,10 +8084,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -8272,20 +8281,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 10000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%ef%be%8e%ef%be%9f%ef%bd%b9%ef%be%93%ef%be%9d%ef%bd%b6%ef%bd%b0%ef%be%84%ef%be%9e%ef%bd%b9%ef%be%9e%ef%bd%b0%ef%be%91-%e3%83%8f%e3%82%a4%e3%82%af%e3%83%a9%e3%82%b9%e3%83%91%e3%83%83%e3%82%af%e3%80%8em/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 9000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/%ef%be%8e%ef%be%9f%ef%bd%b9%ef%be%93%ef%be%9d%ef%bd%b6%ef%bd%b0%ef%be%84%ef%be%9e%ef%bd%b9%ef%be%9e%ef%bd%b0%ef%be%91-%e3%83%8f%e3%82%a4%e3%82%af%e3%83%a9%e3%82%b9%e3%83%91%e3%83%83%e3%82%af%e3%80%8em/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "koduckya",
@@ -8302,10 +8311,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 9500,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/shinsoku_price/status/2127244224798380397",
-     "note": "シンソク 11/30 未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127397400117703078",
+     "note": "シンソク X 12/01 ポケカ未開封BOX買取表（無制限・減額なし／シュリンク破れ・箱潰れも同額）"
     },
     {
      "storeId": "samurai",
@@ -8473,10 +8482,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%91%e3%83%83%e3%82%af-%e7%a5%9e%e3%81%ae%e6%94%af%e9%85%8d%e3%80%90op-18%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -8595,10 +8604,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 9000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-one-piece-heroines-edition%e3%80%90eb-03/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -8737,11 +8746,11 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-30",
+     "price": 7000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/ne-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-one-piece-heroines-edition-vol-2%e3%80%90eb-05/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -8880,7 +8889,7 @@
      "asOf": "2026-11-30",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%91%e3%83%83%e3%82%af-%e4%b8%96%e7%95%8c%e6%9c%80%e5%bc%b7%e3%81%ae%e6%88%a6%e5%a3%ab/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40時点：表示¥6,800だが在庫切れ＝受付停止中）"
     },
     {
      "storeId": "shinsoku",
@@ -8989,10 +8998,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e6%b1%ba%e6%88%a6%e3%81%ae%e5%88%bb%e3%80%90op-16%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9121,10 +9130,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-egghead-crisis%e3%80%90eb-04%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9243,10 +9252,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%82%a8%e3%82%af%e3%82%b9%e3%83%88%e3%83%a9%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-anime25th-collection%e3%80%90eb-02%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9291,11 +9300,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 28000,
-     "asOf": "2026-11-30",
+     "price": 26000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "Anime 25th collection／残り10点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（テープ付き）／残り10点"
     },
     {
      "storeId": "otachu",
@@ -9375,10 +9384,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e3%83%a1%e3%83%a2%e3%83%aa%e3%82%a2%e3%83%ab%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e3%80%90eb-01%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9413,11 +9422,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-30",
+     "price": 19000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "メモリアルコレクション EB01／残り10点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（テープ付き）／残り10点"
     },
     {
      "storeId": "otachu",
@@ -9488,10 +9497,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 35000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-%e6%96%b0%e6%99%82%e4%bb%a3%e3%81%ae%e4%b8%bb%e5%bd%b9/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9611,10 +9620,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 25000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-romance-dawn-%e3%80%90op-01%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9668,11 +9677,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 33500,
-     "asOf": "2026-11-30",
+     "price": 31000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "ROMANCE DAWN／残り10点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（テープ付き）／残り10点"
     },
     {
      "storeId": "otachu",
@@ -9752,10 +9761,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-the-best%e3%80%90prb-01%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9800,11 +9809,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-30",
+     "price": 18000,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "THE BEST PRB-01／残り10点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（テープ付き）／残り10点"
     },
     {
      "storeId": "otachu",
@@ -9884,10 +9893,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product/one-piece-%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0-the-best-vol-2%e3%80%90prb-02%e3%80%91/",
-     "note": "ラントゥ公式HP 買取カート価格（2026-11-30 12:40取得）／公式X 11/30のONE PIECE買取投稿と同額"
+     "note": "ラントゥ公式HP 買取カート価格（2026-12-01 10:40取得）"
     },
     {
      "storeId": "shinsoku",
@@ -9932,11 +9941,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 9200,
-     "asOf": "2026-11-30",
+     "price": 8800,
+     "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "THE BEST Vol.2／残り10点"
+     "note": "トレカバンク郵送買取リスト（2026-12-01取得）／未開封BOX（テープ付き）／残り10点"
     },
     {
      "storeId": "otachu",

@@ -110,7 +110,7 @@ scenarios = [
     ("onepiece box search", "state.tab='search'; state.mode='box'; state.query=''; render();", ['神の支配','Heroines Edition','新時代の主役']),
     ("onepiece detail", "state.detail={kind:'box',id:'op18'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['神の支配','買取ホムラ','¥6,400']),
     ("detail box megadream", "state.detail={kind:'box',id:'megadream'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガドリームex','コダック屋','¥10,000']),
-    ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ','¥6,500']),
+    ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ','¥6,200']),
     ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク','¥38,100']),
     ("detail card koduckya", "state.detail={kind:'card',id:'mega-lucario-mur'}; state.detailArea='大須'; render();", ['メガルカリオZ ex','コダック屋','¥35,000']),
     # ---- v2 features ----
@@ -138,7 +138,7 @@ scenarios = [
     ("aichi search m6", "state.detail=null; state.page=null; state.tab='search'; state.mode='card'; state.setFilter='M6 ストームエメラルダ'; state.band='all'; state.query=''; render();", ['メガレックウザex', f'{len(m6_cards)}件']),
     ("aichi search m5", "state.setFilter='M5 アビスアイ'; render();", ['メガダークライex', f'{len(m5_cards)}件']),
     ("aichi rayquaza detail", "state.setFilter='all'; state.detail={kind:'card',id:'m6-rayquaza-mur'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガレックウザex', '竜星名古屋', '¥60,000', f"店舗差 最大¥{comma(rayquaza_sp['diff'])}"]),
-    ("aichi lugia detail", "state.detail={kind:'card',id:'m6a-lugia'}; render();", ['ルギア', '晴れる屋2', '¥17,000', f"店舗差 最大¥{comma(lugia_sp['diff'])}"]),
+    ("aichi lugia detail", "state.detail={kind:'card',id:'m6a-lugia'}; render();", ['ルギア', '晴れる屋2', '¥16,000', f"店舗差 最大¥{comma(lugia_sp['diff'])}"]),
     ("aichi girafull store", "state.detail=null; state.page={type:'store',id:'girafull'}; state.storeKind='card'; state.band='all'; state.query=''; render();", ['GIRAFULL', f'シングル {len(girafile_cards)}件', 'メガルカリオZex']),
     ("aichi arashi store", "state.page={type:'store',id:'arashi'}; state.storeKind='card'; render();", ['竜星の嵐 名古屋店', 'シングル', '¥40,000']),
     # ---- v2 onepiece gap ----
