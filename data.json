@@ -2,7 +2,7 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.3",
-  "updatedAt": "2026-12-01T14:45:00+09:00",
+  "updatedAt": "2026-12-01T15:05:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-01に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
@@ -77,9 +77,18 @@
    "トレカ専門店 リプレイ名古屋大須店 X @replay_oosu 12/01 30th Celebration未開封BOX ¥16,000ピックアップ買取（当日のみ有効・受付13:30〜・シュリ付きのみ／https://x.com/replay_oosu/status/2127608528022184245）",
    "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 12/01 12:54 BOX買取表（2026年12月1日更新・10種／https://x.com/PDG_nagoya/status/2127612304829435946）",
    "買取ホムラ 公式サイト ポケカBOX買取表・ワンピBOX買取表 最終更新 2026-12-01 12:11（https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/ ・https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/）",
-   "アムタフ（AMTAF）名古屋大須店 営業時間 水〜日12:00-19:30・月火定休（公式告知に合わせて表記修正）"
+   "アムタフ（AMTAF）名古屋大須店 営業時間 水〜日12:00-19:30・月火定休（公式告知に合わせて表記修正）",
+   "トレカ専門店 リプレイ名古屋大須店 X @replay_oosu 12/01 13:31 PSA10超強化買取表（当日のみ有効・受付13:30〜／画像9枚を原寸DL→絵柄と名前・価格を目視照合／https://x.com/replay_oosu/status/2127621651353477138）"
   ],
   "notices": [
+   {
+    "date": "2026-12-01",
+    "shop": "トレカ専門店 リプレイ名古屋大須店",
+    "game": "pokeca",
+    "storeId": "replay",
+    "title": "リプレイ 12/01 PSA10表：ポンチョ・ごっこ系とVMAX勢が軒並み微減（マリオ¥5,000,000／ポンチョ ゲッコウガ¥3,200,000）",
+    "body": "12/01 13:31のPSA10超強化買取表（当日のみ有効・受付13:30〜）から、登録済み38枚を更新しました。マリオピカチュウ 5,100,000→5,000,000、ルイージ 2,720,000→2,650,000、ポンチョを着たピカチュウはゲッコウガ 3,270,000→3,200,000、リザードン 2,610,000→2,500,000、バンギラス 2,580,000→2,450,000、レックウザ 2,280,000→2,200,000、コイキングのポンチョ 1,950,000→1,930,000、ギャラドスごっこ 1,920,000→1,900,000、スカル団ごっこ 2,200,000→2,150,000とそろって下げ。サポートSRはリーリエ 2,150,000→2,100,000、アセロラ 1,530,000で据え置き、オカルトマニアは670,000→680,000と上がりました。TAG TEAMはラティアス&ラティオス 930,000→915,000、コイキング&ホエルオー 305,000→295,000、アルセウス&ディアルガ&パルキア 190,000→180,000。VMAX勢もシャワーズ・サンダース 950,000前後→930,000、レックウザ 920,000→880,000、ブースター 720,000→705,000、ブラッキー 710,000→700,000など微減です。なお今日の表に載っていないリザードンVMAX（¥1,700,000）・リザードンV・ゲンガーGX・メガリザードンEXなどは11/30の価格のまま残しています。"
+   },
    {
     "date": "2026-12-01",
     "shop": "14時以降の更新組（サムライ・番長・リプレイ・PDG）",
@@ -10876,15 +10885,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 1150000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 1183000,
@@ -10919,6 +10919,15 @@
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
      "note": "11/30 公式（PSA10）"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 1130000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -10942,15 +10951,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 550000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 553000,
@@ -10958,6 +10958,15 @@
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
      "note": "残26点"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 535000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -10981,15 +10990,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 410000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "otachu",
      "type": "buy",
      "price": 360000,
@@ -10997,6 +10997,15 @@
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
      "note": "行更新 11/23"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 400000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11020,15 +11029,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 245000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 248000,
@@ -11045,6 +11045,15 @@
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
      "note": "行更新 11/23"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 235000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11068,15 +11077,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 240000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 257000,
@@ -11093,6 +11093,15 @@
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
      "note": "行更新 11/23"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 230000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11116,15 +11125,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 230000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 233000,
@@ -11141,6 +11141,15 @@
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
      "note": "行更新 11/23"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 230000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11212,15 +11221,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 5100000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 5141000,
@@ -11237,6 +11237,15 @@
      "source": "actual",
      "sourceUrl": "https://torecaclub.com/",
      "note": "11/30 今日の買取価格"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 5000000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11260,15 +11269,6 @@
      "note": "シンソク 11/30 PSA10買取表（減額なし・郵送可）"
     },
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 2720000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "torecabank",
      "type": "buy",
      "price": 2619000,
@@ -11285,6 +11285,15 @@
      "source": "actual",
      "sourceUrl": "https://torecaclub.com/",
      "note": "11/30 今日の買取価格"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 2650000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11301,11 +11310,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 2150000,
-     "asOf": "2026-11-30",
+     "price": 2100000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11323,10 +11332,10 @@
      "storeId": "replay",
      "type": "buy",
      "price": 1530000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11343,11 +11352,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 670000,
-     "asOf": "2026-11-30",
+     "price": 680000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11364,11 +11373,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 400000,
-     "asOf": "2026-11-30",
+     "price": 380000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11383,15 +11392,6 @@
    "image": "./assets/psa/rp2-00.jpg",
    "offers": [
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 970000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "morimori",
      "type": "buy",
      "price": 883800,
@@ -11399,6 +11399,15 @@
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
      "note": "11/30 公式（PSA10 シャワーズVMAX）"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 930000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11413,15 +11422,6 @@
    "image": "./assets/psa/rp2-01.jpg",
    "offers": [
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 950000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "morimori",
      "type": "buy",
      "price": 851600,
@@ -11429,6 +11429,15 @@
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
      "note": "11/30 公式（PSA10 サンダースVMAX）"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 930000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11445,11 +11454,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 720000,
-     "asOf": "2026-11-30",
+     "price": 705000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11466,11 +11475,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 920000,
-     "asOf": "2026-11-30",
+     "price": 880000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11487,11 +11496,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 710000,
-     "asOf": "2026-11-30",
+     "price": 700000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11508,11 +11517,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 354000,
-     "asOf": "2026-11-30",
+     "price": 345000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11529,11 +11538,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 183000,
-     "asOf": "2026-11-30",
+     "price": 182000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11550,11 +11559,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 113000,
-     "asOf": "2026-11-30",
+     "price": 110000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11571,11 +11580,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 95000,
-     "asOf": "2026-11-30",
+     "price": 91000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11592,11 +11601,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 55000,
-     "asOf": "2026-11-30",
+     "price": 53000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11611,15 +11620,6 @@
    "image": "./assets/psa/rp3-00.jpg",
    "offers": [
     {
-     "storeId": "replay",
-     "type": "buy",
-     "price": 930000,
-     "asOf": "2026-11-30",
-     "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
-    },
-    {
      "storeId": "morimori",
      "type": "buy",
      "price": 847200,
@@ -11627,6 +11627,15 @@
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
      "note": "11/30 公式（PSA10 ラティアス&ラティオスGX）"
+    },
+    {
+     "storeId": "replay",
+     "type": "buy",
+     "price": 915000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11664,11 +11673,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 505000,
-     "asOf": "2026-11-30",
+     "price": 500000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11686,10 +11695,10 @@
      "storeId": "replay",
      "type": "buy",
      "price": 415000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11706,11 +11715,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 475000,
-     "asOf": "2026-11-30",
+     "price": 460000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11727,11 +11736,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 280000,
-     "asOf": "2026-11-30",
+     "price": 260000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11748,11 +11757,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 255000,
-     "asOf": "2026-11-30",
+     "price": 250000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11770,10 +11779,10 @@
      "storeId": "replay",
      "type": "buy",
      "price": 230000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11790,11 +11799,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 305000,
-     "asOf": "2026-11-30",
+     "price": 295000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11811,11 +11820,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 190000,
-     "asOf": "2026-11-30",
+     "price": 180000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11832,11 +11841,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 3270000,
-     "asOf": "2026-11-30",
+     "price": 3200000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11853,11 +11862,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 2610000,
-     "asOf": "2026-11-30",
+     "price": 2500000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11874,11 +11883,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 2580000,
-     "asOf": "2026-11-30",
+     "price": 2450000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11895,11 +11904,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 2280000,
-     "asOf": "2026-11-30",
+     "price": 2200000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11916,11 +11925,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 1950000,
-     "asOf": "2026-11-30",
+     "price": 1930000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11937,11 +11946,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 1920000,
-     "asOf": "2026-11-30",
+     "price": 1900000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11958,11 +11967,11 @@
     {
      "storeId": "replay",
      "type": "buy",
-     "price": 2200000,
-     "asOf": "2026-11-30",
+     "price": 2150000,
+     "asOf": "2026-12-01",
      "source": "actual",
-     "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
-     "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+     "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
