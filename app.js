@@ -1006,14 +1006,19 @@ function storeBuyOffer(item, storeId, kind) {
 
 /* 店舗ページを開いたとき、データがある種別を最初に表示する */
 function defaultStoreKind(storeId) {
-  const has = (kind) => {
+  const count = (kind) => {
     const pool = kind === 'box' ? boxesFor(state.game) : kind === 'psa' ? psaFor(state.game) : cardsFor(state.game);
-    return pool.some((it) => (it.offers || []).some((o) => o.type === 'buy' && o.storeId === storeId));
+    return pool.reduce((n, it) => n + (it.offers || []).filter((o) => o.type === 'buy' && o.storeId === storeId).length, 0);
   };
-  if (has('card')) return 'card';
-  if (has('box')) return 'box';
-  if (has('psa')) return 'psa';
-  return 'card';
+  // いちばん取扱いの多い種別（同数なら カード → BOX → PSA の順）で開く
+  const kinds = ['card', 'box', 'psa'];
+  let best = 'card';
+  let bestN = 0;
+  for (const k of kinds) {
+    const n = count(k);
+    if (n > bestN) { best = k; bestN = n; }
+  }
+  return best;
 }
 
 function storePageRows(kind) {
