@@ -2,7 +2,7 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.0",
-  "updatedAt": "2026-12-01T11:15:00+09:00",
+  "updatedAt": "2026-12-01T13:00:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-01に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
@@ -11,7 +11,6 @@
    "リプレイ名古屋大須店 X @replay_oosu 11/30 PSA10超強化買取表7枚（当日のみ有効・受付13:30〜／https://x.com/replay_oosu/status/2127255354816037142）",
    "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 11/30 ワンピースPSA10買取表（https://x.com/PDG_nagoya/status/2127249504512758159）",
    "買取番長 X @KaitoriBancho 11/30 ポケカPSA保証（PSA10 AR/CHR ¥4,000・PSA9 ¥2,000／https://x.com/KaitoriBancho/status/2127267748011253942）",
-   "トレカマスター大須万松寺通店 X @TCG_Master_Osu 買取表（2026-11-28/29）",
    "買取EXPO X @kaitoriexpo 11月29日買取価格（2026-11-29）",
    "買取ホムラ 公式サイト ポケカBOX買取表 最終更新 2026-11-29 15:36",
    "買取ホムラ 公式サイト ワンピースBOX買取表 最終更新 2026-11-29 12:11",
@@ -66,9 +65,18 @@
    "森森買取 公式サイト（2026-12-01 更新・据え置き確認）",
    "プレイズ（お宝創庫グループ）本部POS価格（2026-12-01 10:22 生成・状態A）",
    "おたちゅう。秋葉原5号店 買取価格表（行更新11/27のまま・据え置き確認）",
-   "トレカキャンプ X @Torecacamp_buy 11/30 ハドウシーカー買取表（2026.11.30／据え置き確認済み）"
+   "トレカキャンプ X @Torecacamp_buy 11/30 ハドウシーカー買取表（2026.11.30／据え置き確認済み）",
+   "トレカマスター大須万松寺通店 X @TCG_Master_Osu 12/01 超高額買取WANTED（ポケカ=M7ハドウシーカー中心45枚・12/01更新版／https://x.com/TCG_Master_Osu/status/2127592032797687895）"
   ],
   "notices": [
+   {
+    "date": "2026-12-01",
+    "shop": "トレマス大須（トレカマスター大須万松寺通店）",
+    "storeId": "toremasu",
+    "game": "pokeca",
+    "title": "トレマス大須 12/01更新：ハドウシーカーの買取表を反映（メガルカリオZex MUR ¥33,000）",
+    "body": "12/01更新版の超高額買取WANTED（画像2枚・M7ハドウシーカー中心45枚）から、登録済みの17枚を更新。メガルカリオZexはMUR ¥33,000／SAR ¥8,800／SR ¥1,200／RR ¥200、メガガブリアスZex SAR ¥3,300・SR ¥400、メガアブソルZex SAR ¥3,500・SR ¥700、シンボラーex SAR ¥800、コルニの本気 SAR ¥2,200・SR ¥600、マキシの熱血 SAR ¥1,500、テレパス超エネルギー SR ¥850、ARはカメックス¥800・キュウコン¥300・リオル¥300・レジギガス¥150。未開封BOXの買取表は12/01は出ていないため、トレマス大須のBOX価格は引き続き空欄。"
+   },
    {
     "date": "2026-12-01",
     "shop": "朝の10:30組",
@@ -193,8 +201,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-29",
-   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新。",
+   "lastChecked": "2026-12-01",
+   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新（12/01はポケカ「超高額買取WANTED」画像2枚＝M7ハドウシーカー中心45枚）。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -1806,6 +1814,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/KoDuckYa/status/2126188497656791187",
      "note": "コダック屋 Xシングル買取表 11/27／114/078 MUR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 33000,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -1905,6 +1922,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/tp_evolution/status/2126485879363686866",
      "note": "トレプラ大須アメ横 X新弾WANTED 11/27-28／110/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 8800,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -1995,6 +2021,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／108/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 3500,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2076,6 +2111,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／111/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 3300,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2148,6 +2192,15 @@
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
      "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-01 10:22生成）／112/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 2200,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2220,6 +2273,15 @@
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
      "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-01 10:22生成）／113/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 1500,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2292,6 +2354,15 @@
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
      "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-01 10:22生成）／109/078 SAR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 800,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2382,6 +2453,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／096/078 SR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 1200,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2463,6 +2543,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／105/078 SR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 850,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2535,6 +2624,15 @@
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
      "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-01 10:22生成）／101/078 SR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 600,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2616,6 +2714,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／093/078 SR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 700,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2697,6 +2804,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／098/078 SR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 400,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2778,6 +2894,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
      "note": "アムタフ名古屋大須 X買取表画像 11/29／081/078 AR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 800,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2859,6 +2984,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
      "note": "アムタフ名古屋大須 X買取表画像 11/29／080/078 AR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 300,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -2940,6 +3074,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
      "note": "アムタフ名古屋大須 X買取表画像 11/29／085/078 AR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 300,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -3021,6 +3164,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126872414319697979",
      "note": "アムタフ名古屋大須 X買取表画像 11/29／090/078 AR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 150,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
@@ -3093,6 +3245,15 @@
      "source": "actual",
      "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
      "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／M7 057/078 RR"
+    },
+    {
+     "storeId": "toremasu",
+     "type": "buy",
+     "price": 200,
+     "asOf": "2026-12-01",
+     "source": "actual",
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
+     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
     }
    ]
   },
