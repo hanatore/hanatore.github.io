@@ -1,11 +1,19 @@
 {
  "meta": {
   "app": "ハナトレ！名古屋",
-  "version": "0.8.4",
-  "updatedAt": "2026-12-02T13:35:00+09:00",
+  "version": "0.8.5",
+  "updatedAt": "2026-12-02T14:55:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-02に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
+   "買取サムライ X @kaitori_samurai 12/02 14:00頃 ポケモン①BOX買取表（ハドウシーカー6,800／30th15,600／15135,000ほか／https://x.com/kaitori_samurai/status/2127991016540283303）",
+   "買取番長 X @KaitoriBancho 12/02 14:12 ポケカBOX買取表・14:13 30th CELEBRATION・14:11 ワンピBOX表（OP-18 6,600／https://x.com/KaitoriBancho/status/2127994693585912138）",
+   "GIRAFULL名古屋大須 X @GIRAFULL_nagoya 12/02 ポケカ買取表WANTED 3枚（メガルカリオZex MUR40,000・SAR11,000／https://x.com/GIRAFULL_nagoya/status/2127990587454607495）",
+   "買取ホムラ 公式サイト ポケカBOX買取表 最終更新 2026-12-02 12:14（59種・ハドウシーカー6,500／30th16,200）",
+   "買取ホムラ 公式サイト ワンピースBOX買取表 最終更新 2026-12-02 12:14（OP-18 5,200／OP-01 30,000）",
+   "KoDuckYa 大須店 X @KoDuckYa 12/02 14:35 減額なしBOX買取表（151 34,000・インフェルノX 12,500／https://x.com/KoDuckYa/status/2128001023931490620）",
+   "PDG Collector's Shop 名古屋駅前店 X @PDG_nagoya 12/02 13:40 BOX買取表（2026年12月2日更新・30th14,000／https://x.com/PDG_nagoya/status/2127977581110829291）",
+   "リプレイ名古屋大須店 X @replay_oosu 12/02は店休日（12/01夜の告知・次営業日12/03）",
    "シンソク X @shinsoku_price 11/30 減額なしPSA買取情報（ポケカPSA10 サポート表・高額ピカチュウ表／https://x.com/shinsoku_price/status/2127031060366303720）",
    "PSA専用アカウント @shinsoku_psa（11/30時点でX上404のため、同内容を @shinsoku_price の上記投稿で確認）",
    "リプレイ名古屋大須店 X @replay_oosu 11/30 PSA10超強化買取表7枚（当日のみ有効・受付13:30〜／https://x.com/replay_oosu/status/2127255354816037142）",
@@ -103,6 +111,22 @@
    "おたちゅう。秋葉原5号店 ポケカBOX買取表（2026年12月1日付のまま・12/02 13:35確認／https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/）"
   ],
   "notices": [
+   {
+    "date": "2026-12-02",
+    "shop": "14:35枠（14時以降更新組）",
+    "game": "pokeca",
+    "storeId": "",
+    "title": "12/02午後：サムライはハドウシーカー6,800・30th15,600、番長は6,700/16,000、ホムラは30th16,200で最高値更新／コダック屋はインフェルノX12,500へ",
+    "body": "14時以降更新の買取サムライ・買取番長・GIRAFULL・買取ホムラ・KoDuckYa・PDGを反映しました。ハドウシーカーはサムライ6,600→6,800（現在の名古屋最高値）、番長6,100→6,700、ホムラ6,000→6,500、コダック屋は表に掲載がなく据え置き。30th CELEBRATIONはホムラ15,500→16,200が最高値、番長15,500→16,000、サムライ14,800→15,600、コダック屋15,000→14,600。151はコダック屋が38,000→34,000へ下げ（受付再開）、サムライ・ホムラは35,000据え置き。値下げはKoDuckYaが大きく、インフェルノX16,000→12,500、ロケット団19,000→17,000、ホワイトフレア20,000→18,000、熱風16,500→15,600、メガドリームex10,000→9,200。GIRAFULLはハドウシーカーのメガルカリオZex MURが35,000→40,000、SAR7,500→11,000と大幅UP。リプレイは12/02が店休日のため、12/01当日限りの30th¥16,000ピックアップとPSA10表は「当日限りで受付終了」と明記しました（価格は最終確認値として残しています）。竜星の嵐・トレマス大須・トレカキャンプ（シングル）・おたちゅうは12/02のポケカ買取表が未投稿のため据え置きです。"
+   },
+   {
+    "date": "2026-12-02",
+    "shop": "14:35枠（ワンピース）",
+    "game": "onepiece",
+    "storeId": "",
+    "title": "12/02午後ワンピ：番長OP-18 6,400→6,600、ホムラはOP-18 5,200・OP-01 30,000・EB-01 18,800へ微調整",
+    "body": "買取番長は12/02のワンピ買取表でOP-18 未開封BOXを6,400→6,600に更新。買取ホムラは12/02 12:14更新でOP-18 5,500→5,200、OP-01 30,500→30,000、EB-01 19,000→18,800（他は据え置き）。リプレイは12/02店休日、PDGは12/02のBOX表にワンピBOXの掲載がありません。"
+   },
    {
     "date": "2026-12-02",
     "shop": "13:25枠（13時以降更新組）",
@@ -388,7 +412,7 @@
     "onepiece"
    ],
    "lastChecked": "2026-12-02",
-   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新（12/01はポケカ「超高額買取WANTED」画像2枚＝M7ハドウシーカー中心45枚）。12/02は13:35時点で買取表の投稿がなく、12/01版を維持。",
+   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新（12/01はポケカ「超高額買取WANTED」画像2枚＝M7ハドウシーカー中心45枚）。12/02は14:40時点でポケカ買取表の投稿がなく（遊戯王の販売情報のみ）、12/01版を維持。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -410,7 +434,7 @@
     "pokeca"
    ],
    "lastChecked": "2026-12-02",
-   "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。 12/02は13:35時点でシングル買取表の投稿がなく12/01版を維持。PSA10買取表は12/02に更新（画像2枚・24/12/02更新表記）だが、当アプリはトレカキャンプのPSA10データ未収録のため今回は取り込まず。",
+   "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。12/02はPSA10買取表（画像2枚・12/02更新）とスタン汎用買取（リオルSVM¥700・テレパス超エネルギーM3¥500）のみで、シングル買取表は12/01版を維持。当アプリはトレカキャンプのPSA10データ未収録。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -452,8 +476,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-29",
-   "note": "買取専門。公式サイトでBOX買取表を毎日更新。5BOX以上送料無料・シュリンク有は減額ゼロ対象。",
+   "lastChecked": "2026-12-02",
+   "note": "買取専門。公式サイトでBOX買取表を毎日更新（12/02は12:14更新・ポケカ59種）。5BOX以上送料無料・シュリンク有は減額ゼロ対象。12/02はハドウシーカー6,500・30th16,200と上昇、ストームエメラルダが買取再開（6,000/5,600）。",
    "sourceType": "actual",
    "methods": [
     "店頭買取",
@@ -585,8 +609,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
-   "note": "大須で現金買取・郵送可。5BOX以上で対面取引可。申込は公式LINE、DM不可。",
+   "lastChecked": "2026-12-02",
+   "note": "大須で現金買取・郵送可。5BOX以上で対面取引可。申込は公式LINE、DM不可。12/02 14:00頃のBOX表はハドウシーカー6,800・30th15,600など。",
    "sourceType": "actual",
    "methods": [
     "店頭買取",
@@ -700,8 +724,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
-   "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。11/30投稿：AR/CHR保証¥180（MEGAシリーズ除く・同一カード30枚まで）、PSA10（AR/CHR）¥4,000保証／PSA9（AR/CHR）¥2,000保証（画像更新日2026.11.16・同一カードお一人5枚まで・状態により減額）。",
+   "lastChecked": "2026-12-02",
+   "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。12/02 14:12の表はハドウシーカー6,700・30th16,000（シュリ無14,500）。PSA10（AR/CHR）¥4,000保証／PSA9（AR/CHR）¥2,000保証（画像更新日2026.11.16・同一カードお一人5枚まで・状態により減額）。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -790,8 +814,8 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新（12/01はPSA10表のみでBOX表は未投稿）。ハドウシーカー¥6,800・151¥47,000は11/29 16:06に受付終了。旧裏BOXは別枠の高額買取表（最高¥24,000,000）。11/29のPSA表はピカチュウのプロモ約96枚のみで、札に型番がなく同一名の別絵柄が多いためPSA10比較には収録していない（BOXとシングルのみ）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。",
+   "lastChecked": "2026-12-02",
+   "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。12/02 14:35の減額なしBOX表でハドウシーカー以外のBOXを更新（インフェルノX¥12,500・メガドリームex¥9,200など値下げ、151は¥34,000で受付再開）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。PSA10表は12/02も更新（当アプリはPSAデータ未収録）。",
    "sourceType": "actual",
    "methods": [
     "店頭買取",
@@ -861,8 +885,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
-   "note": "店頭買取。買取受付は当日のX告知どおり（11/30は13:30〜・当日のみ有効）。11/30の買取表はPSA10鑑定品の「超強化買取表」7枚のみで、未開封BOX・未鑑定シングルの価格表は公開されていない。PSA10は1枚から高額買取、状態・相場・在庫で変動、ダメージ大は買取不可。11/30のPSA10表70枚のうち、名古屋の店頭で扱う主要50枚（サポート・ブイズVMAX・TAG TEAM・ポンチョピカチュウ・リザードン系）を収録。",
+   "lastChecked": "2026-12-02",
+   "note": "店頭買取。12/02(水)は店休日（次営業日12/03(木)12:00〜、郵送・DMは12/03から順次）。買取受付は当日のX告知どおり（12/01は13:30〜・当日のみ有効）。PSA10は1枚から高額買取、状態・相場・在庫で変動、ダメージ大は買取不可。12/01の30th¥16,000ピックアップは当日限りで終了したためBOXオファーから削除。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -884,8 +908,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-11-30",
-   "note": "PSA鑑定品とシングル中心の買取（旧裏・カードeも買取）。11/30はPSA10のワンピース表（50枚）と遊戯王表を公開。ポケカBOX・未鑑定シングルの表はこの日の投稿からは確認できず価格は未収録。ワンピPSA10表は上位20枚（2,334,000〜25,000）を収録。買取表に載っていない商品は買取対象外、枚数限定。販売品の全国郵送対応あり（送料別）。",
+   "lastChecked": "2026-12-02",
+   "note": "名古屋市中村区椿町14-12 セントラルWEST名駅ビル5F、13:00-20:00（買取受付19:30まで）・月曜は15:00開店。PSA10と旧裏・カードe・ヴァイスの買取が中心。12/02 13:40のBOX表は30th¥14,000・熱風¥14,000・MEGAドリームex¥8,000・ニンジャスピナー¥5,000（楽園ドラゴーナは12/02表に掲載なし）。PSA10表はポケモン・ワンピとも図版のみで、当アプリは名駅のワンピPSA10 20枚のみ収録。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -955,7 +979,7 @@
     "onepiece"
    ],
    "lastChecked": "2026-12-02",
-   "note": "ポケカBOX約450種＋PSA10＋シングルで計2万点以上をWebに掲載（シュリンクなしBOXも別価格）。買取合計3,000円以上で送料無料（基本は客負担・レターパック/ダンボール対象、初回はキャッシュバック特典あり）。支払いは振込ではなく本人限定現金書留で、承諾から3営業日以内・手数料なし。LINE申込で会員登録不要、18歳以上（高校生可）。棚卸などで買取を一時停止する日があるので、発送前にXの告知を確認。 12/02 13:35時点の公式表は「2026年12月1日 買取情報」のまま（12/02更新なし）。",
+   "note": "宅配買取（秋葉原5号店）。公式サイトのポケカBOX表は「2026年12月1日 買取情報」のまま（12/02更新なし、12/01の実データで収録済み）。",
    "sourceType": "actual",
    "methods": [
     "郵送買取",
@@ -1074,8 +1098,8 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-11-30",
-   "note": "2025年4月オープンのトレカ専門店。買取表はXで「WANTED」形式の画像（1枚ずつ／3×3の一覧）で更新し、11/30はハドウシーカーのMUR・SAR・SR・AR・RRを全種掲載。旧裏・ADV・eカードの高価買取表も投稿している。",
+   "lastChecked": "2026-12-02",
+   "note": "2025年4月オープンのトレカ専門店。買取表はXで「WANTED」形式の画像で更新。12/02はハドウシーカーのMUR¥40,000（11/30の¥35,000からUP）・SAR¥11,000・SR¥1,800・RR¥500。旧裏・ADV・eカードの高価買取表も投稿している。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -1095,8 +1119,8 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-11-29",
-   "note": "名駅エリア最大150席のTCG専門店。ポケカはXのテキスト買取表で高価買取を告知（11/29ハドウシーカー、11/28 MUR/SAR）。11/29のハドウシーカーはMUR¥40,000・SAR¥8,000・SR¥1,000・RR¥300で、名古屋の店頭では最高値クラス。",
+   "lastChecked": "2026-12-02",
+   "note": "名駅エリア最大150席のTCG専門店。ポケカはXのテキスト買取表で高価買取を告知（11/29ハドウシーカー、11/28 MUR/SAR）。12/02はホロカ・MTG・ヴァンガード・ヴァイスの買取表のみでポケカ表の投稿なし（11/29版を維持）。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -1932,11 +1956,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 35000,
-     "asOf": "2026-11-30",
+     "price": 40000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／114/078 MUR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2049,11 +2073,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 7500,
-     "asOf": "2026-11-30",
+     "price": 11000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／110/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2157,11 +2181,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 3500,
-     "asOf": "2026-11-30",
+     "price": 4000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／108/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2256,11 +2280,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 3500,
-     "asOf": "2026-11-30",
+     "price": 4000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／111/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2347,10 +2371,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／112/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2428,10 +2452,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 1800,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／113/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2509,10 +2533,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／109/078 SAR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2589,11 +2613,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 1500,
-     "asOf": "2026-11-30",
+     "price": 1800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／096/078 SR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2688,11 +2712,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 700,
-     "asOf": "2026-11-30",
+     "price": 800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／105/078 SR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2778,11 +2802,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 500,
-     "asOf": "2026-11-30",
+     "price": 700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／101/078 SR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -2949,11 +2973,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 500,
-     "asOf": "2026-11-30",
+     "price": 600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／098/078 SR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3040,10 +3064,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／081/078 AR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3130,10 +3154,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／080/078 AR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3220,10 +3244,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／085/078 AR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3310,10 +3334,10 @@
      "storeId": "girafull",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-11-30",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／090/078 AR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3390,11 +3414,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 300,
-     "asOf": "2026-11-30",
+     "price": 500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127241814352798037",
-     "note": "GIRAFULL名古屋大須 X買取表 11/30 12:22／M7 057/078 RR"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2127990587454607495",
+     "note": "GIRAFULL名古屋大須 12/02 ポケカ買取表（WANTED・X画像と目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -4974,56 +4998,61 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6600,
-     "asOf": "2026-12-01",
+     "price": 6800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592",
-     "note": "サムライ 12/01 14:00 ポケモン①BOX買取表（画像を目視照合）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6100,
-     "asOf": "2026-12-01",
+     "price": 6700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
-     "price": 5600,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
-    },
-    {
-     "storeId": "homura",
-     "type": "buy",
-     "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
+    },
+    {
+     "storeId": "homura",
+     "type": "buy",
+     "cond": "sealed",
+     "price": 6500,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
-     "price": 5500,
-     "asOf": "2026-12-01",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -5136,11 +5165,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-11-29",
+     "price": 14600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）（11/29に受付終了していたが12/02表に再掲載＝受付再開）"
     },
     {
      "storeId": "shinsoku",
@@ -5226,37 +5255,41 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 14800,
-     "asOf": "2026-12-01",
+     "price": 15600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
-     "price": 13000,
-     "asOf": "2026-12-01",
+     "price": 13500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 15500,
-     "asOf": "2026-12-01",
+     "price": 16000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631953117778160"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994876759560597",
+     "note": "買取番長 12/02 14:13の30th CELEBRATION買取（シュリ有）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994876759560597",
+     "note": "買取番長 12/02 14:13の30th CELEBRATION買取（シュリ無）"
     },
     {
      "storeId": "replay",
@@ -5266,35 +5299,37 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127608528022184245",
-     "note": "リプレイ 12/01 ピックアップ買取（当日のみ有効・受付13:30〜・シュリンク付きのみ・満額買取のみ・数量限定）"
+     "note": "リプレイ 12/01 ピックアップ買取（当日のみ有効・受付13:30〜・シュリンク付きのみ・満額買取のみ・数量限定）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     },
     {
      "storeId": "pdg",
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/PDG_nagoya/status/2127612304829435946",
-     "note": "PDG名駅 12/01 BOX買取表（2026年12月1日更新・シュリンク区分なしの単一価格）"
+     "sourceUrl": "https://x.com/PDG_nagoya/status/2127977581110829291",
+     "note": "PDG名古屋駅前 12/02 13:40のBOX買取表（2026年12月2日更新）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
-     "price": 15500,
-     "asOf": "2026-12-01",
+     "price": 16200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
-     "price": 14000,
-     "asOf": "2026-12-01",
+     "price": 15500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -5408,10 +5443,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6200,
-     "asOf": "2026-11-29",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -5487,46 +5522,51 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-12-01",
+     "price": 6300,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5400,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6100,
-     "asOf": "2026-12-01",
+     "price": 6200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 6200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
-     "price": 5500,
-     "asOf": "2026-12-01",
+     "price": 5600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -5619,11 +5659,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 16000,
-     "asOf": "2026-11-29",
+     "price": 12500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -5710,36 +5750,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 10000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-12-01",
+     "price": 13300,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 9000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     }
    ]
   },
@@ -5821,11 +5865,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-11-29",
+     "price": 13000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -5892,54 +5936,60 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 13000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 11500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -6031,11 +6081,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-11-29",
+     "price": 34000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）（11/29に受付終了していたが12/02表に再掲載＝受付再開）"
     },
     {
      "storeId": "shinsoku",
@@ -6102,27 +6152,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 35000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 32000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 35000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表（シュリンク有の掲載なし）"
     }
    ]
   },
@@ -6215,10 +6268,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 21000,
-     "asOf": "2026-11-29",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -6285,54 +6338,60 @@
      "type": "buy",
      "cond": "sealed",
      "price": 22000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 15000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 26000,
-     "asOf": "2026-12-01",
+     "price": 25600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
-     "price": 26000,
-     "asOf": "2026-12-01",
+     "price": 25500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 25000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -6434,11 +6493,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-11-29",
+     "price": 13500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -6495,27 +6554,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 10000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "pdg",
@@ -6532,18 +6594,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 14200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -6635,11 +6699,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 21000,
-     "asOf": "2026-11-29",
+     "price": 19000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -6706,45 +6770,50 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 20500,
-     "asOf": "2026-12-01",
+     "price": 20000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 15000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 18000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表（シュリンク有の掲載なし）"
     }
    ]
   },
@@ -6826,11 +6895,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-29",
+     "price": 18000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -6907,45 +6976,50 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 15500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-12-01",
+     "price": 19500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 17000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表（シュリンク有の掲載なし）"
     }
    ]
   },
@@ -7027,11 +7101,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 19000,
-     "asOf": "2026-11-29",
+     "price": 17000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -7098,37 +7172,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 19200,
-     "asOf": "2026-12-01",
+     "price": 19000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773",
-     "note": "番長 12/01 14:11 ポケカ買取表（上=シュリンク有／下=シュリンク無）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 17000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表（シュリンク有の掲載なし）"
     }
    ]
   },
@@ -7220,11 +7297,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 16500,
-     "asOf": "2026-11-29",
+     "price": 15600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -7291,54 +7368,70 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 17000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 16600,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
+    },
+    {
+     "storeId": "pdg",
+     "type": "buy",
+     "cond": "sealed",
+     "price": 14000,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://x.com/PDG_nagoya/status/2127977581110829291",
+     "note": "PDG名古屋駅前 12/02 13:40のBOX買取表（2026年12月2日更新）"
     }
    ]
   },
@@ -7441,11 +7534,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -7522,54 +7615,60 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6700,
-     "asOf": "2026-12-01",
+     "price": 6500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 6200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 7000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
      "price": 6600,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -7672,11 +7771,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -7753,36 +7852,50 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-01",
+     "price": 6200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
+    },
+    {
+     "storeId": "pdg",
+     "type": "buy",
+     "cond": "sealed",
+     "price": 5000,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://x.com/PDG_nagoya/status/2127977581110829291",
+     "note": "PDG名古屋駅前 12/02 13:40のBOX買取表（2026年12月2日更新）"
     }
    ]
   },
@@ -7895,11 +8008,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -7976,54 +8089,60 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6100,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5400,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 6200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
-     "price": 5400,
-     "asOf": "2026-12-01",
+     "price": 5500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -8126,11 +8245,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 6400,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -8206,37 +8325,61 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-12-01",
+     "price": 6500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6100,
-     "asOf": "2026-12-01",
+     "price": 6400,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
+    },
+    {
+     "storeId": "homura",
+     "type": "buy",
+     "cond": "sealed",
+     "price": 6000,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
+    },
+    {
+     "storeId": "homura",
+     "type": "buy",
+     "cond": "opened",
+     "price": 5600,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -8349,11 +8492,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -8429,46 +8572,51 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6100,
-     "asOf": "2026-12-01",
+     "price": 6200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5400,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-12-01",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     },
     {
      "storeId": "homura",
      "type": "buy",
      "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-12-01",
+     "price": 5300,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のポケカBOX買取表"
     }
    ]
   },
@@ -8581,11 +8729,11 @@
      "storeId": "koduckya",
      "type": "buy",
      "cond": "sealed",
-     "price": 10000,
-     "asOf": "2026-11-29",
+     "price": 9200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KoDuckYa/status/2126867330575782050",
-     "note": "コダック屋 減額なしBOX買取表（11/29 11:34投稿）／シュリンク状態による減額なし"
+     "sourceUrl": "https://x.com/KoDuckYa/status/2128001023931490620",
+     "note": "KoDuckYa大須 12/02 14:35の減額なしBOX買取表（店頭のみ・X画像と目視照合）"
     },
     {
      "storeId": "shinsoku",
@@ -8661,37 +8809,51 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 9500,
-     "asOf": "2026-12-01",
+     "price": 9700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 8500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2127628851585089592"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2127991016540283303",
+     "note": "買取サムライ 12/02 14:00頃のBOX買取表（ポケモン①・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 9000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 8500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631621008609773"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994693585912138",
+     "note": "買取番長 12/02 14:12のポケカ買取表（シュリ有=上段／無=下段・X画像と目視照合）"
+    },
+    {
+     "storeId": "pdg",
+     "type": "buy",
+     "cond": "sealed",
+     "price": 8000,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://x.com/PDG_nagoya/status/2127977581110829291",
+     "note": "PDG名古屋駅前 12/02 13:40のBOX買取表（2026年12月2日更新）"
     }
    ]
   },
@@ -8714,9 +8876,11 @@
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
-     "price": 5400,
-     "asOf": "2026-11-29",
-     "source": "actual"
+     "price": 5200,
+     "asOf": "2026-12-02",
+     "source": "actual",
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     },
     {
      "storeId": "expo",
@@ -8830,11 +8994,11 @@
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-12-01",
+     "price": 6600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2127631266585682120",
-     "note": "番長 12/01 14:09 ワンピ買取表（BOX・テープ付き）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2127994007557140558",
+     "note": "買取番長 12/02 14:11のワンピ買取表（OP-18 未開封BOX）"
     }
    ]
   },
@@ -8966,9 +9130,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -9489,9 +9654,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -9623,9 +9789,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -9746,10 +9913,11 @@
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
-     "price": 19000,
-     "asOf": "2026-12-01",
+     "price": 18800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -9871,9 +10039,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 38000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -10004,10 +10173,11 @@
      "storeId": "homura",
      "type": "buy",
      "cond": "sealed",
-     "price": 30500,
-     "asOf": "2026-12-01",
+     "price": 30000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -10139,9 +10309,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   },
@@ -10283,9 +10454,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8600,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+     "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+     "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
     }
    ]
   }
@@ -11028,7 +11200,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11067,7 +11239,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11106,7 +11278,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11154,7 +11326,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11202,7 +11374,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11250,7 +11422,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11346,7 +11518,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11394,7 +11566,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -11415,7 +11587,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11436,7 +11608,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11457,7 +11629,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11478,7 +11650,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11508,7 +11680,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11538,7 +11710,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11559,7 +11731,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11580,7 +11752,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11601,7 +11773,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11622,7 +11794,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11643,7 +11815,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11664,7 +11836,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11685,7 +11857,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11706,7 +11878,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11736,7 +11908,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11778,7 +11950,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11799,7 +11971,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11820,7 +11992,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11841,7 +12013,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11862,7 +12034,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11883,7 +12055,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11904,7 +12076,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11925,7 +12097,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11946,7 +12118,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11967,7 +12139,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -11988,7 +12160,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -12009,7 +12181,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -12030,7 +12202,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -12051,7 +12223,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"
@@ -12072,7 +12244,7 @@
      "asOf": "2026-12-01",
      "source": "actual",
      "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
-     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）"
+     "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
     }
    ],
    "note": "札の印刷名で照合（表に型番なし）"

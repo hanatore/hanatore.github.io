@@ -96,6 +96,7 @@ lucario = next(c for c in data['cards'] if c['id'] == 'mega-lucario-mur')
 koduckya_price = max([o['price'] for o in lucario['offers'] if o['storeId'] == 'koduckya' and o['type'] == 'buy']) 
 op18 = next(b for b in data['boxes'] if b['id'] == 'op18')
 op18_sp = buy_spread(op18, 'sealed')
+bancho_op18 = max(o['price'] for o in op18['offers'] if o['storeId'] == 'bancho' and o['type'] == 'buy')
 
 scenarios = [
     ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['買取ランキング','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
@@ -115,7 +116,7 @@ scenarios = [
     ("detail sell tab", "state.detail={kind:'card',id:'kihada-sar'}; state.detailTab='sell'; render();", ['サヤ取り','トレキャン']),
     ("onepiece home", "state.detail=null; state.detailTab='buy'; state.game='onepiece'; state.tab='home'; render();", ['ワンピース','ロマンスドーン','買取最高・']),
     ("onepiece box search", "state.tab='search'; state.mode='box'; state.query=''; render();", ['神の支配','Heroines Edition','新時代の主役']),
-    ("onepiece detail", "state.detail={kind:'box',id:'op18'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['神の支配','買取ホムラ','¥6,400']),
+    ("onepiece detail", "state.detail={kind:'box',id:'op18'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['神の支配','買取ホムラ',f'¥{comma(bancho_op18)}']),
     ("detail box megadream", "state.detail={kind:'box',id:'megadream'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガドリームex','コダック屋','¥10,000']),
     ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ',f'¥{comma(hadou_shinsoku)}']),
     ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク','¥38,100']),
