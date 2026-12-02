@@ -2,7 +2,7 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.4",
-  "updatedAt": "2026-12-02T10:50:00+09:00",
+  "updatedAt": "2026-12-02T10:52:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-02に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
@@ -100,7 +100,7 @@
     "game": "pokeca",
     "storeId": "",
     "title": "12/02朝：ルデヤ・おたちゅう・トレカバンク・ラントゥ・森森が値下げ／ハドウシーカーはトレカバンク¥6,500が12/02更新組で最高",
-    "body": "12/02朝の各店更新を反映しました。ハドウシーカーはシンソクが6,000→6,200、ラントゥが6,200→6,400（シュリ有）、トレカバンクが6,200→6,500（残139点）、森森が6,000→6,300と上げた一方、ルデヤは6,000据え置き、おたちゅうは5,500。12/01時点のサムライ¥6,600は本日14時の更新待ちです。30th CELEBRATIONはシンソクが14,800→15,600で常設表の最高値（リプレイの¥16,000は12/01当日限りのピックアップ、ルデヤ13,200・ラントゥ15,500・おたちゅう11,000）。151はシンソク38,000・森森40,000・ルデヤ35,000・おたちゅう35,000で、ラントゥのシュリンク有43,000は在庫切れ（受付停止）です。"
+    "body": "12/02朝の各店更新を反映しました。ハドウシーカーはシンソクが6,000→6,200、ラントゥが6,200→6,400（シュリ有）、トレカバンクが6,200→6,500（残139点）、森森が6,000→6,300と上げた一方（森森は熱風17,000→16,600、ストームエメラルダ5,800→6,500、ホワイトフレア19,800→19,500）、ルデヤは6,000据え置き、おたちゅうは5,500。12/01時点のサムライ¥6,600は本日14時の更新待ちです。30th CELEBRATIONはシンソクが14,800→15,600で常設表の最高値（リプレイの¥16,000は12/01当日限りのピックアップ、ルデヤ13,200・ラントゥ15,500・おたちゅう11,000）。151はシンソク38,000・森森40,000・ルデヤ35,000・おたちゅう35,000で、ラントゥのシュリンク有43,000は在庫切れ（受付停止）です。"
    },
    {
     "date": "2026-12-02",
@@ -5174,10 +5174,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=30th",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -5830,10 +5830,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=テラスタルフェス",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=terastal",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -6038,10 +6038,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 40000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=151",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=f151",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -6229,10 +6229,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 26000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=超電ブレイカー",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=supervolt",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -6656,10 +6656,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 21000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ブラックボルト",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=blackbolt",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -6864,11 +6864,11 @@
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
-     "price": 19800,
-     "asOf": "2026-12-01",
+     "price": 19500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ホワイトフレア",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=whiteflare",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -7064,10 +7064,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ロケット団の栄光",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=rocket",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -7254,11 +7254,11 @@
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
-     "price": 17000,
-     "asOf": "2026-12-01",
+     "price": 16600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=熱風のアリーナ",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=heatwave",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
@@ -8165,11 +8165,11 @@
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-12-01",
+     "price": 6500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=ストームエメラルダ",
-     "note": "森森買取 公式サイト 本日の買取価格（2026-12-01 更新）"
+     "sourceUrl": "https://www.morimori-kaitori.jp/search?sk=stormemerald",
+     "note": "森森買取 本日の買取価格（2026-12-02 更新／商品検索で確認）"
     },
     {
      "storeId": "rudeya",
