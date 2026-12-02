@@ -68,6 +68,12 @@ hadou = next(b for b in data['boxes'] if b['id'] == 'hadou')
 hadou_sp = buy_spread(hadou, 'sealed')
 kihada = next(c for c in data['cards'] if c['id'] == 'kihada-sar')
 kihada_sp = buy_spread(kihada)
+osu_ids = {s['id'] for s in data['stores'] if s.get('areaKey') == '大須'}
+hadou_osu_best = max(o['price'] for o in hadou['offers']
+                     if o['type'] == 'buy' and (o.get('cond') or 'sealed') == 'sealed'
+                     and o['storeId'] in osu_ids)
+hadou_shinsoku = max(o['price'] for o in hadou['offers']
+                     if o['storeId'] == 'shinsoku' and o['type'] == 'buy')
 m7_cards = [c for c in pk_cards if c.get('set') == 'M7 ハドウシーカー']
 m7_boxes = [b for b in pk_boxes if b['id'] == 'hadou']
 
@@ -105,13 +111,13 @@ scenarios = [
     ("detail box mail best", "state.detail={kind:'box',id:'prb02'}; state.tab='home'; render();", ['商品詳細','郵送 最高買取','🏆 1位','ネクストジェン']),
     ("detail card", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; render();", ['キハダ','メルカリ相場','¥7,000','🏆 1位','名古屋・大須 最高買取']),
     ("detail card playze", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; state.detailArea='all'; render();", ['プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店']),
-    ("detail box area osu", "state.detail={kind:'box',id:'hadou'}; state.tab='search'; state.detailCond='sealed'; state.detailArea='大須'; render();", ['海峡通信','買取EXPO','¥6,500']),
+    ("detail box area osu", "state.detail={kind:'box',id:'hadou'}; state.tab='search'; state.detailCond='sealed'; state.detailArea='大須'; render();", ['海峡通信','買取EXPO',f'¥{comma(hadou_osu_best)}']),
     ("detail sell tab", "state.detail={kind:'card',id:'kihada-sar'}; state.detailTab='sell'; render();", ['サヤ取り','トレキャン']),
     ("onepiece home", "state.detail=null; state.detailTab='buy'; state.game='onepiece'; state.tab='home'; render();", ['ワンピース','ロマンスドーン','買取最高・']),
     ("onepiece box search", "state.tab='search'; state.mode='box'; state.query=''; render();", ['神の支配','Heroines Edition','新時代の主役']),
     ("onepiece detail", "state.detail={kind:'box',id:'op18'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['神の支配','買取ホムラ','¥6,400']),
     ("detail box megadream", "state.detail={kind:'box',id:'megadream'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガドリームex','コダック屋','¥10,000']),
-    ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ','¥6,200']),
+    ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ',f'¥{comma(hadou_shinsoku)}']),
     ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク','¥38,100']),
     ("detail card koduckya", "state.detail={kind:'card',id:'mega-lucario-mur'}; state.detailArea='大須'; render();", ['メガルカリオZ ex','コダック屋','¥35,000']),
     # ---- v2 features ----

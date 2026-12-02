@@ -2,7 +2,7 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.4",
-  "updatedAt": "2026-12-02T10:52:00+09:00",
+  "updatedAt": "2026-12-02T13:35:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-02に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
@@ -91,9 +91,34 @@
    "プレイズ（お宝創庫グループ）本部POS価格（2026-12-02 10:21 生成・状態A・全店共通）",
    "KoDuckYa 大須店 X @KoDuckYa 12/02 BOX強化買取（ピックアップ4点のみ・ハドウシーカー等のBOX表更新なし）",
    "トレカマスター大須 X @TCG_Master_Osu 12/02はポケカWANTED未投稿（12/01版のまま）",
-   "買取ひよこ X @kaitorihiyoko 12/02の本日の買取価格は13時前後投稿予定（12/01 13:09版のまま）"
+   "買取ひよこ X @kaitorihiyoko 12/02の本日の買取価格は13時前後投稿予定（12/01 13:09版のまま）",
+   "買取EXPO X @kaitoriexpo 12/02 13:00台「⭐️⭐️12月2日買取価格⭐️⭐️」BOX表（本文と公式サイト一覧を照合／https://x.com/kaitoriexpo/status/2127976323880833423）",
+   "買取EXPO 公式サイト 買取価格一覧（2026-12-02 13:29取得・ポケカ285件/ワンピ88件のうち追跡BOX／https://kaitori-expo.com/expo-build/cms/buyback/）",
+   "ネクストジェン X @ko7kory 12/02 13:12 ポケカ未開封BOX表・13:29 ワンピBOX強化（https://x.com/ko7kory/status/2127974039574778296 ・https://x.com/ko7kory/status/2127978310106009920）",
+   "買取ひよこ X @kaitorihiyoko 12/02 13:19「本日の買取価格」画像4枚（ポケカBOX・その他・ワンピBOX・その他商品。原寸DL→目視照合／https://x.com/kaitorihiyoko/status/2127980450232885735）",
+   "シンソク X @shinsoku_price 12/02 12:31 ポケカ未開封BOX表（画像を原寸DL→目視照合、公式サイト価格と一致／https://x.com/shinsoku_price/status/2127969448669937745）",
+   "アムタフ X @AMTAF_SHOP_2 12/02 12:30「12/2 12時オープン」BOX表（画像3枚）と13:16 ハドウシーカー数量限定UP（画像を原寸DL→目視照合／https://x.com/AMTAF_SHOP_2/status/2127956930216001564 ・https://x.com/AMTAF_SHOP_2/status/2127978657314705828）",
+   "トレカマスター大須 X @TCG_Master_Osu 12/02 13:35時点で買取表未投稿（販売・特価の投稿のみ）",
+   "トレカキャンプ X @Torecacamp_buy 12/02 PSA10買取表（画像2枚・26/12/02更新）／シングル買取表は12/02未投稿",
+   "おたちゅう。秋葉原5号店 ポケカBOX買取表（2026年12月1日付のまま・12/02 13:35確認／https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/）"
   ],
   "notices": [
+   {
+    "date": "2026-12-02",
+    "shop": "13:25枠（13時以降更新組）",
+    "game": "pokeca",
+    "storeId": "",
+    "title": "12/02 13時台：ハドウシーカーはEXPO¥6,700・ひよこ¥6,700・シンソク¥6,600・ネクストジェン¥6,300・アムタフ¥6,600／151など5種がEXPOでシュリンク有の買取締切",
+    "body": "13時以降更新の買取EXPO・ネクストジェン・買取ひよこ・シンソク・アムタフを反映しました。ハドウシーカーはEXPOが6,300→6,700、ひよこが6,400→6,700（シュリ無6,000→5,800）、シンソクが6,200→6,600、ネクストジェンが6,100→6,300、アムタフが12時表6,300→13:16の数量限定で6,600（シュリ無6,100）。30th CELEBRATIONはひよこ16,000／シンソク16,200／ネクストジェン15,800／EXPO 15,500（シュリ無14,500）／アムタフ15,000と軒並み上昇。EXPOは151・ブラックボルト・ホワイトフレア・ロケット団の栄光・ニンジャスピナーがシュリンク有の買取締切になり、151シュリ有38,000は消滅（シュリ無37,500）。値下げはMEGAドリーム（EXPO 9,500/8,500・ひよこ10,000は逆に上げ）、インフェルノX（EXPOシュリ有13,000）、メガシンフォニア（EXPO6,100/5,400）、熱風（EXPO16,600・ひよこ16,000・シンソク16,500）。トレマス大須・トレカキャンプのシングル表は13:35時点で12/02未投稿のため14:35枠へ送ります。"
+   },
+   {
+    "date": "2026-12-02",
+    "shop": "13:25枠（ワンピース）",
+    "game": "onepiece",
+    "storeId": "",
+    "title": "12/02 13時台ワンピ：PRB-01がネクストジェン20,000→18,200、EXPOはOP-18 6,500・EB-01 18,700・EB-04 12,800",
+    "body": "ネクストジェンが12/02 13:29にワンピ強化（OP-7 12,200／OP-8 10,700／PRB-01 18,200／PRB-02 9,500）を投稿し、PRB-01を20,000→18,200、PRB-02を9,700→9,500へ更新。買取EXPOはOP-18 6,300→6,500、EB-01 18,500→18,700、EB-04 13,000→12,800（他は据え置き）。買取ひよこはワンピBOXの12/02表でEB-03のみ10,300→10,000。アムタフはOP-17 6,000（BOX）／カートン85,000を掲載。"
+   },
    {
     "date": "2026-12-02",
     "shop": "朝の10:30組",
@@ -362,8 +387,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新（12/01はポケカ「超高額買取WANTED」画像2枚＝M7ハドウシーカー中心45枚）。",
+   "lastChecked": "2026-12-02",
+   "note": "1Fポケカ・ユニアリ、2Fデュエマ・遊戯王・DB・ワンピ。買取表はXの #トレマス買取表 で毎日更新（12/01はポケカ「超高額買取WANTED」画像2枚＝M7ハドウシーカー中心45枚）。12/02は13:35時点で買取表の投稿がなく、12/01版を維持。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -384,8 +409,8 @@
    "games": [
     "pokeca"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。",
+   "lastChecked": "2026-12-02",
+   "note": "ポケカ専門。状態A〜Cの在庫価格をサイトで確認できる。買取価格はXの買取アカウント。 12/02は13:35時点でシングル買取表の投稿がなく12/01版を維持。PSA10買取表は12/02に更新（画像2枚・24/12/02更新表記）だが、当アプリはトレカキャンプのPSA10データ未収録のため今回は取り込まず。",
    "sourceType": "actual",
    "methods": [
     "店頭買取"
@@ -537,8 +562,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "大須店は現金or振込、天白店は振込のみ。来店前に公式LINE/専用サイトから申込。郵送は20BOX以上で着払い可。",
+   "lastChecked": "2026-12-02",
+   "note": "大須店は現金or振込、天白店は振込のみ。来店前に公式LINE/専用サイトから申込。郵送は20BOX以上で着払い可。 12/02のBOX表（13:00台更新）はハドウシーカー シュリ有6,700／無6,000（+400）、30th シュリ無14,500（+500）、熱風16,600・MEGAドリーム9,500/8,500・メガシンフォニア6,100/5,400・ストームエメラルダ6,300・アビスアイ無5,600・インフェルノXシュリ有13,000に値下げ。151・ブラックボルト・ホワイトフレア・ロケット団の栄光・ニンジャスピナーはシュリンク有が買取締切（151・テラスタルフェス・ムニキスは前日から継続）。ワンピはOP-18 6,500・EB-01 18,700・EB-04 12,800に動き、他は据え置き。",
    "sourceType": "actual",
    "methods": [
     "店頭買取",
@@ -583,8 +608,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休（12/01は定休日で次回12/2(水)12:00〜）。",
+   "lastChecked": "2026-12-02",
+   "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休（12/01は定休日で次回12/2(水)12:00〜）。 12/02 12:00オープンのBOX表（12:30投稿・画像3枚）を反映。ハドウシーカーは13:16に数量限定で6,600/6,100へUP。30th 15,000/13,500、ストームエメラルダ5,800、アビスアイ5,800、ニンジャスピナー6,000、ムニキス6,000、MEGAドリーム9,000、インフェルノX13,000、メガブレイブ5,800、メガシンフォニア5,500（各シュリ無は5,000〜4,700）。掲載のないBOX（151・超電ブレイカー・ブラックボルト・ホワイトフレア・ロケット団・熱風・テラスタル等）は11/29のまま。",
    "sourceType": "actual",
    "methods": [
     "店頭買取",
@@ -789,8 +814,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30・12/01のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。12/01のポケカBOX表は登録18種のうち11種が前日より値下げ（151 38,000／30th 14,800／ハドウシーカー6,000）。公式サイトの郵送買取価格一覧と同価格。ワンピBOXの12/01 X表は未投稿のため公式サイトの価格一覧を出典にしている。",
+   "lastChecked": "2026-12-02",
+   "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30・12/01のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。12/01のポケカBOX表は登録18種のうち11種が前日より値下げ（151 38,000／30th 14,800／ハドウシーカー6,000）。公式サイトの郵送買取価格一覧と同価格。ワンピBOXの12/01 X表は未投稿のため公式サイトの価格一覧を出典にしている。 12/02 12:31のBOX表でハドウシーカー6,600（10:52時点6,200から+400）・30th 16,200（+600）・熱風16,500（-100）に更新。他は据え置き。ワンピ未開封BOXの12/02投稿は未確認（PSA10は12/02 12:4xにポケカ・ワンピのピックアップ投稿あり）。",
    "sourceType": "actual",
    "methods": [
     "郵送買取",
@@ -813,8 +838,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "郵送買取専門（店頭なし・全国対応）。公式LINEで「予約」と商品名・数量・価格を送り、予約番号の返信後に発送する方式。商品到着の翌日から3営業日以内に振込（平均1.2日実績）。パック買取は各10パックから。12/01の表はポケカ58種（BOX＋パック）とワンピBOX26種を掲載し、BOXはシュリンク有／無の2価格、または単一価格。古い弾は「シュリンクなし」欄のみの買取。12/01はハドウシーカー6,400/5,600・30th 14,900/14,000などBOXが軒並み値下げ、HEROINES PRECIOUS BOXは買取停止（表記 -）。",
+   "lastChecked": "2026-12-02",
+   "note": "郵送買取専門（店頭なし・全国対応）。公式LINEで「予約」と商品名・数量・価格を送り、予約番号の返信後に発送する方式。商品到着の翌日から3営業日以内に振込（平均1.2日実績）。パック買取は各10パックから。12/01の表はポケカ58種（BOX＋パック）とワンピBOX26種を掲載し、BOXはシュリンク有／無の2価格、または単一価格。古い弾は「シュリンクなし」欄のみの買取。12/01はハドウシーカー6,400/5,600・30th 14,900/14,000などBOXが軒並み値下げ、HEROINES PRECIOUS BOXは買取停止（表記 -）。 12/02は13:19に「本日の買取価格」画像4枚（ポケカBOX/その他/ワンピBOX/その他商品）を投稿。ハドウシーカー6,700/5,800、30th 16,000/14,800、ストームエメラルダ6,000、アビスアイ6,000、MEGAドリーム10,000と上げ、ブラックボルト19,000・ホワイトフレア18,500・熱風16,000・EB-03 10,000は値下げ。ブラックボルトDX・ホワイトフレアDXは買取「-」。",
    "sourceType": "actual",
    "methods": [
     "郵送買取"
@@ -929,8 +954,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "ポケカBOX約450種＋PSA10＋シングルで計2万点以上をWebに掲載（シュリンクなしBOXも別価格）。買取合計3,000円以上で送料無料（基本は客負担・レターパック/ダンボール対象、初回はキャッシュバック特典あり）。支払いは振込ではなく本人限定現金書留で、承諾から3営業日以内・手数料なし。LINE申込で会員登録不要、18歳以上（高校生可）。棚卸などで買取を一時停止する日があるので、発送前にXの告知を確認。",
+   "lastChecked": "2026-12-02",
+   "note": "ポケカBOX約450種＋PSA10＋シングルで計2万点以上をWebに掲載（シュリンクなしBOXも別価格）。買取合計3,000円以上で送料無料（基本は客負担・レターパック/ダンボール対象、初回はキャッシュバック特典あり）。支払いは振込ではなく本人限定現金書留で、承諾から3営業日以内・手数料なし。LINE申込で会員登録不要、18歳以上（高校生可）。棚卸などで買取を一時停止する日があるので、発送前にXの告知を確認。 12/02 13:35時点の公式表は「2026年12月1日 買取情報」のまま（12/02更新なし）。",
    "sourceType": "actual",
    "methods": [
     "郵送買取",
@@ -953,8 +978,8 @@
     "pokeca",
     "onepiece"
    ],
-   "lastChecked": "2026-12-01",
-   "note": "価格の一次情報はX @ko7kory の毎日画像表（12/01 13:04投稿）と公式サイト買取商品リスト（https://tcg-nextgen.com/index/index/product?cate=132 ポケカ10件・同価格）。2026-12-01時点で公式の買取商品一覧はポケカ10件・ワンピ等は少数のみで、ワンピースBOX（PRB-01・PRB-02）は11/29が最新値。表記は「未開封BOX」価格で、シュリンク無の区分は掲載なし。郵送は事前予約→注文番号をLINE送信→受付確認後に発送。12BOX以上（または1カートン）・シングル合計10万円以上はヤマト着払い可。到着日検品後に当日中振込（遅くとも翌日）。価格保証は12:00〜18:30の予約＋当日発送＋翌日14〜16時着の3条件で、初回は住民票（3ヶ月以内）同梱が必要。PSA10の取扱は表になし（BOX・シングル・旧裏が中心）。",
+   "lastChecked": "2026-12-02",
+   "note": "価格の一次情報はX @ko7kory の毎日画像表（12/01 13:04投稿）と公式サイト買取商品リスト（https://tcg-nextgen.com/index/index/product?cate=132 ポケカ10件・同価格）。2026-12-01時点で公式の買取商品一覧はポケカ10件・ワンピ等は少数のみで、ワンピースBOX（PRB-01・PRB-02）は11/29が最新値。表記は「未開封BOX」価格で、シュリンク無の区分は掲載なし。郵送は事前予約→注文番号をLINE送信→受付確認後に発送。12BOX以上（または1カートン）・シングル合計10万円以上はヤマト着払い可。到着日検品後に当日中振込（遅くとも翌日）。価格保証は12:00〜18:30の予約＋当日発送＋翌日14〜16時着の3条件で、初回は住民票（3ヶ月以内）同梱が必要。PSA10の取扱は表になし（BOX・シングル・旧裏が中心）。 12/02は13:12にポケカ未開封BOX表（ハドウシーカー6,300・30th 15,800・ニンジャスピナー6,200・MEGAドリーム9,000・メガシンフォニア5,800）、13:29にワンピ強化（OP-7 12,200／OP-8 10,700／PRB-01 18,200／PRB-02 9,500）を投稿。ポケカはメガブレイブ6,000・ストームエメラルダ5,800・アビスアイ5,800・ムニキス6,500・インフェルノX13,000。",
    "sourceType": "actual",
    "methods": [
     "郵送買取",
@@ -4789,37 +4814,41 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-12-01",
+     "price": 6700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-11-29",
+     "price": 6600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127978657314705828",
+     "note": "アムタフ 12/02 13:16 数量限定でハドウシーカーUP（シュリ有）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 6100,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127978657314705828",
+     "note": "アムタフ 12/02 13:16 数量限定（シュリ無）"
     },
     {
      "storeId": "kaikyo",
@@ -4855,31 +4884,31 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
+     "price": 6600,
      "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/02 郵送買取価格一覧（状態S・減額なし）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127969448669937745",
+     "note": "シンソク 12/02 12:31 BOX表（減額なし・40種画像）"
     },
     {
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-12-01",
+     "price": 6700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "opened",
-     "price": 5600,
-     "asOf": "2026-12-01",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "torecabank",
@@ -4915,11 +4944,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 6100,
-     "asOf": "2026-12-01",
+     "price": 6300,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -5018,36 +5047,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 14000,
-     "asOf": "2026-12-01",
+     "price": 14500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-11-29",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 13000,
-     "asOf": "2026-11-29",
+     "price": 13500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -5113,31 +5146,31 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 15600,
+     "price": 16200,
      "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/02 郵送買取価格一覧（状態S・減額なし）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127969448669937745",
+     "note": "シンソク 12/02 12:31 BOX表（減額なし・40種画像）"
     },
     {
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 14900,
-     "asOf": "2026-12-01",
+     "price": 16000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "opened",
-     "price": 14000,
-     "asOf": "2026-12-01",
+     "price": 14800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -5163,11 +5196,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-12-01",
+     "price": 15800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -5285,36 +5318,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-11-29",
+     "price": 5000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -5391,10 +5428,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -5421,10 +5458,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -5513,27 +5550,30 @@
      "type": "buy",
      "cond": "opened",
      "price": 12200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-11-29",
+     "price": 13000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 11500,
-     "asOf": "2026-11-29",
+     "price": 10000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -5600,10 +5640,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -5630,10 +5670,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -5659,10 +5699,11 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-12-01",
+     "price": 13000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "samurai",
@@ -5722,9 +5763,10 @@
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -5800,10 +5842,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -5919,20 +5961,12 @@
     {
      "storeId": "expo",
      "type": "buy",
-     "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
      "cond": "opened",
-     "price": 37000,
-     "asOf": "2026-12-01",
+     "price": 37500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -6058,10 +6092,10 @@
      "type": "buy",
      "cond": "opened",
      "price": 37500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ポケカ151は「シュリンクなし」欄のみの掲載）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "samurai",
@@ -6112,18 +6146,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 25500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 22500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -6199,10 +6235,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 25000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -6320,18 +6356,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 14200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -6417,10 +6455,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -6527,20 +6565,12 @@
     {
      "storeId": "expo",
      "type": "buy",
-     "cond": "sealed",
-     "price": 21000,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
      "cond": "opened",
      "price": 20000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -6625,11 +6655,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-12-01",
+     "price": 19000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -6736,20 +6766,12 @@
     {
      "storeId": "expo",
      "type": "buy",
-     "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
      "cond": "opened",
      "price": 19000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -6824,11 +6846,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 19500,
-     "asOf": "2026-12-01",
+     "price": 18500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "torecabank",
@@ -6945,20 +6967,12 @@
     {
      "storeId": "expo",
      "type": "buy",
-     "cond": "sealed",
-     "price": 19000,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
      "cond": "opened",
      "price": 18000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -7034,10 +7048,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -7137,19 +7151,21 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 17000,
-     "asOf": "2026-12-01",
+     "price": 16600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
@@ -7214,21 +7230,21 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 16600,
+     "price": 16500,
      "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/02 郵送買取価格一覧（状態S・減額なし）"
+     "sourceUrl": "https://x.com/shinsoku_price/status/2127969448669937745",
+     "note": "シンソク 12/02 12:31 BOX表（減額なし・40種画像）"
     },
     {
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 16500,
-     "asOf": "2026-12-01",
+     "price": 16000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -7346,27 +7362,30 @@
      "type": "buy",
      "cond": "opened",
      "price": 6300,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-11-29",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 5000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -7443,10 +7462,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6700,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -7473,10 +7492,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -7572,38 +7591,32 @@
     {
      "storeId": "expo",
      "type": "buy",
-     "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-01",
-     "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
-    },
-    {
-     "storeId": "expo",
-     "type": "buy",
      "cond": "opened",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 7300,
-     "asOf": "2026-11-29",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 6300,
-     "asOf": "2026-11-29",
+     "price": 5000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -7680,10 +7693,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -7709,11 +7722,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-01",
+     "price": 6200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -7793,36 +7806,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 5700,
-     "asOf": "2026-12-01",
+     "price": 5600,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 6200,
-     "asOf": "2026-11-29",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 5200,
-     "asOf": "2026-11-29",
+     "price": 5000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126914471239332086"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -7898,11 +7915,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-12-01",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -7929,10 +7946,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -8029,37 +8046,41 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 6400,
-     "asOf": "2026-12-01",
+     "price": 6300,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
      "price": 5200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 5500,
-     "asOf": "2026-11-29",
+     "price": 5000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -8125,11 +8146,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 5600,
-     "asOf": "2026-12-01",
+     "price": 6000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -8156,10 +8177,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -8238,37 +8259,41 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-12-01",
+     "price": 6100,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 5300,
-     "asOf": "2026-12-01",
+     "price": 5400,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 6000,
-     "asOf": "2026-11-29",
+     "price": 5500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 5000,
-     "asOf": "2026-11-29",
+     "price": 4700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -8345,10 +8370,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5700,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -8374,11 +8399,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 5600,
-     "asOf": "2026-12-01",
+     "price": 5800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -8466,37 +8491,41 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 10000,
-     "asOf": "2026-12-01",
+     "price": 9500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 9000,
-     "asOf": "2026-12-01",
+     "price": 8500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://x.com/kaitoriexpo/status/2127976323880833423",
+     "note": "買取EXPO 12/02 13:00台更新のBOX表（X投稿と一致・大須店19:00まで）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
-     "price": 10000,
-     "asOf": "2026-11-29",
+     "price": 9000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "opened",
-     "price": 9000,
-     "asOf": "2026-11-29",
+     "price": 8000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（シュリ無）"
     },
     {
      "storeId": "raion",
@@ -8572,11 +8601,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 9500,
-     "asOf": "2026-12-01",
+     "price": 10000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（表はシュリンク付き/なしの2価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19「本日の買取価格」BOX表（シュリンク有/無）"
     },
     {
      "storeId": "otachu",
@@ -8602,11 +8631,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 9500,
-     "asOf": "2026-12-01",
+     "price": 9000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2127614825589284875",
-     "note": "12/01 13:04 未開封BOX買取表（画像＋公式サイト買取商品リストで一致確認）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127974039574778296",
+     "note": "ネクストジェン 12/02 13:12 未開封BOX表（画像＋本文・店頭/郵送）"
     },
     {
      "storeId": "morimori",
@@ -8693,10 +8722,11 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-12-01",
+     "price": 6500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -8761,10 +8791,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "otachu",
@@ -8828,9 +8858,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 9800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -8884,11 +8915,11 @@
      "storeId": "hiyoko",
      "type": "buy",
      "cond": "sealed",
-     "price": 10300,
-     "asOf": "2026-12-01",
+     "price": 10000,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9037,10 +9068,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "otachu",
@@ -9111,18 +9142,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-11-29",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2126875738792133050"
+     "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2127956930216001564",
+     "note": "アムタフ 12/02 12時オープンBOX表（BOX6,000／カートン85,000）"
     },
     {
      "storeId": "runto",
@@ -9168,10 +9201,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "otachu",
@@ -9224,9 +9257,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7200,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -9281,10 +9315,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9356,10 +9390,11 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 13000,
-     "asOf": "2026-12-01",
+     "price": 12800,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -9414,10 +9449,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "otachu",
@@ -9480,9 +9515,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -9537,10 +9573,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 23000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9612,10 +9648,11 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 18500,
-     "asOf": "2026-12-01",
+     "price": 18700,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -9660,10 +9697,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9784,10 +9821,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 39000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9889,9 +9926,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 25000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "samurai",
@@ -9917,10 +9955,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 30500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -9993,9 +10031,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 17500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -10050,10 +10089,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -10079,11 +10118,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 20000,
-     "asOf": "2026-11-29",
+     "price": 18200,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2126893329640308925",
-     "note": "11/29 X画像表（目視照合）"
+     "sourceUrl": "https://x.com/ko7kory/status/2127978310106009920",
+     "note": "ネクストジェン 12/02 13:29 ワンピ買取強化（OP-7 12,200／OP-8 10,700）"
     },
     {
      "storeId": "rudeya",
@@ -10126,9 +10165,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8500,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+     "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+     "note": "買取EXPO 12/02 13:00台更新のワンピBOX表締切なし（公式サイト買取価格一覧）"
     },
     {
      "storeId": "amtaf",
@@ -10183,10 +10223,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 9000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127616003324665982",
-     "note": "12/01 本日の買取価格（ワンピBOX単一価格）"
+     "sourceUrl": "https://x.com/kaitorihiyoko/status/2127980450232885735",
+     "note": "買取ひよこ 12/02 13:19 ワンピBOX表"
     },
     {
      "storeId": "torecabank",
@@ -10212,11 +10252,11 @@
      "storeId": "nextgen",
      "type": "buy",
      "cond": "sealed",
-     "price": 9700,
-     "asOf": "2026-11-29",
+     "price": 9500,
+     "asOf": "2026-12-02",
      "source": "actual",
-     "sourceUrl": "https://x.com/ko7kory/status/2126893329640308925",
-     "note": "11/29 X画像表（目視照合）／同投稿のOP-8「110500」は画像では10,500"
+     "sourceUrl": "https://x.com/ko7kory/status/2127978310106009920",
+     "note": "ネクストジェン 12/02 13:29 ワンピ買取強化"
     },
     {
      "storeId": "morimori",
