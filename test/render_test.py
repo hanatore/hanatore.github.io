@@ -77,6 +77,12 @@ hadou_shinsoku = max(o['price'] for o in hadou['offers']
 m7_cards = [c for c in pk_cards if c.get('set') == 'M7 ハドウシーカー']
 m7_boxes = [b for b in pk_boxes if b['id'] == 'hadou']
 
+# 商品詳細の「最高買取」ラベルは1位店舗のエリアで変わる（同額は offers の並び順で先の店＝JSのreduceと同じ）
+_hadou_offers = [o for o in hadou['offers'] if o['type'] == 'buy' and (o.get('cond') or 'sealed') == 'sealed']
+_hadou_best = max(_hadou_offers, key=lambda o: o['price'])
+_hadou_area = next(s['areaKey'] for s in data['stores'] if s['id'] == _hadou_best['storeId'])
+HADOU_BEST_LABEL = '郵送 最高買取' if _hadou_area == '郵送' else '名古屋・大須 最高買取'
+
 def matches(c, q):
     return any(q in str(v) for v in [c.get('name'), c.get('code'), c.get('set'), c.get('rarity')] if v)
 NANJAMO_COUNT = len([c for c in pk_cards if matches(c, 'ナンジャモ')])
@@ -110,7 +116,7 @@ scenarios = [
     ("favs", "state.tab='favs'; render();", ['お気に入り']),
     ("quote", "state.tab='quote'; render();", ['ハドウシーカー','いま売るなら','店ごとの査定合計']),
     ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','GIRAFULL','竜星の嵐 名古屋店','トレカプラザ55 大須アメ横店','店舗からのお知らせ']),
-    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','郵送 最高買取','🏆 1位','has-ribbon','ネクストジェン']),
+    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場',HADOU_BEST_LABEL,'🏆 1位','has-ribbon','ネクストジェン']),
     ("detail box mail best", "state.detail={kind:'box',id:'prb02'}; state.tab='home'; render();", ['商品詳細','郵送 最高買取','🏆 1位','ネクストジェン']),
     ("detail card", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; render();", ['キハダ','メルカリ相場','¥7,000','🏆 1位','名古屋・大須 最高買取']),
     ("detail card playze", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; state.detailArea='all'; render();", ['プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店']),
