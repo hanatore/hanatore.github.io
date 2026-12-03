@@ -97,6 +97,8 @@ koduckya_price = max([o['price'] for o in lucario['offers'] if o['storeId'] == '
 op18 = next(b for b in data['boxes'] if b['id'] == 'op18')
 op18_sp = buy_spread(op18, 'sealed')
 bancho_op18 = max(o['price'] for o in op18['offers'] if o['storeId'] == 'bancho' and o['type'] == 'buy')
+op05 = next(b for b in data['boxes'] if b['id'] == 'op05')
+op05_shinsoku = max(o['price'] for o in op05['offers'] if o['storeId'] == 'shinsoku' and o['type'] == 'buy')
 
 scenarios = [
     ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['買取ランキング','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
@@ -108,7 +110,7 @@ scenarios = [
     ("favs", "state.tab='favs'; render();", ['お気に入り']),
     ("quote", "state.tab='quote'; render();", ['ハドウシーカー','いま売るなら','店ごとの査定合計']),
     ("stores", "state.tab='stores'; render();", ['トレカマスター','買取ホムラ','宝島 師勝店','プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店','買取番長','カードショップらいおん','海峡通信','ラントゥ（Runto）買取','KoDuckYa 大須店','シンソク','GIRAFULL','竜星の嵐 名古屋店','トレカプラザ55 大須アメ横店','店舗からのお知らせ']),
-    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','名古屋・大須 最高買取','🏆 1位','has-ribbon','ネクストジェン']),
+    ("detail box", "state.detail={kind:'box',id:'hadou'}; state.tab='home'; render();", ['商品詳細','メルカリ相場','スニダン','売るナビ','シュリンク無し','フリマ相場','郵送 最高買取','🏆 1位','has-ribbon','ネクストジェン']),
     ("detail box mail best", "state.detail={kind:'box',id:'prb02'}; state.tab='home'; render();", ['商品詳細','郵送 最高買取','🏆 1位','ネクストジェン']),
     ("detail card", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; render();", ['キハダ','メルカリ相場','¥7,000','🏆 1位','名古屋・大須 最高買取']),
     ("detail card playze", "state.detail={kind:'card',id:'kihada-sar'}; state.tab='search'; state.detailArea='all'; render();", ['プレイズ 大須店','プレイズ 堀田店','プレイズ 名駅店']),
@@ -119,7 +121,7 @@ scenarios = [
     ("onepiece detail", "state.detail={kind:'box',id:'op18'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['神の支配','買取ホムラ',f'¥{comma(bancho_op18)}']),
     ("detail box megadream", "state.detail={kind:'box',id:'megadream'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガドリームex','コダック屋','¥10,000']),
     ("detail box hadou mail", "state.detail={kind:'box',id:'hadou'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['シンソク','ラントゥ',f'¥{comma(hadou_shinsoku)}']),
-    ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク','¥38,100']),
+    ("onepiece box op05 mail", "state.detail={kind:'box',id:'op05'}; state.detailCond='sealed'; state.detailArea='郵送'; render();", ['新時代の主役','シンソク',f'¥{comma(op05_shinsoku)}']),
     ("detail card koduckya", "state.detail={kind:'card',id:'mega-lucario-mur'}; state.detailArea='大須'; render();", ['メガルカリオZ ex','コダック屋','¥35,000']),
     # ---- v2 features ----
     # 1. 価格差ランキング（ホーム）
