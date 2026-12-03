@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ZUNZUN SHOKAI | 鑑定証明書 CERT #10100102</title>
+  <meta name="theme-color" content="#0d1017">
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f7e28b;
+      --gold-dark: #8c6d23;
+      --bg-dark: #0a0d13;
+      --bg-card: #121620;
+      --border-gold: rgba(212, 175, 55, 0.4);
+      --text-main: #f0f3f8;
+      --text-sub: #94a1b5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: radial-gradient(circle at 50% 10%, #171d2b 0%, #0a0d13 80%);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 0 48px;
+    }
+    .top-bar {
+      width: 100%;
+      background: rgba(14, 18, 26, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      width: 28px; height: 28px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      color: #000; font-weight: 900; font-size: 15px;
+      box-shadow: 0 2px 8px rgba(212, 175, 55, 0.3);
+    }
+    .brand-text {
+      font-size: 13px; font-weight: 800; letter-spacing: 0.12em;
+      background: linear-gradient(135deg, #fff, var(--gold-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 10px;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-radius: 20px;
+      color: #4ade80; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 6px #4ade80; }
+    .container {
+      width: 100%; max-width: 440px;
+      padding: 20px 16px 0;
+      display: flex; flex-direction: column; align-items: center; gap: 18px;
+    }
+    .cert-header {
+      display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap;
+    }
+    .pill-gold {
+      padding: 4px 12px; border-radius: 999px;
+      border: 1px solid var(--gold); color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.12);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+    }
+    .pill-num {
+      padding: 4px 12px; border-radius: 999px;
+      border: 1px solid rgba(148, 161, 181, 0.3); color: var(--text-sub);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+    }
+    .slab-frame {
+      width: 100%;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.25));
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex; justify-content: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+    }
+    .slab-frame img {
+      width: 100%; max-width: 340px; height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+    .spec-card {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .spec-title {
+      font-size: 12px; font-weight: 800; letter-spacing: 0.1em;
+      color: var(--gold-light); margin-bottom: 12px;
+    }
+    .spec-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+      font-size: 13px;
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-label { color: var(--text-sub); }
+    .spec-val { color: var(--text-main); font-weight: 700; text-align: right; }
+    .spec-val.gold { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand-wrap">
+      <div class="brand-badge">Z</div>
+      <div class="brand-text">ZUNZUN SHOKAI</div>
+    </div>
+    <div class="status-pill"><span class="status-dot"></span>CERTIFIED</div>
+  </header>
+
+  <main class="container">
+    <div class="cert-header">
+      <span class="pill-gold">BLACK 10</span>
+      <span class="pill-num">#10100102</span>
+    </div>
+
+    <div class="slab-frame">
+      <img src="./sailor_slab.jpg" alt="CHOOSE YOUR SAILOR">
+    </div>
+
+    <section class="spec-card">
+      <div class="spec-title">CERTIFICATE SPECIFICATIONS</div>
+      <div class="spec-row">
+        <span class="spec-label">認定番号</span>
+        <span class="spec-val">#10100102</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">カード名</span>
+        <span class="spec-val">CHOOSE YOUR SAILOR</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">グレード</span>
+        <span class="spec-val gold">GEM MT 10 (神の領域)</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-label">鑑定機関</span>
+        <span class="spec-val">ZUNZUN SHOKAI</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
