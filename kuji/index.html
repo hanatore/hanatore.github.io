@@ -54,11 +54,30 @@
       height: auto;
     }
 
+    .sync-badge {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #cbd5e1;
+      margin: 10px 2px 0;
+    }
+
+    .sync-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      margin-right: 5px;
+      box-shadow: 0 0 8px #4ade80;
+    }
+
     .status-bar {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin: 14px 0 12px;
+      margin: 8px 0 12px;
     }
 
     .stat-box {
@@ -77,7 +96,7 @@
     }
 
     .stat-val {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--gold);
     }
@@ -87,29 +106,61 @@
     }
 
     .player-row {
-      display: flex;
-      gap: 8px;
       margin-bottom: 14px;
     }
 
     .player-input {
-      flex: 1;
-      background: rgba(15, 10, 32, 0.9);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      width: 100%;
+      background: rgba(15, 10, 32, 0.92);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
       border-radius: 10px;
-      padding: 10px 12px;
+      padding: 11px 12px;
       color: #fff;
-      font-size: 14px;
+      font-size: 15px;
       outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     .player-input:focus {
       border-color: var(--gold);
-      box-shadow: 0 0 0 2px rgba(255, 216, 77, 0.2);
+      box-shadow: 0 0 0 2px rgba(255, 216, 77, 0.25);
+    }
+
+    .player-input.error {
+      border-color: #f87171;
+      box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.35);
     }
 
     .player-input::placeholder {
       color: #94a3b8;
+    }
+
+    .notice-bar {
+      display: none;
+      margin-top: 6px;
+      font-size: 12px;
+      color: #fca5a5;
+      font-weight: 600;
+    }
+
+    .notice-bar.show {
+      display: block;
+    }
+
+    .drawn-banner {
+      display: none;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(255, 216, 77, 0.4);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      text-align: center;
+      color: #f8fafc;
+    }
+
+    .drawn-banner.show {
+      display: block;
     }
 
     .grid {
@@ -154,7 +205,7 @@
       pointer-events: none;
     }
 
-    .pack:active:not(.opened) {
+    .pack:active:not(.opened):not(:disabled) {
       transform: scale(0.95);
     }
 
@@ -219,7 +270,7 @@
     }
 
     .pack-result-badge {
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 900;
       margin: 2px 0;
       z-index: 1;
@@ -284,26 +335,36 @@
       border: 1px solid rgba(250, 204, 21, 0.45);
     }
 
-    .controls {
-      margin-top: 16px;
+    .admin-panel {
+      display: none;
+      margin-top: 18px;
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(30, 18, 60, 0.9);
+      border: 1px dashed rgba(255, 216, 77, 0.45);
       text-align: center;
+    }
+
+    .admin-panel.show {
+      display: block;
     }
 
     .btn-reset {
       background: rgba(255, 255, 255, 0.08);
-      color: #cbd5e1;
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 10px;
-      padding: 10px 16px;
+      padding: 10px 14px;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
+      margin: 4px;
     }
 
     .confirm-box {
       display: none;
       margin-top: 10px;
-      background: rgba(30, 18, 60, 0.95);
+      background: rgba(15, 10, 32, 0.95);
       border: 1px solid rgba(248, 113, 113, 0.5);
       border-radius: 12px;
       padding: 12px;
@@ -339,7 +400,6 @@
       cursor: pointer;
     }
 
-    /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -430,42 +490,52 @@
       <img src="banner.jpg" alt="カートンオリパ 当たり1口" />
     </div>
 
+    <div class="sync-badge">
+      <span><span class="sync-dot"></span>全員リアルタイム共有中</span>
+      <span id="roundLabel">第1回</span>
+    </div>
+
     <div class="status-bar">
       <div class="stat-box">
         <div class="stat-label">残り口数</div>
-        <div class="stat-val" id="remainCount">17 / 17</div>
+        <div class="stat-val" id="remainCount">- / 17</div>
       </div>
       <div class="stat-box">
         <div class="stat-label">当たり状況</div>
-        <div class="stat-val" id="hitStatus">残り 1口</div>
+        <div class="stat-val" id="hitStatus">読込中…</div>
       </div>
       <div class="stat-box">
         <div class="stat-label">開封済み</div>
-        <div class="stat-val" id="openedCount">0</div>
+        <div class="stat-val" id="openedCount">-</div>
       </div>
     </div>
 
-    <div class="player-row">
+    <div class="player-row" id="playerRow">
       <input
         type="text"
         id="playerName"
         class="player-input"
-        placeholder="引く人の名前（空欄でもそのまま引けます）"
+        placeholder="お名前を入力してからパックを選んでください"
         maxlength="20"
       />
+      <div class="notice-bar" id="noticeBar"></div>
     </div>
+
+    <div class="drawn-banner" id="drawnBanner"></div>
 
     <div class="grid" id="packGrid"></div>
 
     <div class="history-card" id="historyCard" style="display:none;">
-      <p class="history-title">📜 開封履歴</p>
+      <p class="history-title">📜 みんなの開封履歴</p>
       <ul class="history-list" id="historyList"></ul>
     </div>
 
-    <div class="controls">
-      <button type="button" class="btn-reset" id="resetToggle">🔄 シャッフルして最初からやり直す</button>
+    <div class="admin-panel" id="adminPanel">
+      <div style="font-size:12px; color:#fde047; margin-bottom:8px; font-weight:700;">🛠 主催者メニュー</div>
+      <button type="button" class="btn-reset" id="resetToggle">🔄 全員の結果をリセット＆シャッフル</button>
+      <button type="button" class="btn-reset" id="unlockSelf">🔓 この端末の1回制限を解除（テスト用）</button>
       <div class="confirm-box" id="confirmBox">
-        <div style="font-size:13px; color:#fecaca;">今の結果をリセットして、17口を新しくシャッフルしますか？</div>
+        <div style="font-size:13px; color:#fecaca;">全員の開封履歴をリセットして、17口を新しくシャッフルしますか？</div>
         <div class="confirm-actions">
           <button type="button" class="btn-cancel" id="cancelReset">やめる</button>
           <button type="button" class="btn-danger" id="confirmReset">リセットする</button>
@@ -485,60 +555,85 @@
 
   <script>
     const TOTAL = 17;
-    const STORAGE_KEY = "carton_oripa_17_v1";
+    const API_URL = "https://api.restful-api.dev/objects/ff808181a2289a8e01a240114d697fb2";
     const MISS_LINES = [
       "ズーン〜🫵 残念、ハズレ…！",
-      "ズーン…今回は空振り！次いこ！",
+      "ズーン…今回は空振り！",
       "ハズレ！※返品はできません😂",
       "惜しい！（たぶん）ハズレです！",
       "ズンズン商会の壁は厚かった…"
     ];
 
-    let state = loadState();
+    const isAdmin = new URLSearchParams(location.search).get("admin") === "1";
+    if (isAdmin) {
+      document.getElementById("adminPanel").classList.add("show");
+    }
+
+    let serverState = null;
     let busy = false;
 
-    function createFreshState() {
-      const hitIndex = Math.floor(Math.random() * TOTAL);
-      const packs = Array.from({ length: TOTAL }, (_, i) => ({
-        num: i + 1,
-        isHit: i === hitIndex,
-        opened: false,
-        player: "",
-        order: null
-      }));
-      return { packs, history: [] };
+    function getDrawnKey(round) {
+      return `carton_kuji_drawn_r${round}`;
     }
 
-    function loadState() {
+    function getMyDraw(round) {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && Array.isArray(parsed.packs) && parsed.packs.length === TOTAL) {
-            return parsed;
-          }
-        }
-      } catch (_) {}
-      const fresh = createFreshState();
-      saveState(fresh);
-      return fresh;
+        const raw = localStorage.getItem(getDrawnKey(round));
+        return raw ? JSON.parse(raw) : null;
+      } catch (_) {
+        return null;
+      }
     }
 
-    function saveState(s = state) {
+    function setMyDraw(round, info) {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+        localStorage.setItem(getDrawnKey(round), JSON.stringify(info));
       } catch (_) {}
+    }
+
+    function showNotice(msg) {
+      const bar = document.getElementById("noticeBar");
+      bar.textContent = msg;
+      bar.classList.add("show");
+    }
+
+    function clearNotice() {
+      const bar = document.getElementById("noticeBar");
+      bar.textContent = "";
+      bar.classList.remove("show");
+      document.getElementById("playerName").classList.remove("error");
+    }
+
+    async function fetchState() {
+      const res = await fetch(API_URL + "?t=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) throw new Error("fetch failed");
+      const json = await res.json();
+      return json.data;
+    }
+
+    async function putState(data) {
+      const res = await fetch(API_URL, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: "carton-oripa-17", data })
+      });
+      if (!res.ok) throw new Error("put failed");
+      const json = await res.json();
+      return json.data;
     }
 
     function render() {
-      const grid = document.getElementById("packGrid");
-      grid.innerHTML = "";
+      if (!serverState) return;
 
-      const openedList = state.packs.filter((p) => p.opened);
-      const hitOpened = openedList.some((p) => p.isHit);
+      const { round, hit, opened = {}, history = [] } = serverState;
+      const openedKeys = Object.keys(opened);
+      const hitOpened = opened[String(hit)] !== undefined;
+      const myDraw = getMyDraw(round);
 
-      document.getElementById("remainCount").textContent = `${TOTAL - openedList.length} / ${TOTAL}`;
-      document.getElementById("openedCount").textContent = String(openedList.length);
+      document.getElementById("roundLabel").textContent = `第${round}回`;
+      document.getElementById("remainCount").textContent = `${TOTAL - openedKeys.length} / ${TOTAL}`;
+      document.getElementById("openedCount").textContent = String(openedKeys.length);
+
       const hitEl = document.getElementById("hitStatus");
       if (hitOpened) {
         hitEl.textContent = "当たり出ました！";
@@ -548,41 +643,65 @@
         hitEl.classList.remove("hit-found");
       }
 
-      state.packs.forEach((pack, idx) => {
+      const playerRow = document.getElementById("playerRow");
+      const drawnBanner = document.getElementById("drawnBanner");
+      if (myDraw) {
+        playerRow.style.display = "none";
+        drawnBanner.classList.add("show");
+        drawnBanner.innerHTML = myDraw.isHit
+          ? `🎉 <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num} で大当たり！</strong>`
+          : `✅ <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num}</strong> を引きました（ハズレ）`;
+      } else {
+        playerRow.style.display = "block";
+        drawnBanner.classList.remove("show");
+      }
+
+      const grid = document.getElementById("packGrid");
+      grid.innerHTML = "";
+
+      for (let num = 1; num <= TOTAL; num++) {
+        const entry = opened[String(num)];
+        const isOpened = Boolean(entry);
+        const isHit = num === hit;
+
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "pack" + (pack.opened ? ` opened ${pack.isHit ? "hit" : "miss"}` : "");
-        btn.dataset.idx = idx;
+        btn.className = "pack" + (isOpened ? ` opened ${isHit ? "hit" : "miss"}` : "");
 
-        if (!pack.opened) {
+        if (!isOpened) {
           btn.innerHTML = `
-            <span class="pack-num">No.${pack.num}</span>
+            <span class="pack-num">No.${num}</span>
             <span class="pack-logo">ORIPA</span>
-            <span class="pack-sub">タップで開封</span>
+            <span class="pack-sub">${myDraw ? "開封済み待ち" : "タップで開封"}</span>
           `;
-          btn.addEventListener("click", () => openPack(idx, btn));
+          if (!myDraw) {
+            btn.addEventListener("click", () => handlePick(num, btn));
+          } else {
+            btn.disabled = true;
+            btn.style.opacity = "0.7";
+            btn.style.cursor = "default";
+          }
         } else {
           btn.disabled = true;
           btn.innerHTML = `
-            <span class="pack-num">No.${pack.num}</span>
-            <span class="pack-result-badge">${pack.isHit ? "🎉 当たり！" : "💀 ハズレ"}</span>
-            ${pack.player ? `<span class="pack-player">${escapeHtml(pack.player)}</span>` : ""}
+            <span class="pack-num">No.${num}</span>
+            <span class="pack-result-badge">${isHit ? "🎉 当たり！" : "💀 ハズレ"}</span>
+            ${entry.player ? `<span class="pack-player">${escapeHtml(entry.player)}</span>` : ""}
           `;
         }
         grid.appendChild(btn);
-      });
+      }
 
       const historyCard = document.getElementById("historyCard");
       const historyList = document.getElementById("historyList");
-      if (state.history.length > 0) {
+      if (history.length > 0) {
         historyCard.style.display = "block";
         historyList.innerHTML = "";
-        [...state.history].reverse().forEach((h) => {
+        [...history].reverse().forEach((h) => {
           const li = document.createElement("li");
           li.className = "history-item" + (h.isHit ? " hit-row" : "");
-          const who = h.player ? `${escapeHtml(h.player)} / ` : "";
           li.innerHTML = `
-            <span>#${h.order} ${who}<strong>No.${h.num}</strong></span>
+            <span>#${h.order} ${escapeHtml(h.player)} / <strong>No.${h.num}</strong></span>
             <span>${h.isHit ? "🎉 <strong>大当たり！</strong>" : "💀 ハズレ"}</span>
           `;
           historyList.appendChild(li);
@@ -592,62 +711,95 @@
       }
     }
 
-    function openPack(idx, el) {
-      if (busy || state.packs[idx].opened) return;
-      busy = true;
+    async function handlePick(num, btnEl) {
+      if (busy || !serverState) return;
+      clearNotice();
 
       const nameInput = document.getElementById("playerName");
       const player = nameInput.value.trim();
-      el.classList.add("shaking");
+      if (!player) {
+        nameInput.classList.add("error");
+        nameInput.focus();
+        showNotice("先にお名前を入力してからパックをタップしてください！");
+        return;
+      }
 
-      setTimeout(() => {
-        el.classList.remove("shaking");
-        const pack = state.packs[idx];
-        pack.opened = true;
-        pack.player = player;
-        pack.order = state.history.length + 1;
-
-        state.history.push({
-          order: pack.order,
-          num: pack.num,
-          player,
-          isHit: pack.isHit
-        });
-        saveState();
-        nameInput.value = "";
+      if (getMyDraw(serverState.round)) {
         render();
-        showResultModal(pack);
+        return;
+      }
+
+      busy = true;
+      btnEl.classList.add("shaking");
+
+      try {
+        const latest = await fetchState();
+        serverState = latest;
+
+        if (latest.opened && latest.opened[String(num)]) {
+          btnEl.classList.remove("shaking");
+          showNotice(`タッチの差で No.${num} は別の人が引きました！別のパックを選んでください。`);
+          render();
+          busy = false;
+          return;
+        }
+
+        const nextOpened = { ...(latest.opened || {}) };
+        const nextHistory = [...(latest.history || [])];
+        const order = nextHistory.length + 1;
+        const isHit = num === latest.hit;
+
+        nextOpened[String(num)] = { player, order };
+        nextHistory.push({ order, num, player, isHit });
+
+        const updated = await putState({
+          round: latest.round,
+          hit: latest.hit,
+          opened: nextOpened,
+          history: nextHistory
+        });
+
+        serverState = updated;
+        setMyDraw(updated.round, { num, player, isHit });
+
+        setTimeout(() => {
+          btnEl.classList.remove("shaking");
+          render();
+          showResultModal(num, player, isHit);
+          busy = false;
+        }, 350);
+      } catch (err) {
+        btnEl.classList.remove("shaking");
+        showNotice("通信エラーが起きました。もう一度お試しください！");
         busy = false;
-      }, 480);
+      }
     }
 
-    function showResultModal(pack) {
+    function showResultModal(num, player, isHit) {
       const backdrop = document.getElementById("modalBackdrop");
       const box = document.getElementById("modalBox");
       const emoji = document.getElementById("modalEmoji");
       const title = document.getElementById("modalTitle");
       const desc = document.getElementById("modalDesc");
 
-      const who = pack.player ? `【${pack.player}さん】\n` : "";
-
-      if (pack.isHit) {
+      if (isHit) {
         box.className = "modal hit";
         emoji.textContent = "🎉👑✨";
-        title.textContent = `No.${pack.num} 大当たり！！`;
-        desc.innerHTML = `${who ? `<strong>${escapeHtml(pack.player)}さん</strong>、おめでとうございます！！<br>` : ""}<strong>カートンオリパ 当たり1口 獲得！！</strong><br><span style="font-size:12px;color:#fde68a;">※注意：いらなかったら返品してください。</span>`;
+        title.textContent = `No.${num} 大当たり！！`;
+        desc.innerHTML = `<strong>${escapeHtml(player)}さん</strong>、おめでとうございます！！<br><strong>カートンオリパ 当たり1口 獲得！！</strong><br><span style="font-size:12px;color:#fde68a;">※注意：いらなかったら返品してください。</span>`;
         launchConfetti();
       } else {
         box.className = "modal";
         emoji.textContent = "💀🫵";
-        title.textContent = `No.${pack.num} ハズレ…`;
+        title.textContent = `No.${num} ハズレ…`;
         const line = MISS_LINES[Math.floor(Math.random() * MISS_LINES.length)];
-        desc.innerHTML = `${who ? `<strong>${escapeHtml(pack.player)}さん</strong><br>` : ""}${escapeHtml(line)}`;
+        desc.innerHTML = `<strong>${escapeHtml(player)}さん</strong><br>${escapeHtml(line)}`;
       }
       backdrop.classList.add("show");
     }
 
     function escapeHtml(str) {
-      return str.replace(/[&<>"']/g, (c) => ({
+      return String(str).replace(/[&<>"']/g, (c) => ({
         "&": "&amp;",
         "<": "&lt;",
         ">": "&gt;",
@@ -674,14 +826,36 @@
       document.getElementById("confirmBox").classList.remove("show");
     });
 
-    document.getElementById("confirmReset").addEventListener("click", () => {
-      state = createFreshState();
-      saveState();
-      document.getElementById("confirmBox").classList.remove("show");
+    document.getElementById("confirmReset").addEventListener("click", async () => {
+      if (busy || !serverState) return;
+      busy = true;
+      try {
+        const nextRound = (serverState.round || 1) + 1;
+        const nextHit = Math.floor(Math.random() * TOTAL) + 1;
+        const updated = await putState({
+          round: nextRound,
+          hit: nextHit,
+          opened: {},
+          history: []
+        });
+        serverState = updated;
+        document.getElementById("confirmBox").classList.remove("show");
+        clearNotice();
+        render();
+      } catch (_) {
+        showNotice("リセットに失敗しました。再度お試しください。");
+      }
+      busy = false;
+    });
+
+    document.getElementById("unlockSelf").addEventListener("click", () => {
+      if (!serverState) return;
+      try {
+        localStorage.removeItem(getDrawnKey(serverState.round));
+      } catch (_) {}
       render();
     });
 
-    // Simple confetti effect for hit
     function launchConfetti() {
       const canvas = document.getElementById("confetti");
       const ctx = canvas.getContext("2d");
@@ -724,7 +898,27 @@
       tick();
     }
 
-    render();
+    async function init() {
+      try {
+        serverState = await fetchState();
+        render();
+      } catch (_) {
+        document.getElementById("hitStatus").textContent = "通信エラー";
+      }
+
+      setInterval(async () => {
+        if (busy) return;
+        try {
+          const latest = await fetchState();
+          if (JSON.stringify(latest) !== JSON.stringify(serverState)) {
+            serverState = latest;
+            render();
+          }
+        } catch (_) {}
+      }, 4000);
+    }
+
+    init();
   </script>
 </body>
 </html>
