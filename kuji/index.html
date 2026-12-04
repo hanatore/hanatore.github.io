@@ -12,6 +12,7 @@
       --gold-deep: #f59e0b;
       --purple: #7c3aed;
       --pink: #ec4899;
+      --cyan: #22d3ee;
       --card-bg: rgba(30, 18, 60, 0.85);
       --border: rgba(255, 216, 77, 0.35);
       --text: #f8fafc;
@@ -101,7 +102,11 @@
       color: var(--gold);
     }
 
-    .stat-val.hit-found {
+    .stat-val.secret-val {
+      color: #67e8f9;
+    }
+
+    .stat-val.done-val {
       color: #4ade80;
     }
 
@@ -269,8 +274,14 @@
       box-shadow: 0 0 22px rgba(255, 216, 77, 0.55);
     }
 
+    .pack.opened.secret {
+      background: linear-gradient(145deg, #164e63 0%, #581c87 55%, #831843 100%);
+      border: 2px solid #67e8f9;
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.45), 0 0 12px rgba(236, 72, 153, 0.4);
+    }
+
     .pack-result-badge {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 900;
       margin: 2px 0;
       z-index: 1;
@@ -283,6 +294,11 @@
     .pack.opened.hit .pack-result-badge {
       color: #fef08a;
       text-shadow: 0 0 8px rgba(250, 204, 21, 0.8);
+    }
+
+    .pack.opened.secret .pack-result-badge {
+      color: #a5f3fc;
+      text-shadow: 0 0 8px rgba(34, 211, 238, 0.85);
     }
 
     .pack-player {
@@ -333,6 +349,11 @@
     .history-item.hit-row {
       background: rgba(250, 204, 21, 0.16);
       border: 1px solid rgba(250, 204, 21, 0.45);
+    }
+
+    .history-item.secret-row {
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(103, 232, 249, 0.45);
     }
 
     .admin-panel {
@@ -434,6 +455,12 @@
       box-shadow: 0 0 40px rgba(255, 216, 77, 0.55);
     }
 
+    .modal.secret {
+      background: linear-gradient(160deg, #164e63 0%, #4c1d95 55%, #831843 100%);
+      border: 2.5px solid #67e8f9;
+      box-shadow: 0 0 40px rgba(34, 211, 238, 0.55);
+    }
+
     @keyframes popIn {
       from { opacity: 0; transform: scale(0.84); }
       to { opacity: 1; transform: scale(1); }
@@ -455,6 +482,10 @@
       color: #fde047;
     }
 
+    .modal.secret .modal-title {
+      color: #a5f3fc;
+    }
+
     .modal-desc {
       font-size: 14px;
       line-height: 1.6;
@@ -472,6 +503,11 @@
       cursor: pointer;
       background: var(--gold);
       color: #1e1b4b;
+    }
+
+    .modal.secret .modal-close {
+      background: linear-gradient(90deg, #22d3ee, #e879f9);
+      color: #0f172a;
     }
 
     canvas#confetti {
@@ -501,12 +537,12 @@
         <div class="stat-val" id="remainCount">- / 17</div>
       </div>
       <div class="stat-box">
-        <div class="stat-label">当たり状況</div>
+        <div class="stat-label">👑 当たり</div>
         <div class="stat-val" id="hitStatus">読込中…</div>
       </div>
       <div class="stat-box">
-        <div class="stat-label">開封済み</div>
-        <div class="stat-val" id="openedCount">-</div>
+        <div class="stat-label">🔮 シークレット</div>
+        <div class="stat-val secret-val" id="secretStatus">読込中…</div>
       </div>
     </div>
 
@@ -535,7 +571,7 @@
       <button type="button" class="btn-reset" id="resetToggle">🔄 全員の結果をリセット＆シャッフル</button>
       <button type="button" class="btn-reset" id="unlockSelf">🔓 この端末の1回制限を解除（テスト用）</button>
       <div class="confirm-box" id="confirmBox">
-        <div style="font-size:13px; color:#fecaca;">全員の開封履歴をリセットして、17口を新しくシャッフルしますか？</div>
+        <div style="font-size:13px; color:#fecaca;">全員の開封履歴をリセットして、17口（当たり1・シークレット2）を新しくシャッフルしますか？</div>
         <div class="confirm-actions">
           <button type="button" class="btn-cancel" id="cancelReset">やめる</button>
           <button type="button" class="btn-danger" id="confirmReset">リセットする</button>
@@ -571,6 +607,21 @@
 
     let serverState = null;
     let busy = false;
+
+    function pickHitAndSecrets() {
+      const nums = Array.from({ length: TOTAL }, (_, i) => i + 1);
+      for (let i = nums.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [nums[i], nums[j]] = [nums[j], nums[i]];
+      }
+      return { hit: nums[0], secrets: [nums[1], nums[2]] };
+    }
+
+    function getTier(num, state) {
+      if (num === state.hit) return "hit";
+      if (Array.isArray(state.secrets) && state.secrets.includes(num)) return "secret";
+      return "miss";
+    }
 
     function getDrawnKey(round) {
       return `carton_kuji_drawn_r${round}`;
@@ -625,22 +676,32 @@
     function render() {
       if (!serverState) return;
 
-      const { round, hit, opened = {}, history = [] } = serverState;
+      const { round, hit, secrets = [], opened = {}, history = [] } = serverState;
       const openedKeys = Object.keys(opened);
       const hitOpened = opened[String(hit)] !== undefined;
+      const secretsOpenedCount = secrets.filter((s) => opened[String(s)] !== undefined).length;
+      const secretsRemain = Math.max(0, secrets.length - secretsOpenedCount);
       const myDraw = getMyDraw(round);
 
       document.getElementById("roundLabel").textContent = `第${round}回`;
       document.getElementById("remainCount").textContent = `${TOTAL - openedKeys.length} / ${TOTAL}`;
-      document.getElementById("openedCount").textContent = String(openedKeys.length);
 
       const hitEl = document.getElementById("hitStatus");
       if (hitOpened) {
-        hitEl.textContent = "当たり出ました！";
-        hitEl.classList.add("hit-found");
+        hitEl.textContent = "出た！";
+        hitEl.classList.add("done-val");
       } else {
-        hitEl.textContent = "残り 1口";
-        hitEl.classList.remove("hit-found");
+        hitEl.textContent = "残り 1";
+        hitEl.classList.remove("done-val");
+      }
+
+      const secEl = document.getElementById("secretStatus");
+      if (secretsRemain === 0) {
+        secEl.textContent = "全出！";
+        secEl.classList.add("done-val");
+      } else {
+        secEl.textContent = `残り ${secretsRemain}`;
+        secEl.classList.remove("done-val");
       }
 
       const playerRow = document.getElementById("playerRow");
@@ -648,9 +709,14 @@
       if (myDraw) {
         playerRow.style.display = "none";
         drawnBanner.classList.add("show");
-        drawnBanner.innerHTML = myDraw.isHit
-          ? `🎉 <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num} で大当たり！</strong>`
-          : `✅ <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num}</strong> を引きました（ハズレ）`;
+        const myTier = myDraw.tier || (myDraw.isHit ? "hit" : "miss");
+        if (myTier === "hit") {
+          drawnBanner.innerHTML = `🎉 <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num} で大当たり！</strong>`;
+        } else if (myTier === "secret") {
+          drawnBanner.innerHTML = `🔮 <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num} でシークレット！</strong>`;
+        } else {
+          drawnBanner.innerHTML = `✅ <strong>${escapeHtml(myDraw.player)}</strong>さんは <strong>No.${myDraw.num}</strong> を引きました（ハズレ）`;
+        }
       } else {
         playerRow.style.display = "block";
         drawnBanner.classList.remove("show");
@@ -662,11 +728,11 @@
       for (let num = 1; num <= TOTAL; num++) {
         const entry = opened[String(num)];
         const isOpened = Boolean(entry);
-        const isHit = num === hit;
+        const tier = getTier(num, serverState);
 
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "pack" + (isOpened ? ` opened ${isHit ? "hit" : "miss"}` : "");
+        btn.className = "pack" + (isOpened ? ` opened ${tier}` : "");
 
         if (!isOpened) {
           btn.innerHTML = `
@@ -683,9 +749,10 @@
           }
         } else {
           btn.disabled = true;
+          const badgeText = tier === "hit" ? "🎉 当たり！" : tier === "secret" ? "🔮 SECRET!" : "💀 ハズレ";
           btn.innerHTML = `
             <span class="pack-num">No.${num}</span>
-            <span class="pack-result-badge">${isHit ? "🎉 当たり！" : "💀 ハズレ"}</span>
+            <span class="pack-result-badge">${badgeText}</span>
             ${entry.player ? `<span class="pack-player">${escapeHtml(entry.player)}</span>` : ""}
           `;
         }
@@ -698,11 +765,13 @@
         historyCard.style.display = "block";
         historyList.innerHTML = "";
         [...history].reverse().forEach((h) => {
+          const hTier = h.tier || (h.isHit ? "hit" : "miss");
           const li = document.createElement("li");
-          li.className = "history-item" + (h.isHit ? " hit-row" : "");
+          li.className = "history-item" + (hTier === "hit" ? " hit-row" : hTier === "secret" ? " secret-row" : "");
+          const label = hTier === "hit" ? "🎉 <strong>大当たり！</strong>" : hTier === "secret" ? "🔮 <strong>シークレット！</strong>" : "💀 ハズレ";
           li.innerHTML = `
             <span>#${h.order} ${escapeHtml(h.player)} / <strong>No.${h.num}</strong></span>
-            <span>${h.isHit ? "🎉 <strong>大当たり！</strong>" : "💀 ハズレ"}</span>
+            <span>${label}</span>
           `;
           historyList.appendChild(li);
         });
@@ -747,25 +816,26 @@
         const nextOpened = { ...(latest.opened || {}) };
         const nextHistory = [...(latest.history || [])];
         const order = nextHistory.length + 1;
-        const isHit = num === latest.hit;
+        const tier = getTier(num, latest);
 
         nextOpened[String(num)] = { player, order };
-        nextHistory.push({ order, num, player, isHit });
+        nextHistory.push({ order, num, player, tier, isHit: tier === "hit" });
 
         const updated = await putState({
           round: latest.round,
           hit: latest.hit,
+          secrets: latest.secrets || [],
           opened: nextOpened,
           history: nextHistory
         });
 
         serverState = updated;
-        setMyDraw(updated.round, { num, player, isHit });
+        setMyDraw(updated.round, { num, player, tier, isHit: tier === "hit" });
 
         setTimeout(() => {
           btnEl.classList.remove("shaking");
           render();
-          showResultModal(num, player, isHit);
+          showResultModal(num, player, tier);
           busy = false;
         }, 350);
       } catch (err) {
@@ -775,19 +845,25 @@
       }
     }
 
-    function showResultModal(num, player, isHit) {
+    function showResultModal(num, player, tier) {
       const backdrop = document.getElementById("modalBackdrop");
       const box = document.getElementById("modalBox");
       const emoji = document.getElementById("modalEmoji");
       const title = document.getElementById("modalTitle");
       const desc = document.getElementById("modalDesc");
 
-      if (isHit) {
+      if (tier === "hit") {
         box.className = "modal hit";
         emoji.textContent = "🎉👑✨";
         title.textContent = `No.${num} 大当たり！！`;
         desc.innerHTML = `<strong>${escapeHtml(player)}さん</strong>、おめでとうございます！！<br><strong>カートンオリパ 当たり1口 獲得！！</strong><br><span style="font-size:12px;color:#fde68a;">※注意：いらなかったら返品してください。</span>`;
-        launchConfetti();
+        launchConfetti(["#ffd84d", "#ec4899", "#38bdf8", "#4ade80", "#ffffff"]);
+      } else if (tier === "secret") {
+        box.className = "modal secret";
+        emoji.textContent = "🔮✨🃏";
+        title.textContent = `No.${num} シークレット！！`;
+        desc.innerHTML = `<strong>${escapeHtml(player)}さん</strong>、引き強すぎ！！<br><strong>✨ シークレット枠 獲得！！ ✨</strong><br><span style="font-size:12px;color:#a5f3fc;">中身はカートンさん＆ズンズン商会からのお楽しみ🤫</span>`;
+        launchConfetti(["#22d3ee", "#e879f9", "#a855f7", "#ffffff"]);
       } else {
         box.className = "modal";
         emoji.textContent = "💀🫵";
@@ -831,10 +907,11 @@
       busy = true;
       try {
         const nextRound = (serverState.round || 1) + 1;
-        const nextHit = Math.floor(Math.random() * TOTAL) + 1;
+        const { hit, secrets } = pickHitAndSecrets();
         const updated = await putState({
           round: nextRound,
-          hit: nextHit,
+          hit,
+          secrets,
           opened: {},
           history: []
         });
@@ -856,12 +933,11 @@
       render();
     });
 
-    function launchConfetti() {
+    function launchConfetti(colors) {
       const canvas = document.getElementById("confetti");
       const ctx = canvas.getContext("2d");
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
-      const colors = ["#ffd84d", "#ec4899", "#38bdf8", "#4ade80", "#ffffff"];
       const pieces = Array.from({ length: 90 }, () => ({
         x: Math.random() * canvas.width,
         y: -20 - Math.random() * 120,
