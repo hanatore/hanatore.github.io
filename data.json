@@ -2,10 +2,11 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.8",
-  "updatedAt": "2026-12-05T10:50:00+09:00",
+  "updatedAt": "2026-12-05T11:05:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-05に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
+   "トレカマスター大須万松寺通店 X @TCG_Master_Osu 12/05 10:04「12/05 更新版 超高額買取WANTED」M7ハドウシーカー（画像2枚を原寸DL→絵柄・型番・価格を目視照合：メガルカリオZex MUR 42,000・SAR 9,500・SR 1,600／メガガブリアスZex SAR 4,300・SR 500／メガアブソルZex SAR 4,000・SR 700／コルニの本気SAR 2,500・SR 700／マキシの熱血SAR 1,800／テレパス超エネルギーSR 800／リオルAR 300／カメックスAR 900／キュウコンAR 350／メガルカリオZex RR 500／https://x.com/TCG_Master_Osu/status/2129019030875103644）",
    "シンソク 公式 郵送買取価格一覧 ポケカ（2026-12-05 10:33取得・状態S。ハドウシーカー6,800→6,700、30th17,000→17,100、ストームエメラルダ6,500→6,600、MEGAドリームex10,000→10,200、テラスタルフェス14,800→14,600、熱風16,000→16,100／https://shinsoku-tcg.com/yuso-kaitori）",
    "シンソク 公式 郵送買取価格一覧 ワンピース（2026-12-05 10:33取得・状態S。OP-18 5,000→6,600、EB-05 6,500→7,500、OP-17 7,100→7,300、OP-16 6,800→7,100、EB-03 8,600→10,100、PRB-01 17,900→18,100／https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
    "ラントゥ（Runto）公式HP 買取カート価格（2026-12-05 10:35取得・バリエーション別。ハドウシーカーはシュリ有6,700/無6,300、30thはシュリ有16,500/無16,000、ストームエメラルダはシュリ有6,800/無6,200が在庫復活、151のシュリ有43,000は引き続き在庫切れ／https://runto666.com/product-category/card/）",
@@ -2196,10 +2197,10 @@
      "storeId": "toremasu",
      "type": "buy",
      "price": 42000,
-     "asOf": "2026-12-02",
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2303,11 +2304,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 9000,
-     "asOf": "2026-12-02",
+     "price": 9500,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2402,11 +2403,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 3800,
-     "asOf": "2026-12-02",
+     "price": 4000,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2492,11 +2493,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 4000,
-     "asOf": "2026-12-02",
+     "price": 4300,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2573,11 +2574,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 2300,
-     "asOf": "2026-12-02",
+     "price": 2500,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2654,11 +2655,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 1500,
-     "asOf": "2026-12-01",
+     "price": 1800,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2736,10 +2737,10 @@
      "storeId": "toremasu",
      "type": "buy",
      "price": 800,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2834,11 +2835,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 1500,
-     "asOf": "2026-12-02",
+     "price": 1600,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -2924,11 +2925,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 750,
-     "asOf": "2026-12-02",
+     "price": 800,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3005,11 +3006,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 600,
-     "asOf": "2026-12-01",
+     "price": 700,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3096,10 +3097,10 @@
      "storeId": "toremasu",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3185,11 +3186,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 400,
-     "asOf": "2026-12-01",
+     "price": 500,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3275,11 +3276,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 800,
-     "asOf": "2026-12-01",
+     "price": 900,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3365,11 +3366,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 300,
-     "asOf": "2026-12-01",
+     "price": 350,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3455,11 +3456,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 250,
-     "asOf": "2026-12-02",
+     "price": 300,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2128308246557430142",
-     "note": "トレマス 12/02更新版 M7ハドウシーカーWANTED（12/03 11:00投稿・X画像と目視照合）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3546,10 +3547,10 @@
      "storeId": "toremasu",
      "type": "buy",
      "price": 150,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -3626,11 +3627,11 @@
     {
      "storeId": "toremasu",
      "type": "buy",
-     "price": 200,
-     "asOf": "2026-12-01",
+     "price": 500,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2127592032797687895",
-     "note": "12/01更新版 超高額買取WANTED（M7 ハドウシーカー）"
+     "sourceUrl": "https://x.com/TCG_Master_Osu/status/2129019030875103644",
+     "note": "トレマス 12/05更新版 M7ハドウシーカーWANTED（12/05 10:04投稿・画像2枚を原寸で目視照合／数量限定高価買取）"
     }
    ]
   },
@@ -13110,6 +13111,14 @@
   }
  ],
  "notices": [
+  {
+   "date": "2026-12-05",
+   "shop": "朝の10:30組（トレマス M7）",
+   "game": "pokeca",
+   "storeId": "toremasu",
+   "title": "12/05 トレマス M7：メガルカリオZex SAR 9,000→9,500・SR 200→500、リオルAR 250→300へ",
+   "body": "トレカマスター大須万松寺通店が12/05 10:04に投稿した「12/05 更新版 超高額買取WANTED」M7ハドウシーカー表を反映しました（画像2枚を原寸で目視照合）。メガルカリオZex SAR（110/078）9,000→9,500、メガアブソルZex SAR 3,800→4,000、メガガブリアスZex SAR 4,000→4,300、コルニの本気SAR 2,300→2,500、マキシの熱血SAR 1,500→1,800、メガルカリオZex SR（096/078）1,500→1,600、テレパス超エネルギーSR 750→800、コルニの本気SR 600→700、メガガブリアスZex SR 400→500、カメックスAR 800→900、キュウコンAR 300→350、リオルAR 250→300、メガルカリオZex RR（057/078）200→500へ上昇しました。メガルカリオZex MUR 42,000・シンボラーex SAR 800・メガアブソルZex SR 700・レジギガスAR 150は据え置きです。"
+  },
   {
    "date": "2026-12-05",
    "shop": "朝の10:30組",
