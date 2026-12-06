@@ -112,7 +112,7 @@ op05 = next(b for b in data['boxes'] if b['id'] == 'op05')
 op05_shinsoku = max(o['price'] for o in op05['offers'] if o['storeId'] == 'shinsoku' and o['type'] == 'buy')
 
 scenarios = [
-    ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['買取ランキング','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
+    ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['今日のBOX買取（発売順）','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
     ("search/card", "state.tab='search'; state.mode='card'; state.query=''; render();", ['キハダ','メルカリ','最高買取']),
     ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの発売新しい順']),
     ("search/arb", "state.mode='arb'; render();", ['+¥1,020','仕入れ→買取']),

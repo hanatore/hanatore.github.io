@@ -1409,14 +1409,13 @@ function homeRankingHtml() {
   const boxes = boxesFor(state.game)
     .map((b) => ({ b, p: bestBuy(b, cond) }))
     .filter((x) => x.p)
-    .sort((a, b) => b.p.price - a.p.price)
-    .slice(0, 6);
+    .sort((a, b) => String(b.b.release || '').localeCompare(String(a.b.release || '')));
   if (!boxes.length) return '';
   return `<section class="section">
-    ${sectionHead('買取ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="box"')}
-    <div class="rail">${boxes.map(({ b, p }, i) => `
+    ${sectionHead('今日のBOX買取（発売順）', 'box', 'すべて見る', 'shortcut', 'data-mode="box"')}
+    <div class="rail">${boxes.map(({ b, p }) => `
       <button class="rank-card" type="button" data-act="detail" data-kind="box" data-id="${esc(b.id)}">
-        <span class="rank-num">${i + 1}</span>
+        ${b.release ? `<span class="rank-num">${esc(b.release.slice(2, 7).replace('-', '/'))}</span>` : ''}
         ${thumb(b, 'box')}
         <span class="rank-name">${esc(b.name)}</span>
         <span><span class="price">${yen(p.price)}</span></span>
