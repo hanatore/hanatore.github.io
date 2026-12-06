@@ -2,10 +2,19 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.8",
-  "updatedAt": "2026-12-06T14:20:00+09:00",
+  "updatedAt": "2026-12-06T14:55:00+09:00",
   "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
+   "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-12-06 14:46 JST（14:35枠で再確認・大須店13:00-19:00受付中。ハドウシーカー6,300／6,000・30th16,800／16,000・ストームエメラルダ6,800／6,000・アビスアイ6,600／6,200・ニンジャスピナー6,300／6,000・151 38,000／36,500は据え置き、メガドリームex9,700→10,000／8,800→9,000、熱風のアリーナのシュリ無15,500→15,200。OP-01 25,000・OP-05 33,000・OP-16 7,400・OP-17 7,600・OP-18 7,100・EB-01 18,500・EB-02 20,000・EB-03 10,800・EB-04 13,000・EB-05 7,400・PRB-01 17,600・PRB-02 8,600は据え置き／https://kaitori-expo.com/expo-build/cms/buyback/）",
+   "買取サムライ X @kaitori_samurai 12/06 14:00「12/6本日の買取価格です」（BOX画像4枚を原寸DL→絵柄・型番・価格を目視照合：ハドウシーカー6,800→6,600／シュリ無6,200→6,000、アビスアイ6,500→6,400／6,600据え置き、151のシュリ無32,000→30,000（シュリ有35,000据え置き）／30th17,200・15,000、ストームエメラルダ6,800・5,500、ニンジャスピナー6,300・5,800、ムニキスゼロ6,300・5,800、メガドリームex10,000・8,500、インフェルノX12,800・10,000、メガブレイブ6,300・5,400、メガシンフォニア6,300・5,400、ブラックボルト19,000・16,000、ホワイトフレア18,000・15,500、ロケット団17,500、熱風16,000・12,000、テラスタルフェス14,000・13,000、超電ブレイカー22,000・15,000、楽園ドラゴーナ14,500、OP-18 6,600は据え置き／https://x.com/kaitori_samurai/status/2129440828099805338）",
+   "買取番長 X @KaitoriBancho 12/06 14:02〜14:05の各買取表（画像を原寸DL→絵柄・価格を目視照合：ハドウシーカー6,800→6,300／シュリ無6,200→5,500、ストームエメラルダ6,800→6,600、アビスアイ6,500→6,300、インフェルノX13,000→12,800、メガブレイブ6,500→6,300（シュリ無は買取なし）、メガシンフォニア6,300→6,100、超電ブレイカー25,200→24,000、30thのシュリ無15,800→16,000（シュリ有17,000据え置き）／ニンジャスピナー6,300・5,500、ムニキスゼロ6,500・6,200、メガドリームex9,000・8,500、ブラックボルト20,000・15,000、ホワイトフレア19,500・14,500、熱風16,000・12,000、ロケット団19,000・14,500、テラスタルフェス14,000・11,500、楽園ドラゴーナ14,500・10,000は据え置き／OP-18 7,000→7,100、OP-17 7,600・EB-05 7,600据え置き／https://x.com/KaitoriBancho/status/2129442062428930345 ・https://x.com/KaitoriBancho/status/2129442180020555977 ・https://x.com/KaitoriBancho/status/2129441809327940046 ・https://x.com/KaitoriBancho/status/2129441403512263136）",
+   "GIRAFULL名古屋大須 X @GIRAFULL_nagoya 12/06 14:13 ポケカ高価買取（画像を原寸DL→カード絵柄「メガガブリアスZex SR」を目視照合：メガガブリアスZex SR 600→800。同日13:25の汎用デッキパーツ表のリオル[でんこうせっか]1,000・リオル[パンチ]800・ダイゴのメタグロスex500・ノコッチ150・ロケット団のラムダ200は別カード（ARリオル等）のため反映せず／https://x.com/GIRAFULL_nagoya/status/2129444197501694390）",
+   "竜星の嵐 名古屋店 X @card_arashi_n 12/05 21:41「ポケカ高価買取表 12/5更新版」（未反映だったため今回反映。画像を原寸DL→カード絵柄・型番を目視照合：メガルカリオZex SAR110/078 8,000→10,000、SR096/078 1,000→1,800、RR057/078 300→600、メガアブソルZex SR093/078 1,000→500、テレパス超エネルギーSR105/078 800→700。リオル[でんこうせっか]800・リオル[パンチ]700・メガアブソルZex RR50・マシマシラ20は登録カードと別仕様のため見送り。12/06はポケカの新規投稿なし／https://x.com/card_arashi_n/status/2129194504699969619）",
+   "アムタフ名古屋大須 X @AMTAF_SHOP_2 12/06は12時オープンBOX表（13:25枠で反映済み）以降、14:45時点でポケカBOX表の追加投稿なし。PSA保証4,500円・遊戯王表は未収録カテゴリのため見送り",
+   "買取ひよこ X @kaitorihiyoko 12/06 14:45時点で当日の「本日の買取価格」は未投稿（最新は12/05 15:41の価格更新ポスト）→12/05値のまま据え置き",
+   "トレカキャンプ 買取情報 X @Torecacamp_buy 12/06 14:45時点で未開封BOX表は未投稿（11:45頃のPSA10買取表と12/05夜のハドウシーカー単体表のみ）→BOX据え置き",
+   "カードラボ名古屋大須店 X @osu_clabo・トレカマスター大須 X @TCG_Master_Osu・三洋堂トレカ館大須 X @sanyodoTCG_osu は12/06午前の販売・買取保証ポストのみで、当日のポケカBOX表の新規投稿なし（据え置き）",
    "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-12-06 13:33 JST（catalog API・大須店13:00-19:00受付中。ハドウシーカー7,100→6,300／シュリ無6,600→6,000、30th17,500→16,800、ストームエメラルダ7,200→6,800／シュリ無据え置き、アビスアイ6,800→6,600・シュリ無6,100→6,200、インフェルノX12,800・シュリ無12,300→11,000、メガブレイブ6,500→6,700、メガシンフォニアのシュリ無5,800→5,700、OP-18 7,000→7,100、EB-03 10,200→10,800、EB-05 7,500→7,400、PRB-01 17,500→17,600。ムニキスゼロ・ブラックボルト・ホワイトフレアのシュリ有は買取締切／https://kaitori-expo.com/expo-build/cms/buyback/）",
    "ネクストジェン X @ko7kory 12/06 13:07 ポケカ未開封BOX表（画像を原寸DL→目視照合：ハドウシーカー6,800→6,600・30th17,200→17,500・ストームエメラルダ6,400→6,500・アビスアイ5,800→6,000・インフェルノX13,300→13,000・メガドリームex9,500→9,800／ニンジャスピナー6,200・ムニキスゼロ6,500・メガブレイブ6,000・メガシンフォニア5,800は据え置き／https://x.com/ko7kory/status/2129427540385435897）。13:17のワンピ強化でOP-16 7,400・EB-05 8,100を初登録、PRB-01 18,200据え置き（https://x.com/ko7kory/status/2129431762195579130）",
    "アムタフ名古屋大須 X @AMTAF_SHOP_2 12/06 12時オープンBOX表（画像3枚を原寸DL→目視照合：ハドウシーカー6,700→6,300／シュリ無6,000→5,500、ストームエメラルダ6,000→6,300／シュリ無5,000→5,500、メガブレイブのシュリ無5,200→5,000、OP-17 6,500→7,000／30th16,500・14,500、アビスアイ6,000・5,000、ニンジャスピナー6,000・5,000、ムニキスゼロ6,000・5,000、メガドリームex9,200・8,200、インフェルノX13,000・10,000、メガシンフォニア5,500・4,700は据え置き／https://x.com/AMTAF_SHOP_2/status/2129408434747687046）",
@@ -213,6 +222,30 @@
    "カードラボ名古屋大須店 X @osu_clabo 12/05 14:40時点で当日の投稿なし（買取表未投稿）"
   ],
   "notices": [
+   {
+    "date": "2026-12-06",
+    "shop": "14:35枠（サムライ・番長・GIRAFULL・竜星の嵐）",
+    "game": "pokeca",
+    "storeId": "",
+    "title": "12/06午後：ハドウシーカーは番長6,300・サムライ6,600へ下落／ひよこ7,200が今日の最高値",
+    "body": "14時台の買取表で、ハドウシーカーは買取番長が6,800→6,300（シュリ無6,200→5,500）、買取サムライが6,800→6,600（シュリ無6,200→6,000）と下げました。今日の最高はひよこの12/05値7,200のままです。サムライはアビスアイ6,500→6,400、151のシュリ無32,000→30,000（シュリ有35,000据え置き）。番長はストームエメラルダ6,800→6,600、アビスアイ6,500→6,300、インフェルノX13,000→12,800、メガブレイブ6,500→6,300、メガシンフォニア6,300→6,100、超電ブレイカー25,200→24,000、30thのシュリ無15,800→16,000。EXPOは14:46の再更新でメガドリームexが9,700→10,000へ上がりました。GIRAFULLはメガガブリアスZex SRが600→800、竜星の嵐は未反映だった12/5表でメガルカリオZex SARが8,000→10,000です。"
+   },
+   {
+    "date": "2026-12-06",
+    "shop": "14:35枠（ワンピース）",
+    "game": "onepiece",
+    "storeId": "",
+    "title": "12/06午後ワンピ：番長OP-18 7,000→7,100（EXPOと同値）、OP-17 7,600・EB-05 7,600は据え置き",
+    "body": "買取番長がOP-18を7,000→7,100へ上げ、EXPOの7,100と並びました（今日の最高はシンソク7,100・サムライ6,600・ひよこ6,400）。OP-17 7,600はEXPO・アムタフ7,000を上回り番長が最高、EB-05 7,600はひよこ8,500に次ぐ2番手です。買取サムライのワンピBOX表は全種据え置きでした。"
+   },
+   {
+    "date": "2026-12-06",
+    "shop": "BOX表 未投稿の店",
+    "game": "pokeca",
+    "storeId": "",
+    "title": "12/06午後：ひよこ・トレカキャンプ・カードラボ・トレマス・三洋堂は当日表の追加なし",
+    "body": "買取ひよこは14:45時点で12/06の「本日の買取価格」が未投稿（最新は12/05 15:41版）、トレカキャンプはPSA10表のみ、カードラボ・トレカマスター・三洋堂は午前の販売情報のみでした。アムタフも12時オープン表以降のBOX追加はなく、いずれも据え置きです。"
+   },
    {
     "date": "2026-12-06",
     "shop": "13:25枠（EXPO・ネクストジェン・コダック屋・アムタフ）",
@@ -2348,11 +2381,11 @@
     {
      "storeId": "arashi",
      "type": "buy",
-     "price": 8000,
-     "asOf": "2026-11-29",
+     "price": 10000,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
-     "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／110/078 SAR"
+     "sourceUrl": "https://x.com/card_arashi_n/status/2129194504699969619",
+     "note": "竜星の嵐名古屋 X 12/05 21:41「12/5更新」ポケカ高価買取表（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "torepla",
@@ -2888,11 +2921,11 @@
     {
      "storeId": "arashi",
      "type": "buy",
-     "price": 1000,
-     "asOf": "2026-11-29",
+     "price": 1800,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
-     "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／096/078 SR"
+     "sourceUrl": "https://x.com/card_arashi_n/status/2129194504699969619",
+     "note": "竜星の嵐名古屋 X 12/05 21:41「12/5更新」ポケカ高価買取表（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "toremasu",
@@ -2978,11 +3011,11 @@
     {
      "storeId": "arashi",
      "type": "buy",
-     "price": 800,
-     "asOf": "2026-11-29",
+     "price": 700,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
-     "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／105/078 SR"
+     "sourceUrl": "https://x.com/card_arashi_n/status/2129194504699969619",
+     "note": "竜星の嵐名古屋 X 12/05 21:41「12/5更新」ポケカ高価買取表（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "toremasu",
@@ -3149,11 +3182,11 @@
     {
      "storeId": "arashi",
      "type": "buy",
-     "price": 1000,
-     "asOf": "2026-11-29",
+     "price": 500,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
-     "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／093/078 SR"
+     "sourceUrl": "https://x.com/card_arashi_n/status/2129194504699969619",
+     "note": "竜星の嵐名古屋 X 12/05 21:41「12/5更新」ポケカ高価買取表（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "toremasu",
@@ -3203,11 +3236,11 @@
     {
      "storeId": "girafull",
      "type": "buy",
-     "price": 600,
-     "asOf": "2026-12-05",
+     "price": 800,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2129085844636291583",
-     "note": "GIRAFULL名古屋大須 12/05 14:29のポケカ買取表WANTED（X画像3枚を原寸DL→絵柄・レアリティ・型番・価格を目視照合）"
+     "sourceUrl": "https://x.com/GIRAFULL_nagoya/status/2129444197501694390",
+     "note": "GIRAFULL名古屋大須 X 12/06 14:13 ポケカ高価買取 メガガブリアスZex SR[098/078]（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "playze_osu",
@@ -3680,11 +3713,11 @@
     {
      "storeId": "arashi",
      "type": "buy",
-     "price": 300,
-     "asOf": "2026-11-29",
+     "price": 600,
+     "asOf": "2026-12-05",
      "source": "actual",
-     "sourceUrl": "https://x.com/card_arashi_n/status/2126846601918574884",
-     "note": "竜星の嵐名古屋 Xハドウシーカー買取表 11/29／M7 057/078 RR"
+     "sourceUrl": "https://x.com/card_arashi_n/status/2129194504699969619",
+     "note": "竜星の嵐名古屋 X 12/05 21:41「12/5更新」ポケカ高価買取表（画像を原寸DL→カード絵柄・型番を目視照合）"
     },
     {
      "storeId": "toremasu",
@@ -5228,41 +5261,41 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6800,
-     "asOf": "2026-12-05",
+     "price": 6600,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-12-05",
+     "price": 6000,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6800,
-     "asOf": "2026-12-05",
+     "price": 6300,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-12-05",
+     "price": 5500,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -5496,40 +5529,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 17200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 15000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 17000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080017888117038",
-     "note": "買取番長 12/05 14:04の30th CELEBRATION買取（シュリ有17,000／無15,800・X画像を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442180020555977",
+     "note": "買取番長 X 12/06 14:05 30th CELEBRATION買取（規定数集まり次第終了）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
-     "price": 15800,
-     "asOf": "2026-12-05",
+     "price": 16000,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080017888117038",
-     "note": "買取番長 12/05 14:04の30th CELEBRATION買取（シュリ有17,000／無15,800・X画像を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442180020555977",
+     "note": "買取番長 X 12/06 14:05 30th CELEBRATION買取（規定数集まり次第終了）"
     },
     {
      "storeId": "replay",
@@ -5763,30 +5796,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-05",
+     "price": 6300,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -5990,40 +6023,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 12800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 10000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 13000,
-     "asOf": "2026-12-05",
+     "price": 12800,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 9000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     }
    ]
   },
@@ -6177,40 +6210,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 11500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -6414,20 +6447,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 35000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
-     "price": 32000,
-     "asOf": "2026-12-05",
+     "price": 30000,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -6631,40 +6664,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 22000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 15000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 25200,
-     "asOf": "2026-12-05",
+     "price": 24000,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -6858,30 +6891,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 14500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 10000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "pdg",
@@ -7095,40 +7128,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 15000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -7322,40 +7355,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 15500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 19500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -7539,30 +7572,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 17500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 14500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -7615,11 +7648,11 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 15500,
+     "price": 15200,
      "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-     "note": "買取EXPO公式 買取価格一覧（2026-12-06 13:33 JST更新・大須店13:00-19:00受付中）"
+     "note": "買取EXPO公式 買取価格一覧（2026-12-06 14:46 JST更新・大須店13:00-19:00受付中）（シュリンク無は15,200）"
     },
     {
      "storeId": "amtaf",
@@ -7746,40 +7779,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -7819,7 +7852,7 @@
      "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-     "note": "買取EXPO公式 買取価格一覧（2026-12-06 13:33 JST更新・大須店13:00-19:00受付中）"
+     "note": "買取EXPO公式 買取価格一覧（2026-12-06 14:46 JST更新・大須店13:00-19:00受付中）（シュリンク無は15,200）"
     },
     {
      "storeId": "amtaf",
@@ -8013,40 +8046,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 6200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -8260,40 +8293,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "pdg",
@@ -8506,41 +8539,41 @@
      "storeId": "samurai",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-05",
+     "price": 6400,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-05",
+     "price": 6300,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -8744,40 +8777,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6800,
-     "asOf": "2026-12-05",
+     "price": 6600,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 5800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -8991,30 +9024,30 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 5400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 6300,
-     "asOf": "2026-12-05",
+     "price": 6100,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "homura",
@@ -9057,21 +9090,21 @@
      "storeId": "expo",
      "type": "buy",
      "cond": "sealed",
-     "price": 9700,
-     "asOf": "2026-12-05",
+     "price": 10000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-     "note": "買取EXPO公式 買取価格一覧（2026-12-05 13:28 JST更新・大須店13:00-19:00受付中）"
+     "note": "買取EXPO公式 買取価格一覧（2026-12-06 14:46 JST更新・大須店13:00-19:00受付中）"
     },
     {
      "storeId": "expo",
      "type": "buy",
      "cond": "opened",
-     "price": 8800,
-     "asOf": "2026-12-05",
+     "price": 9000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-     "note": "買取EXPO公式 買取価格一覧（2026-12-05 13:28 JST更新・大須店13:00-19:00受付中）"
+     "note": "買取EXPO公式 買取価格一覧（2026-12-06 14:46 JST更新・大須店13:00-19:00受付中）"
     },
     {
      "storeId": "amtaf",
@@ -9228,40 +9261,40 @@
      "type": "buy",
      "cond": "sealed",
      "price": 10000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "samurai",
      "type": "buy",
      "cond": "opened",
      "price": 8500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のBOX買取表（ポケモン①・X画像4枚を原寸DL→目視照合／持ち込み14-19時・規定数で締切）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
      "price": 9000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "bancho",
      "type": "buy",
      "cond": "opened",
      "price": 8500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129080142840619038",
-     "note": "買取番長 12/05 14:03のポケカ買取表（シュリ有=上段／無=下段・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
+     "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
     },
     {
      "storeId": "pdg",
@@ -9365,10 +9398,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
-     "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
+     "sourceUrl": "https://x.com/kaitori_samurai/status/2129440828099805338",
+     "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
     },
     {
      "storeId": "hiyoko",
@@ -9414,11 +9447,11 @@
      "storeId": "bancho",
      "type": "buy",
      "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-12-05",
+     "price": 7100,
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-     "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129441809327940046",
+     "note": "買取番長 X 12/06 14:04 ワンピース買取表（OP-18 未開封BOX）"
     }
    ]
   },
@@ -9647,10 +9680,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129079734822998340",
-     "note": "買取番長 12/05 14:05のOP-17・EB-05単品買取（X画像2枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129441403512263136",
+     "note": "買取番長 X 12/06 14:02 OP-17・EB-05 超強化買取"
     },
     {
      "storeId": "hiyoko",
@@ -9811,10 +9844,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
-     "sourceUrl": "https://x.com/KaitoriBancho/status/2129079734822998340",
-     "note": "買取番長 12/05 14:05のOP-17・EB-05単品買取（X画像2枚を原寸DL→目視照合）"
+     "sourceUrl": "https://x.com/KaitoriBancho/status/2129441403512263136",
+     "note": "買取番長 X 12/06 14:02 OP-17・EB-05 超強化買取"
     },
     {
      "storeId": "hiyoko",
