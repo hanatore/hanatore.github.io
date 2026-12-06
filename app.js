@@ -1767,11 +1767,18 @@ document.addEventListener('input', (e) => {
 
 /* ---------------- boot ---------------- */
 
+const APP_VERSION = '0.9.8';
+
 async function init() {
   try {
-    const res = await fetch('data.json', { cache: 'no-store' });
+    const res = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     state.data = await res.json();
+    const latest = state.data && state.data.meta && state.data.meta.version;
+    if (latest && latest !== APP_VERSION && !location.search.includes('v=' + latest)) {
+      location.replace(location.pathname + '?v=' + encodeURIComponent(latest));
+      return;
+    }
   } catch (err) {
     document.getElementById('view').innerHTML = `<div class="empty" style="margin-top:20px">あれっ、データ（data.json）を読み込めませんでした…<br><br>ローカルで見るときは、このフォルダで<br><b>python3 -m http.server</b><br>を実行してから開いてくださいね。<br><br><small>${esc(err.message)}</small></div>`;
     return;
