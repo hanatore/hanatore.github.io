@@ -957,7 +957,7 @@ const state = {
   setFilter: 'all',
   boxCond: 'sealed',
   band: 'all',
-  psaBand: 'all',
+  psaBand: 'u3',
   psaSort: 'price',
   minDiff: 0,
   open: new Set(),
@@ -985,12 +985,13 @@ const BANDS = [
 
 /* PSA10用の細かい価格帯（低額帯を見つけやすくする） */
 const PSA_BANDS = [
-  { id: 'all', label: 'すべての価格' },
+  { id: 'u3', label: '〜3万円' },
   { id: 'p1', label: '〜1万円' },
   { id: 'p3', label: '1〜3万円' },
   { id: 'p5', label: '3〜5万円' },
   { id: 'p10', label: '5万円〜10万円' },
-  { id: 'po10', label: '10万円〜' }
+  { id: 'po10', label: '10万円〜' },
+  { id: 'all', label: 'すべての価格' }
 ];
 
 /* ---------------- utils ---------------- */
@@ -1091,6 +1092,7 @@ function inBand(price, band) {
   if (b === 'all') return true;
   if (price == null) return false;
   if (b === 'u1' || b === 'p1') return price <= 10000;
+  if (b === 'u3') return price <= 30000;
   if (b === 'p3') return price > 10000 && price <= 30000;
   if (b === 'p5') return price > 30000 && price <= 50000;
   if (b === 'p10') return price > 50000 && price <= 100000;
@@ -2520,7 +2522,7 @@ document.addEventListener('click', (e) => {
         state.mode = 'card';
         state.page = null;
         state.band = 'all';
-        state.psaBand = 'all';
+        state.psaBand = 'u3';
         state.psaSort = 'price';
         state.storeKind = 'card';
         try { localStorage.setItem(LS.game, g); } catch (err) { /* noop */ }

@@ -232,21 +232,21 @@ mail6_names = {s['id']: s['name'] for s in data['stores'] if s['id'] in MAIL6}
 
 scenarios += [
     # ホームのPSA10ランキング
-    ("psa home pokeca", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.band='all'; render();",
+    ("psa home pokeca", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.band='all'; state.psaBand='all'; render();",
      ['PSA10 買取ランキング', psa_top['name'], f'¥{comma(best_psa(psa_top))}', 'psa-card']),
     # 検索PSA10タブ
-    ("psa search tab", "state.tab='search'; state.mode='psa'; state.query=''; render();",
+    ("psa search tab", "state.tab='search'; state.mode='psa'; state.query=''; state.psaBand='all'; render();",
      ['PSA10', f'{len(psa_pk)}件・PSA10の最高買取順', 'PSA10', psa_top['name']]),
-    ("psa search query", "state.mode='psa'; state.query='リザードン'; render();",
+    ("psa search query", "state.mode='psa'; state.query='リザードン'; state.psaBand='all'; render();",
      ['リザードンVMAX', f'¥{comma(1700000)}']),
     ("psa search band", "state.mode='psa'; state.query=''; state.band='o5'; render();",
      ['すべての価格', '5万円〜']),
     # 店舗ページのPSA10切替
-    ("psa store page replay", "state.page={type:'store',id:'replay'}; state.storeKind='psa'; state.band='all'; state.query=''; render();",
+    ("psa store page replay", "state.page={type:'store',id:'replay'}; state.storeKind='psa'; state.band='all'; state.psaBand='all'; state.query=''; render();",
      ['リプレイ名古屋大須店', f'PSA10 {len(psa_replay)}件', 'この店の買取', max(psa_replay, key=lambda c: max(o['price'] for o in c['offers'] if o['storeId'] == 'replay'))['name']]),
     ("psa store page shinsoku", "state.page={type:'store',id:'shinsoku'}; state.storeKind='psa'; render();",
      ['シンソク', f'PSA10 {len(psa_shinsoku)}件', '減額なし']),
-    ("psa store page pdg", "state.page={type:'store',id:'pdg'}; state.storeKind='psa'; state.game='onepiece'; render();",
+    ("psa store page pdg", "state.page={type:'store',id:'pdg'}; state.storeKind='psa'; state.game='onepiece'; state.psaBand='all'; render();",
      ['PDG', f'PSA10 {len(psa_pdg)}件', 'モンキー・D・ルフィ']),
     # 商品詳細（PSA10バッジ・店舗差）
     ("psa detail badge", "state.game='pokeca'; state.page=null; state.detail={kind:'psa',id:'psa-rp-charizard-vmax'}; state.detailTab='buy'; render();",
@@ -256,10 +256,10 @@ scenarios += [
     ("psa detail onepiece", "state.game='onepiece'; state.detail={kind:'psa',id:'psa-pdg-00'}; render();",
      ['モンキー・D・ルフィ', 'PDG名駅', f'¥{comma(best_psa(psa_op_top))}', 'PSA10']),
     # ワンピのホームPSA10
-    ("psa home onepiece", "state.detail=null; state.page=null; state.tab='home'; state.game='onepiece'; render();",
+    ("psa home onepiece", "state.detail=null; state.page=null; state.tab='home'; state.game='onepiece'; state.psaBand='all'; render();",
      ['PSA10 買取ランキング', psa_op_top['name'], f'¥{comma(best_psa(psa_op_top))}']),
     # 買取番長のPSA保証
-    ("psa default store kind", "state.game='pokeca'; state.page={type:'store',id:'replay'}; state.storeKind=defaultStoreKind('replay'); state.band='all'; state.query=''; render();",
+    ("psa default store kind", "state.game='pokeca'; state.page={type:'store',id:'replay'}; state.storeKind=defaultStoreKind('replay'); state.band='all'; state.psaBand='all'; state.query=''; render();",
      [f'PSA10 {len(psa_replay)}件', 'この店の買取', 'マリオピカチュウ']),
     ("psa default store koduckya", "state.page={type:'store',id:'homura'}; state.storeKind=defaultStoreKind('homura'); render();",
      ['シングル']),
@@ -270,9 +270,9 @@ scenarios += [
     # ---- 郵送買取6店舗 ----
     ("mail6 stores list", "state.game='pokeca'; state.page=null; state.detail=null; state.tab='stores'; render();",
      ['トレカバンク', 'おたちゅう。秋葉原5号店', 'ネクストジェン', '森森買取', '買取ルデヤ', 'トレカクラブ', '郵送買取']),
-    ("mail6 store torecabank psa", "state.game='pokeca'; state.page={type:'store',id:'torecabank'}; state.storeKind='psa'; state.band='all'; state.query=''; render();",
+    ("mail6 store torecabank psa", "state.game='pokeca'; state.page={type:'store',id:'torecabank'}; state.storeKind='psa'; state.band='all'; state.psaBand='all'; state.query=''; render();",
      ['トレカバンク', f'PSA10 {len(store_psa("torecabank"))}件', 'リーリエ', 'マリオピカチュウ', '5万円以上で全国送料無料']),
-    ("mail6 store torecaclub psa", "state.page={type:'store',id:'torecaclub'}; state.storeKind='psa'; render();",
+    ("mail6 store torecaclub psa", "state.page={type:'store',id:'torecaclub'}; state.storeKind='psa'; state.psaBand='all'; render();",
      ['トレカクラブ', f'PSA10 {len(store_psa("torecaclub"))}件', 'ロイヤルマスク', '12:30']),
     ("mail6 store nextgen box", "state.page={type:'store',id:'nextgen'}; state.storeKind='box'; render();",
      ['ネクストジェン', f'BOX {len([b for b in store_boxes("nextgen") if b["game"] == "pokeca"])}件', 'ハドウシーカー', '12BOX']),
