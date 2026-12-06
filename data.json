@@ -1,11 +1,17 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.9.2",
-    "updatedAt": "2026-12-06T16:40:00+09:00",
+    "version": "0.9.5",
+    "updatedAt": "2026-12-06T20:35:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "TCG Rendezvous X @TCGRendezvous 2026-12-06 14:04「高額PSA10買取表」（マリオピカチュウ465万・ルイージ245万／https://x.com/TCGRendezvous/status/2129441833847836737）",
+      "magi店舗 オンライン買取価格表 2026-12-06 19:02（全店共通の最高買取価格・3枚／https://magi.camp/kaitori/pokemon）",
+      "aNueNuE -アヌエ- 公式サイト 買取カード一覧 2026-12-06（店頭買取価格・5枚／https://anuenue-a1.com/card-list/）",
+      "Vault名古屋 X @Vault_Nagoya 2026-12-06 12:53「ポケカPSA10強化買取」画像7枚（原寸DL→カード絵柄と価格を目視照合して14枚／https://x.com/Vault_Nagoya/status/2129423973255671991）",
+      "KoDuckYa大須 公式買取表 2026-12-06（PSA鑑定品419点・カード名と型番をサイト上で照合して50枚を収録／https://www.koduckya.jp/cards?status=3）",
+      "買取EXPO 公式サイト PSA10買取価格一覧 2026-12-06 19:54 JST（543点から型番・カード名・価格を照合して35枚を収録／PSAは郵送のみ・PSA8/9/10保証は大須店持込可／https://kaitori-expo.com/expo-build/cms/buyback/）",
       "おたちゅう。秋葉原5号店 ポケカPSA鑑定品【PSA10】買取価格表 2026年12月5日（全589行から型番・レアリティ・カード名・価格を1行ずつ照合して低額帯30枚を収録／https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/）",
       "トレカクラブ 郵送買取 PSA10ポケモンカード買取価格表（2026-12-06取得・API全502件から型番とカード名が一致する商品のみ／カード画像も同APIの image_url を1枚ずつ目視確認／https://torecaclub.com/）",
       "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-12-06 14:46 JST（14:35枠で再確認・大須店13:00-19:00受付中。ハドウシーカー6,300／6,000・30th16,800／16,000・ストームエメラルダ6,800／6,000・アビスアイ6,600／6,200・ニンジャスピナー6,300／6,000・151 38,000／36,500は据え置き、メガドリームex9,700→10,000／8,800→9,000、熱風のアリーナのシュリ無15,500→15,200。OP-01 25,000・OP-05 33,000・OP-16 7,400・OP-17 7,600・OP-18 7,100・EB-01 18,500・EB-02 20,000・EB-03 10,800・EB-04 13,000・EB-05 7,400・PRB-01 17,600・PRB-02 8,600は据え置き／https://kaitori-expo.com/expo-build/cms/buyback/）",
@@ -236,6 +242,14 @@
       "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "date": "2026-12-06",
+        "shop": "PSA10・愛知6店",
+        "game": "pokeca",
+        "storeId": "",
+        "title": "12/06夜：PSA10に愛知6店を追加（EXPO・KoDuckYa・Vault・アヌエ・magi・Rendezvous）",
+        "body": "「📍 愛知」のPSA10価格差ランキングに、これまで空欄だった愛知の店を一気に追加しました。買取EXPO大須は公式サイトのPSA10買取価格（543点・12/06 19:54更新／PSAは郵送対応）から35枚、KoDuckYa大須は公式サイト買取表（419点・カード名と型番をテキストで照合）から50枚、Vault名古屋はXのPSA10買取表（12/06 12:53・画像を原寸で目視照合）から14枚、新規追加のアヌエ（公式サイト買取一覧）5枚、magi名古屋（店舗共通オンライン価格表・最高買取価格）3枚、TCG Rendezvous大須（X・12/06）2枚を反映しました。アムタフはカード別のPSA10表がなく、PSA10保証買取4,000円を保証一覧に追加しています。"
+      },
       {
         "date": "2026-12-06",
         "shop": "大改修",
@@ -919,8 +933,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-02",
-      "note": "大須店は現金or振込、天白店は振込のみ。来店前に公式LINE/専用サイトから申込。郵送は20BOX以上で着払い可。 12/02のBOX表（13:00台更新）はハドウシーカー シュリ有6,700／無6,000（+400）、30th シュリ無14,500（+500）、熱風16,600・MEGAドリーム9,500/8,500・メガシンフォニア6,100/5,400・ストームエメラルダ6,300・アビスアイ無5,600・インフェルノXシュリ有13,000に値下げ。151・ブラックボルト・ホワイトフレア・ロケット団の栄光・ニンジャスピナーはシュリンク有が買取締切（151・テラスタルフェス・ムニキスは前日から継続）。ワンピはOP-18 6,500・EB-01 18,700・EB-04 12,800に動き、他は据え置き。",
+      "lastChecked": "2026-12-06",
+      "note": "大須店は現金or振込、天白店は振込のみ。12/06の公式サイト買取価格一覧にPSA10を543点掲載（19:54更新）。PSAの買取は郵送のみで、PSA8/9/10の保証買取は大須店・天白店への持ち込みも可。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -967,8 +981,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-03",
-      "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休。12/03は12:00オープンのBOX表（13:25枠で反映済み）に加え、12:42にPSA10買取表を更新（当アプリはPSA10未収録）。",
+      "lastChecked": "2026-12-06",
+      "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休。12/03 12:42にPSA10買取表も更新。カード別のPSA10価格表は公開しておらず、PSA保証買取はPSA10 4,000円／PSA9 2,000円（11/23投稿・在庫状況で変動）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -1157,8 +1171,8 @@
       "games": [
         "pokeca"
       ],
-      "lastChecked": "2026-12-03",
-      "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。12/03 14:23の減額なしBOX表は30th15,600・151 31,500・熱風15,000・ブラックボルト18,000・超電ブレイカー20,000・アビスアイ5,600・ストームエメラルダ6,000・インフェルノX12,000・メガブレイブ5,800・メガシンフォニア5,600・ロケット団17,000・ホワイトフレア18,000（ハドウシーカー・テラスタルフェスは掲載なし）。郵送買取・郵送販売はLINE（@590jdk…）で受付、BOX表の郵送は対象外の回あり。",
+      "lastChecked": "2026-12-06",
+      "note": "4Fが販売フロア（ビルは4F・5F）。Xで「減額なしBOX買取表」とPSA10買取表を毎日更新。公式サイトの買取表（12/06更新）にPSA10を419点掲載し、カード名・型番・価格をテキストで確認できる。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -1279,8 +1293,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-11-30",
-      "note": "PSA鑑定品の買取が中心（Goldin公式パートナー）。高価買取・即日現金対応、全国郵送買取あり（LINEで申込）。XはPSA10の入荷・販売情報が中心で価格表の画像投稿はなく、プロフィールの「最新買取状況」は買取番号ごとの査定ステータス表のため価格は未収録。",
+      "lastChecked": "2026-12-06",
+      "note": "PSA鑑定品の買取が中心（Goldin公式パートナー）。12/06から毎日「ポケカPSA10強化買取」表をXに画像投稿（12/06 12:53更新・当日限定価格）。高価買取・即日現金対応、全国郵送買取あり（LINEで申込）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -1622,6 +1636,75 @@
       "areaKey": "秋葉原",
       "scope": "national",
       "xBuy": "tcgdelta"
+    },
+    {
+      "id": "magi_nagoya",
+      "name": "magi 名古屋PARCO店（栄）",
+      "short": "magi名古屋",
+      "area": "栄（名古屋PARCO東館3F）",
+      "address": "名古屋市中区栄3-29-1 名古屋PARCO東館3F",
+      "hours": "10:00-21:00（名古屋PARCOの営業時間に準ずる）",
+      "tel": "",
+      "x": "magiNagoya",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "magi店舗共通のオンライン買取価格表を毎日更新（12/06 19:02時点の最高買取価格）。名古屋は名古屋PARCO店のほか、名古屋駅前店（中村区椿町20-13 NEUA MEIEKI 8-A）の2店。PSA10は銀行振込対応。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "栄",
+      "xBuy": "magiNagoya",
+      "buybackUrl": "https://magi.camp/kaitori/pokemon",
+      "scope": "aichi"
+    },
+    {
+      "id": "anue",
+      "name": "aNueNuE -アヌエ-（大須）",
+      "short": "アヌエ",
+      "area": "大須（矢場町駅 徒歩4分）",
+      "address": "名古屋市中区大須3-6-5 松井ビル2F",
+      "hours": "平日13:00-20:30 / 土日祝12:00-20:30（火曜定休）",
+      "tel": "070-9022-7955",
+      "x": "aNueNuE_A1",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "公式サイトで店頭買取価格をリアルタイム公開（12/06時点）。PSA10は減額なし査定・PSA鑑定代行も実施。XではPSA10買取表を画像で随時投稿。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "aNueNuE_A1",
+      "buybackUrl": "https://anuenue-a1.com/card-list/",
+      "scope": "aichi"
+    },
+    {
+      "id": "rendezvous",
+      "name": "TCG Rendezvous（ランデヴー）大須",
+      "short": "Rendezvous大須",
+      "area": "大須（上前津駅 徒歩5分）",
+      "address": "名古屋市中区大須3-26-36 2F",
+      "hours": "12:00-20:30（水曜定休）",
+      "tel": "",
+      "x": "TCGRendezvous",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで高額PSA10の買取価格を公開（12/06）。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "TCGRendezvous",
+      "scope": "aichi"
     }
   ],
   "cards": [
@@ -13138,6 +13221,21 @@
       "asOf": "2026-11-30",
       "source": "actual",
       "sourceUrl": "https://x.com/torecaclub_yuso/status/2127243726493814821"
+    },
+    {
+      "storeId": "amtaf",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（保証買取）",
+      "amount": 4000,
+      "conditions": [
+        "PSA10が対象（PSA9は2,000円）",
+        "在庫状況・相場で予告なく変更・終了の場合あり",
+        "名古屋大須店・天白店の店頭、または郵送で受付"
+      ],
+      "note": "AMTAF名古屋大須店 X 11/23投稿（11/21は4,500円→11/22以降4,000円）",
+      "asOf": "2026-11-23",
+      "source": "actual",
+      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2124701814134391200"
     }
   ],
   "psaCards": [
@@ -13176,6 +13274,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "11/30 今日の買取価格"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 9200000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13206,6 +13313,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "11/30 今日の買取価格"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 9500000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13245,6 +13361,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "11/30 今日の買取価格"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 2700000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13293,6 +13418,24 @@
           "source": "actual",
           "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
           "note": "森森買取 本日の買取価格（2026-12-02 更新・据え置き確認）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 1500000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 1450000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13341,6 +13484,24 @@
           "source": "actual",
           "sourceUrl": "https://www.morimori-kaitori.jp/category/2401",
           "note": "森森買取 本日の買取価格（2026-12-02 更新・据え置き確認）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 2200000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 2300000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13392,6 +13553,24 @@
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
           "note": "行更新 11/23"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 138000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 145000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13431,6 +13610,33 @@
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
           "note": "行更新 11/24"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 190000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 180000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "anue",
+          "type": "buy",
+          "price": 240000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://anuenue-a1.com/card-list/",
+          "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13470,6 +13676,24 @@
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
           "note": "行更新 11/23"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 170000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 170000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13500,6 +13724,24 @@
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
           "note": "行更新 11/23"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 46000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 45000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13566,6 +13808,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 1150000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 1100000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13605,6 +13865,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 520000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 520000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13644,6 +13922,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 395000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 390000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13692,6 +13988,33 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 235000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 250000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "anue",
+          "type": "buy",
+          "price": 225000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://anuenue-a1.com/card-list/",
+          "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13740,6 +14063,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 235000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "anue",
+          "type": "buy",
+          "price": 250000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://anuenue-a1.com/card-list/",
+          "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13788,6 +14129,33 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 220000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 220000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "anue",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://anuenue-a1.com/card-list/",
+          "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13836,6 +14204,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "11/30 今日の買取価格"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 4750000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13884,6 +14261,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 5050000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "rendezvous",
+          "type": "buy",
+          "price": 4650000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/TCGRendezvous/status/2129441833847836737",
+          "note": "TCG Rendezvous X 12/06 高額PSA10買取表"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13932,6 +14327,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 2680000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "rendezvous",
+          "type": "buy",
+          "price": 2450000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/TCGRendezvous/status/2129441833847836737",
+          "note": "TCG Rendezvous X 12/06 高額PSA10買取表"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13995,6 +14408,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 635000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 600000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14016,6 +14447,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 360000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 370000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14139,6 +14588,42 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 607700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 680000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "anue",
+          "type": "buy",
+          "price": 680000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://anuenue-a1.com/card-list/",
+          "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
+        },
+        {
+          "storeId": "magi_nagoya",
+          "type": "buy",
+          "price": 605000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://magi.camp/kaitori/pokemon",
+          "note": "magi店舗共通オンライン買取価格表 12/06 19:02（最高買取価格）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14274,6 +14759,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 799000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 920000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14295,6 +14798,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127255354816037142",
           "note": "リプレイ大須 11/30 PSA10超強化買取表（当日のみ有効）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 542200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 620000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14316,6 +14837,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 441900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 485000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14337,6 +14876,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 369700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 425000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14379,6 +14936,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 232900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 260000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14400,6 +14975,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 212500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 238000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14421,6 +15014,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 215300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14442,6 +15053,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 267700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 270000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14463,6 +15092,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/replay_oosu/status/2127621651353477138",
           "note": "リプレイ大須 12/01 PSA10超強化買取表（当日のみ有効・受付13:30〜）／12/01当日限りの表で受付終了（12/02は店休日・次回12/03 12:00〜）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 171700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 185000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -15271,6 +15918,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 9400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "magi_nagoya",
+          "type": "buy",
+          "price": 9300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://magi.camp/kaitori/pokemon",
+          "note": "magi店舗共通オンライン買取価格表 12/06 19:02（最高買取価格）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15302,6 +15967,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 9500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15364,6 +16038,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 8900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15426,6 +16109,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 5200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15457,6 +16149,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 8900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 9000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15488,6 +16198,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 7700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15519,6 +16238,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 9500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15559,6 +16287,24 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・メガフシギバナex SAR M1L 087/063"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 7400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 8000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15590,6 +16336,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 25100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 26000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15621,6 +16385,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 21600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 22000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15661,6 +16443,15 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミュウex UR SV2a 208/165"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 16800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15732,6 +16523,24 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・リザードンVSTAR SAR s12a 212/172"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 19800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 21000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15772,6 +16581,24 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミュウツーVSTAR SAR s12a 221/172"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 20200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 20000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15812,6 +16639,24 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミミッキュV CSR S8b 233/184"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 18000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 21000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15852,6 +16697,24 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
           "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ブラッキーVMAX CSR S8b 245/184"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 22400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 23000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15883,6 +16746,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 17800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15914,6 +16786,33 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 26700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 28000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "magi_nagoya",
+          "type": "buy",
+          "price": 25000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://magi.camp/kaitori/pokemon",
+          "note": "magi店舗共通オンライン買取価格表 12/06 19:02（最高買取価格）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15945,6 +16844,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 12000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15976,6 +16884,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 28000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16007,6 +16933,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 33300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 31000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16038,6 +16982,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 35100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 37000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16069,6 +17031,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 40000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "vault",
+          "type": "buy",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
+          "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16100,6 +17080,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 39500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 42000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16131,6 +17129,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 35900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 37500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16162,6 +17178,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 43600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 47000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16193,6 +17227,24 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 35500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -16224,12 +17276,38 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "price": 31900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO 公式サイト PSA10買取価格 12/06 19:54更新（PSAは郵送対応）"
+        },
+        {
+          "storeId": "koduckya",
+          "type": "buy",
+          "price": 33000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://www.koduckya.jp/cards?status=3",
+          "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
     }
   ],
   "notices": [
+    {
+      "date": "2026-12-06",
+      "shop": "PSA10・愛知6店",
+      "game": "pokeca",
+      "storeId": "",
+      "title": "12/06夜：PSA10に愛知6店を追加（EXPO・KoDuckYa・Vault・アヌエ・magi・Rendezvous）",
+      "body": "「📍 愛知」のPSA10価格差ランキングに、これまで空欄だった愛知の店を一気に追加しました。買取EXPO大須は公式サイトのPSA10買取価格（543点・12/06 19:54更新／PSAは郵送対応）から35枚、KoDuckYa大須は公式サイト買取表（419点・カード名と型番をテキストで照合）から50枚、Vault名古屋はXのPSA10買取表（12/06 12:53・画像を原寸で目視照合）から14枚、新規追加のアヌエ（公式サイト買取一覧）5枚、magi名古屋（店舗共通オンライン価格表・最高買取価格）3枚、TCG Rendezvous大須（X・12/06）2枚を反映しました。アムタフはカード別のPSA10表がなく、PSA10保証買取4,000円を保証一覧に追加しています。"
+    },
     {
       "date": "2026-12-06",
       "shop": "大改修",

@@ -683,7 +683,7 @@ function homePsaHtml() {
     : `<div class="empty">この価格帯のPSA10はまだ登録がないみたいです〜💎<br>価格帯を広げてみてくださいね</div>`;
   const gapHtml = gaps.length
     ? `<div class="panel">${gaps.map(gapRowHtml).join('')}</div>`
-    : `<div class="empty">この価格帯で2店以上の価格差があるPSA10はまだないみたいです〜<br>${state.scope === 'aichi' ? '愛知の店でPSA10を買い取っているのはリプレイ大須だけなので、「🗾 全国」に切り替えると郵送・秋葉原の店も並びます💎' : '価格帯を変えてみてください💎'}</div>`;
+    : `<div class="empty">この価格帯で2店以上の価格差があるPSA10はまだないみたいです〜<br>${state.scope === 'aichi' ? '愛知の店でこの価格帯のPSA10を2店以上が公開しているものはまだないみたいです。「🗾 全国」に切り替えると郵送・秋葉原の店も並びます💎' : '価格帯を変えてみてください💎'}</div>`;
   return `<section class="section">
     ${buyHead}
     ${psaBandChipsHtml()}
