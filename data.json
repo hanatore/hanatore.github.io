@@ -2,8 +2,8 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.0",
-    "updatedAt": "2026-12-06T16:35:00+09:00",
-    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+    "updatedAt": "2026-12-06T16:40:00+09:00",
+    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
       "おたちゅう。秋葉原5号店 ポケカPSA鑑定品【PSA10】買取価格表 2026年12月5日（全589行から型番・レアリティ・カード名・価格を1行ずつ照合して低額帯30枚を収録／https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/）",
@@ -227,9 +227,23 @@
       "フルアヘッド ワンピースカードゲーム買取表（2026-12-06確認・カテゴリはブースター/エクストラブースター/プレミアムブースター/スタートデッキ/プロモーション/未開封商品/その他のみで、未開封BOXの買取掲載なし→ワンピBOXの価格は未収録／https://fullahead-buy.com/shopbrand/no-opc/）",
       "買取ひよこ X @kaitorihiyoko 12/06 15:47 本日の買取強化品（30th CELEBRATION シュリンク有17,700／無16,300・1パック300円・10パック〜／https://x.com/kaitorihiyoko/status/2129467799705940134）",
       "ポケモンカード公式 商品情報 拡張パックの販売日（ハドウシーカー2026-11-27・30th CELEBRATION 2026-09-16・ストームエメラルダ2026-07-31・アビスアイ2026-05-22・ニンジャスピナー2026-03-13・ムニキスゼロ2026-01-23・MEGAドリームex2025-11-28・インフェルノX2025-09-26・メガブレイブ/メガシンフォニア2025-08-01・ブラックボルト/ホワイトフレア2025-06-06・ロケット団の栄光2025-04-18・熱風のアリーナ2025-03-14・テラスタルフェスex2024-12-06・超電ブレイカー2024-10-18・楽園ドラゴーナ2024-09-13・ポケモンカード151 2023-06-16／https://www.pokemon-card.com/products/index.html?productType=expansion）",
-      "ONE PIECEカードゲーム公式 PRODUCTS 発売日（OP-18 2026-11-21・EB-05/HEROINES PRECIOUS BOX 2026-10-31・OP-17 2026-08-22・OP-16 2026-05-30・EB-04 2026-01-31・EB-03 2025-10-25・PRB-02 2025-07-26・EB-02 2025-01-25・PRB-01 2024-07-27・EB-01 2024-01-27・OP-05 2023-08-26・OP-01 2022-07-22／https://www.onepiece-cardgame.com/products/）"
+      "ONE PIECEカードゲーム公式 PRODUCTS 発売日（OP-18 2026-11-21・EB-05/HEROINES PRECIOUS BOX 2026-10-31・OP-17 2026-08-22・OP-16 2026-05-30・EB-04 2026-01-31・EB-03 2025-10-25・PRB-02 2025-07-26・EB-02 2025-01-25・PRB-01 2024-07-27・EB-01 2024-01-27・OP-05 2023-08-26・OP-01 2022-07-22／https://www.onepiece-cardgame.com/products/）",
+      "Blue Rocket（ブルロケ）秋葉原昭和通り店 公式サイト買取価格（12/06時点・30th 17,500/16,000・ストームエメラルダ6,700/6,000・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500／https://bluerocket-tcg.com/products）",
+      "買取ホムラ ポケカBOX買取表 2026年12月6日 12:15更新（63種・シュリンク有無別・全店共通／https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/）／ワンピBOX表 同日12:15更新／PSA10表 11/21 14:19更新",
+      "トレカラウンジ別館買取センター 公式X @torecalounge4 2026-12-06 BOX買取表（シュリンク有/無・30th 17,600/15,400・151 40,000/30,000・テラスタルフェスex 15,500/13,500／https://x.com/torecalounge4）",
+      "TCG DELTA 秋葉原店 公式X @tcgdelta 2026-12-06 BOX買取表（ハドウシーカー6,500・30th 16,600・超電ブレイカー24,000・楽園ドラゴーナ14,000／https://x.com/tcgdelta）",
+      "買取チェッカー Web版 トレンドランキング「急上昇」ポケカ・ワンピ各TOP10（2026-12-06 16:50取得・最高買取価格／https://kaitori-checker.com/）",
+      "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "date": "2026-12-06",
+        "shop": "大改修",
+        "game": "",
+        "storeId": "",
+        "title": "12/06 大改修：📍愛知 ↔ 🗾全国をワンタップ切替・秋葉原4店を追加・買取チェッカー急上昇TOP10",
+        "body": "画面上部の「📍 愛知／🗾 全国」で、ランキング・価格差・検索・店舗一覧がまるごと切り替わるようになりました（愛知＝愛知の店頭買取24店、全国＝郵送・秋葉原など全38店）。全国側に秋葉原の実データ4店（ブルロケ・ホムラ秋葉原・トレカラウンジ別館・TCG DELTA）を追加し、30th CELEBRATION 17,600〜17,500・151 40,000など公式サイト/公式Xの数値を収録。「🗾 全国」には買取チェッカーWeb版の急上昇TOP10（ポケカ・ワンピ）も参考表示します。シンソクは16:20検知分で30th 17,300・ムニキスゼロ6,400・メガドリームex 10,300に更新。"
+      },
       {
         "date": "2026-12-06",
         "shop": "フルアヘッド（郵送買取）",
@@ -729,7 +743,8 @@
         "店頭買取"
       ],
       "areaKey": "大須",
-      "xBuy": "TCG_Master_Osu"
+      "xBuy": "TCG_Master_Osu",
+      "scope": "aichi"
     },
     {
       "id": "torecamp",
@@ -750,7 +765,8 @@
       "methods": [
         "店頭買取"
       ],
-      "areaKey": "上前津"
+      "areaKey": "上前津",
+      "scope": "aichi"
     },
     {
       "id": "sanyodo",
@@ -772,7 +788,8 @@
         "店頭買取"
       ],
       "areaKey": "大須",
-      "xBuy": "sanyodoTCG_osu"
+      "xBuy": "sanyodoTCG_osu",
+      "scope": "aichi"
     },
     {
       "id": "homura",
@@ -795,7 +812,8 @@
         "郵送買取"
       ],
       "areaKey": "栄",
-      "xBuy": "homuhomu_3150"
+      "xBuy": "homuhomu_3150",
+      "scope": "aichi"
     },
     {
       "id": "hareruya2",
@@ -816,7 +834,8 @@
         "店頭買取"
       ],
       "areaKey": "大須",
-      "xBuy": "hareruya2osu"
+      "xBuy": "hareruya2osu",
+      "scope": "aichi"
     },
     {
       "id": "clabo_osu",
@@ -838,7 +857,8 @@
         "店頭買取"
       ],
       "areaKey": "大須",
-      "xBuy": "osu_clabo"
+      "xBuy": "osu_clabo",
+      "scope": "aichi"
     },
     {
       "id": "clabo_toyohashi",
@@ -860,7 +880,8 @@
         "店頭買取"
       ],
       "areaKey": "豊橋",
-      "xBuy": "toyohashi_labo"
+      "xBuy": "toyohashi_labo",
+      "scope": "aichi"
     },
     {
       "id": "takarajima",
@@ -882,7 +903,8 @@
         "店頭買取"
       ],
       "areaKey": "北名古屋",
-      "xBuy": "shikatsu_card"
+      "xBuy": "shikatsu_card",
+      "scope": "aichi"
     },
     {
       "id": "expo",
@@ -905,7 +927,8 @@
         "郵送買取"
       ],
       "areaKey": "大須",
-      "xBuy": "kaitoriexpo"
+      "xBuy": "kaitoriexpo",
+      "scope": "aichi"
     },
     {
       "id": "samurai",
@@ -928,7 +951,8 @@
         "郵送買取"
       ],
       "areaKey": "大須",
-      "xBuy": "kaitori_samurai"
+      "xBuy": "kaitori_samurai",
+      "scope": "aichi"
     },
     {
       "id": "amtaf",
@@ -951,7 +975,8 @@
         "宅配買取"
       ],
       "areaKey": "大須",
-      "xBuy": "AMTAF_SHOP_2"
+      "xBuy": "AMTAF_SHOP_2",
+      "scope": "aichi"
     },
     {
       "id": "playze_osu",
@@ -974,7 +999,8 @@
       ],
       "areaKey": "大須",
       "xBuy": "Playze_osu",
-      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/",
+      "scope": "aichi"
     },
     {
       "id": "playze_horita",
@@ -997,7 +1023,8 @@
       ],
       "areaKey": "堀田",
       "xBuy": "preyz_horita",
-      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/",
+      "scope": "aichi"
     },
     {
       "id": "playze_meieki",
@@ -1020,7 +1047,8 @@
       ],
       "areaKey": "名駅",
       "xBuy": "Playze_meieki",
-      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/"
+      "buybackUrl": "https://www.otakarasouko.com/traca_kaitori/",
+      "scope": "aichi"
     },
     {
       "id": "bancho",
@@ -1042,7 +1070,8 @@
         "店頭買取"
       ],
       "areaKey": "清水",
-      "xBuy": "KaitoriBancho"
+      "xBuy": "KaitoriBancho",
+      "scope": "aichi"
     },
     {
       "id": "raion",
@@ -1064,7 +1093,8 @@
         "店頭買取"
       ],
       "areaKey": "上前津",
-      "xBuy": "raion_card"
+      "xBuy": "raion_card",
+      "scope": "aichi"
     },
     {
       "id": "kaikyo",
@@ -1087,7 +1117,8 @@
       ],
       "areaKey": "大須",
       "buybackUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-      "xBuy": "kensei0224"
+      "xBuy": "kensei0224",
+      "scope": "aichi"
     },
     {
       "id": "runto",
@@ -1111,7 +1142,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "Runto666",
-      "buybackUrl": "https://runto666.com/item/"
+      "buybackUrl": "https://runto666.com/item/",
+      "scope": "national"
     },
     {
       "id": "koduckya",
@@ -1134,7 +1166,8 @@
       ],
       "areaKey": "大須",
       "xBuy": "KoDuckYa",
-      "buybackUrl": "https://x.com/KoDuckYa"
+      "buybackUrl": "https://x.com/KoDuckYa",
+      "scope": "aichi"
     },
     {
       "id": "shinsoku",
@@ -1158,7 +1191,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "shinsoku_price",
-      "buybackUrl": "https://shinsoku-tcg.com/yuso-kaitori"
+      "buybackUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+      "scope": "national"
     },
     {
       "id": "hiyoko",
@@ -1181,7 +1215,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "kaitorihiyoko",
-      "buybackUrl": "https://lin.ee/LlLFcrD"
+      "buybackUrl": "https://lin.ee/LlLFcrD",
+      "scope": "national"
     },
     {
       "id": "replay",
@@ -1204,7 +1239,8 @@
       ],
       "areaKey": "大須",
       "xBuy": "replay_oosu",
-      "buybackUrl": "https://replay052.base.shop/"
+      "buybackUrl": "https://replay052.base.shop/",
+      "scope": "aichi"
     },
     {
       "id": "pdg",
@@ -1227,7 +1263,8 @@
       ],
       "areaKey": "名駅",
       "xBuy": "PDG_nagoya",
-      "buybackUrl": "https://pdg-collectorsshop.com/"
+      "buybackUrl": "https://pdg-collectorsshop.com/",
+      "scope": "aichi"
     },
     {
       "id": "vault",
@@ -1251,7 +1288,8 @@
       ],
       "areaKey": "大須",
       "xBuy": "Vault_Nagoya",
-      "buybackUrl": "https://lin.ee/MyGvEhM"
+      "buybackUrl": "https://lin.ee/MyGvEhM",
+      "scope": "aichi"
     },
     {
       "id": "torecabank",
@@ -1274,7 +1312,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "torecabank_yuso",
-      "buybackUrl": "https://store.torecabank.com/mail_buy_list"
+      "buybackUrl": "https://store.torecabank.com/mail_buy_list",
+      "scope": "national"
     },
     {
       "id": "otachu",
@@ -1298,7 +1337,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "otachu_akiba0",
-      "buybackUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/"
+      "buybackUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
+      "scope": "national"
     },
     {
       "id": "nextgen",
@@ -1322,7 +1362,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "ko7kory",
-      "buybackUrl": "https://x.com/ko7kory"
+      "buybackUrl": "https://x.com/ko7kory",
+      "scope": "national"
     },
     {
       "id": "morimori",
@@ -1348,7 +1389,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "morimorikaitori",
-      "buybackUrl": "https://www.morimori-kaitori.jp/category/2401"
+      "buybackUrl": "https://www.morimori-kaitori.jp/category/2401",
+      "scope": "national"
     },
     {
       "id": "rudeya",
@@ -1372,7 +1414,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "kaitorirudeya",
-      "buybackUrl": "https://kaitori-rudeya.com/category/detail/114"
+      "buybackUrl": "https://kaitori-rudeya.com/category/detail/114",
+      "scope": "national"
     },
     {
       "id": "torecaclub",
@@ -1394,7 +1437,8 @@
       ],
       "areaKey": "郵送",
       "xBuy": "torecaclub_yuso",
-      "buybackUrl": "https://torecaclub.com/"
+      "buybackUrl": "https://torecaclub.com/",
+      "scope": "national"
     },
     {
       "id": "girafull",
@@ -1415,7 +1459,8 @@
       "methods": [
         "店頭買取"
       ],
-      "areaKey": "大須"
+      "areaKey": "大須",
+      "scope": "aichi"
     },
     {
       "id": "arashi",
@@ -1436,7 +1481,8 @@
       "methods": [
         "店頭買取"
       ],
-      "areaKey": "名駅"
+      "areaKey": "名駅",
+      "scope": "aichi"
     },
     {
       "id": "torepla",
@@ -1457,7 +1503,8 @@
       "methods": [
         "店頭買取"
       ],
-      "areaKey": "大須"
+      "areaKey": "大須",
+      "scope": "aichi"
     },
     {
       "id": "fullahead",
@@ -1479,7 +1526,102 @@
       ],
       "areaKey": "郵送",
       "xBuy": "fullahead_osu",
-      "buybackUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33"
+      "buybackUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
+      "scope": "national"
+    },
+    {
+      "id": "bluerocket",
+      "name": "Blue Rocket（ブルロケ）秋葉原昭和通り店",
+      "short": "ブルロケ秋葉原",
+      "area": "秋葉原（東京）",
+      "address": "東京都千代田区神田松永町16 横川ビル1F（秋葉原駅 昭和通り口 徒歩3分）",
+      "hours": "店頭買取 13:00-19:00受付／前日夜に翌日の買取表を更新",
+      "tel": "",
+      "x": "BR_akihabara",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "公式サイトの商品ページに買取価格（税込）を掲載。シュリンク有無別で、30th CELEBRATION 17,500/16,000・ストームエメラルダ6,700/6,000・ムニキスゼロ6,500/6,300・アビスアイ（シュリ無し）5,700・EB-04 12,200・EB-01 18,500（12/06時点）。店頭は予約承認当日の持込で価格保証、郵送は当日発送で価格保証。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "秋葉原",
+      "scope": "national",
+      "xBuy": "BR_akihabara",
+      "buybackUrl": "https://bluerocket-tcg.com/products"
+    },
+    {
+      "id": "homura_akiba",
+      "name": "買取ホムラ 秋葉原店",
+      "short": "ホムラ秋葉原",
+      "area": "秋葉原（東京）",
+      "address": "東京都千代田区外神田4-11-5 船井ビル1F（末広町駅 徒歩3分／秋葉原駅 徒歩9分）",
+      "hours": "13:00-22:00（最終受付21:30・定休なし）",
+      "tel": "",
+      "x": "homuhomu_3150",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "買取ホムラの秋葉原店（店頭）。買取価格は全店共通で、公式サイトのBOX表を毎日更新（ポケカ12/06 12:15更新・63種／ワンピ12/06 12:15更新）。三十年BOXは17,500/16,000、ハドウシーカー6,700/6,000、151はシュリンク無し30,000、メガドリームex 10,400/9,000。PSA10表は11/21 14:19更新分。シュリンク有は減額ゼロ対象・5BOX以上で送料無料。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "秋葉原",
+      "scope": "national",
+      "xBuy": "homuhomu_3150",
+      "buybackUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/"
+    },
+    {
+      "id": "torecalounge",
+      "name": "トレカラウンジ別館 買取センター（秋葉原）",
+      "short": "トレカラウンジ別館",
+      "area": "秋葉原（東京）",
+      "address": "東京都千代田区外神田4-9-2 千住ビル5 2F（末広町駅 徒歩1分／秋葉原駅 徒歩7分）",
+      "hours": "11:00-20:00（買取受付11:30-18:30・予約不要・お一人様20点まで）",
+      "tel": "",
+      "x": "torecalounge4",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "公式X @torecalounge4 の12/06 BOX買取表（シュリンク有/無）から収録。30th CELEBRATION 17,600/15,400・151 40,000/30,000・テラスタルフェスex 15,500/13,500・超電ブレイカー23,500/21,600・メガドリームex 10,600/8,600・ムニキスゼロ6,500/6,000。ひどい箱つぶれ・破れ以外は満額買取、店頭で即現金。ハドウシーカーは12/06表に掲載なし。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "秋葉原",
+      "scope": "national",
+      "xBuy": "torecalounge4"
+    },
+    {
+      "id": "tcgdelta",
+      "name": "TCG DELTA 秋葉原店",
+      "short": "TCG DELTA",
+      "area": "秋葉原（東京）",
+      "address": "東京都千代田区外神田3-5-1 エトランゼ18 5F（秋葉原駅 徒歩7分／末広町駅 徒歩4分）",
+      "hours": "13:00-21:00（木曜定休・買取受付13:00-20:30）",
+      "tel": "",
+      "x": "tcgdelta",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "公式X @tcgdelta の12/06 BOX買取表（テキスト）から収録。ハドウシーカー6,500・30th CELEBRATION 16,600・ストームエメラルダ6,600・ムニキスゼロ6,300・メガドリームex 10,000・超電ブレイカー24,000・楽園ドラゴーナ14,000。50万円以上は振込対応、上限に達し次第終了。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "秋葉原",
+      "scope": "national",
+      "xBuy": "tcgdelta"
     }
   ],
   "cards": [
@@ -5865,6 +6007,36 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-010／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -5987,11 +6159,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 17100,
+          "price": 17300,
           "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
         },
         {
           "storeId": "otachu",
@@ -6152,6 +6324,76 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitorihiyoko/status/2129467799705940134",
           "note": "買取ひよこ 12/06 本日の買取強化品（15:47投稿／1パック300円・10パック〜）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products/1274",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/06・シュリンク有）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products/1275",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/06・シュリンク無し）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -6399,6 +6641,76 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-008／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク有）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無し）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -6656,6 +6968,66 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-007／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無しのみ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5700,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -6903,6 +7275,36 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-006／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -7015,11 +7417,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6500,
+          "price": 6400,
           "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
         },
         {
           "storeId": "hiyoko",
@@ -7160,6 +7562,76 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-005／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク有）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無し）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -7282,11 +7754,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 10200,
+          "price": 10300,
           "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
         },
         {
           "storeId": "hiyoko",
@@ -7407,6 +7879,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-004／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 8600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -7634,6 +8156,36 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-003／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -7881,6 +8433,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-001／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -8128,6 +8730,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-m01-002／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5900,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 5800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -8365,6 +9017,46 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-024／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 17000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無しのみ）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 21200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -8602,6 +9294,46 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-025／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無しのみ）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -8819,6 +9551,46 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-023／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無しのみ）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -9066,6 +9838,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-022／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -9303,6 +10125,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-020／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 15500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -9540,6 +10412,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-019／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 23500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 22500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 23500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 21600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 24000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -9787,6 +10709,56 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-018／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（全店共通・減額ゼロ）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14800,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 13400,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
+        },
+        {
+          "storeId": "tcgdelta",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/tcgdelta",
+          "note": "TCG DELTA 12/06 BOX買取表"
         }
       ]
     },
@@ -10014,6 +10986,36 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（未開封BOX・パック・pokebox-sv01-006／2026-12-06取得・商品名で照合・シュリンク有無の区分なしの1価格）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "opened",
+          "price": 30000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 BOX表（シュリンク無しのみ）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 40000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク有）"
+        },
+        {
+          "storeId": "torecalounge",
+          "type": "buy",
+          "cond": "opened",
+          "price": 30000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalounge4",
+          "note": "トレカラウンジ別館 12/06 BOX表（シュリンク無し）"
         }
       ]
     },
@@ -10161,6 +11163,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2129441809327940046",
           "note": "買取番長 X 12/06 14:04 ワンピース買取表（OP-18 未開封BOX）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -10459,6 +11471,16 @@
           "asOf": "2026-12-01",
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -10732,6 +11754,26 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 12200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 公式買取ページ（12/06・OP-14/15と同列の買取表）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 12200,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -10869,6 +11911,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11016,6 +12068,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11153,6 +12215,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11290,6 +12362,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11427,6 +12509,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
           "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products",
+          "note": "ブルロケ秋葉原 強化買取（12/06・シュリンク有）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11564,6 +12666,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
           "note": "買取EXPO公式 買取価格一覧（2026-12-06 13:33 JST更新・大須店13:00-19:00受付中）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     },
@@ -11701,6 +12813,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 28500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
+          "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
         }
       ]
     }
@@ -14428,6 +15550,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・メガフシギバナex SAR M1L 087/063"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -14521,6 +15652,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 18000,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミュウex UR SV2a 208/165"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -14583,6 +15723,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 23500,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・リザードンVSTAR SAR s12a 212/172"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -14614,6 +15763,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 24000,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミュウツーVSTAR SAR s12a 221/172"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -14645,6 +15803,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 24000,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ミミッキュV CSR S8b 233/184"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -14676,6 +15843,15 @@
           "source": "actual",
           "sourceUrl": "https://torecaclub.com/",
           "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        },
+        {
+          "storeId": "homura_akiba",
+          "type": "buy",
+          "price": 29000,
+          "asOf": "2026-11-21",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-homura.com/column/2026/10/27/pokemon-psa10-buyback-price-list/",
+          "note": "ホムラ PSA10買取表 11/21 14:19時点（全店共通）・ブラッキーVMAX CSR S8b 245/184"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -15056,6 +16232,14 @@
   "notices": [
     {
       "date": "2026-12-06",
+      "shop": "大改修",
+      "game": "",
+      "storeId": "",
+      "title": "12/06 大改修：📍愛知 ↔ 🗾全国をワンタップ切替・秋葉原4店を追加・買取チェッカー急上昇TOP10",
+      "body": "画面上部の「📍 愛知／🗾 全国」で、ランキング・価格差・検索・店舗一覧がまるごと切り替わるようになりました（愛知＝愛知の店頭買取24店、全国＝郵送・秋葉原など全38店）。全国側に秋葉原の実データ4店（ブルロケ・ホムラ秋葉原・トレカラウンジ別館・TCG DELTA）を追加し、30th CELEBRATION 17,500〜17,600円・151 40,000など公式サイト/公式Xの数値を収録。「🗾 全国」には買取チェッカーWeb版の急上昇TOP10（ポケカ・ワンピ）も参考表示します。シンソクは16:20検知分で30th 17,300・ムニキスゼロ6,400・メガドリームex 10,300に更新。"
+    },
+    {
+      "date": "2026-12-06",
       "shop": "PSA10低額帯",
       "game": "pokeca",
       "storeId": "",
@@ -15198,5 +16382,155 @@
       "title": "12/05朝：コダック屋・カードラボ・トレカキャンプ・おたちゅうは当日表が未投稿のため据え置き",
       "body": "コダック屋大須は12/05未明（04:18〜04:25）にPSA10買取表を更新したのみで、BOX減額なし表はまだ出ていません（BOXは14時台の投稿が多い）。カードラボ名古屋大須は10:00にデジモン・遊戯王新作の販売情報のみ、トレカキャンプは09:30〜09:40にシャイニートレジャーex・テラスタルフェスex・151のシングル買取表を出したのみで、未開封BOX表は未投稿。おたちゅうは12/01付（行更新12/03の30th ¥13,000）のままで、12/04・12/05の表は出ていません。いずれも表が出た時点で次の枠（13:25・14:35）に反映します。"
     }
-  ]
+  ],
+  "checkerTrends": {
+    "source": "買取チェッカー Web版",
+    "sourceUrl": "https://kaitori-checker.com/",
+    "fetchedAt": "2026-12-06T16:30:00+09:00",
+    "note": "急上昇＝直近48時間で買取価格を引き上げた店舗数が多い順。表示は最高買取価格のみ（店舗別の価格・条件は買取チェッカーで確認）。",
+    "pokeca": [
+      {
+        "rank": 1,
+        "name": "MEGA 拡張パック 30th CELEBRATION",
+        "storesUp": 26,
+        "price": 18000,
+        "changePct": null
+      },
+      {
+        "rank": 2,
+        "name": "レックウザVMAX 252/184",
+        "storesUp": 25,
+        "price": 28000,
+        "changePct": 3.8
+      },
+      {
+        "rank": 3,
+        "name": "メガジガルデex 117/080",
+        "storesUp": 25,
+        "price": 59000,
+        "changePct": null
+      },
+      {
+        "rank": 4,
+        "name": "サンダーex 204/165",
+        "storesUp": 23,
+        "price": 23500,
+        "changePct": 4.7
+      },
+      {
+        "rank": 5,
+        "name": "リーフィアVSTAR 210/172",
+        "storesUp": 22,
+        "price": 14500,
+        "changePct": 11.5
+      },
+      {
+        "rank": 6,
+        "name": "ギラティナV 111/100",
+        "storesUp": 22,
+        "price": 246000,
+        "changePct": 0.8
+      },
+      {
+        "rank": 7,
+        "name": "ブースターex 202/187",
+        "storesUp": 21,
+        "price": 14300,
+        "changePct": 1.5
+      },
+      {
+        "rank": 8,
+        "name": "エーフィex 211/187",
+        "storesUp": 21,
+        "price": 18100,
+        "changePct": null
+      },
+      {
+        "rank": 9,
+        "name": "マリィ 198/190",
+        "storesUp": 21,
+        "price": 24300,
+        "changePct": null
+      },
+      {
+        "rank": 10,
+        "name": "ピカチュウV 104/100",
+        "storesUp": 21,
+        "price": 52800,
+        "changePct": 3.5
+      }
+    ],
+    "onepiece": [
+      {
+        "rank": 1,
+        "name": "ポートガス・D・エース OP13-119",
+        "storesUp": 9,
+        "price": 176000,
+        "changePct": 7.5
+      },
+      {
+        "rank": 2,
+        "name": "ポートガス・D・エース OP02-013",
+        "storesUp": 9,
+        "price": 194000,
+        "changePct": 8.0
+      },
+      {
+        "rank": 3,
+        "name": "ブースターパック 王族の血統",
+        "storesUp": 8,
+        "price": 11700,
+        "changePct": null
+      },
+      {
+        "rank": 4,
+        "name": "ナミ OP01-016",
+        "storesUp": 8,
+        "price": 130000,
+        "changePct": 4.0
+      },
+      {
+        "rank": 5,
+        "name": "シャンクス OP01-120",
+        "storesUp": 8,
+        "price": 190000,
+        "changePct": 2.3
+      },
+      {
+        "rank": 6,
+        "name": "モンキー・D・ルフィ OP13-118",
+        "storesUp": 7,
+        "price": 351000,
+        "changePct": 7.2
+      },
+      {
+        "rank": 7,
+        "name": "ユースタス・キッド OP05-074",
+        "storesUp": 7,
+        "price": 89800,
+        "changePct": null
+      },
+      {
+        "rank": 8,
+        "name": "トラファルガー・ロー OP05-069",
+        "storesUp": 7,
+        "price": 130000,
+        "changePct": null
+      },
+      {
+        "rank": 9,
+        "name": "モンキー・D・ルフィ OP05-119",
+        "storesUp": 7,
+        "price": 1100000,
+        "changePct": 13.9
+      },
+      {
+        "rank": 10,
+        "name": "トニートニー・チョッパー EB01-006",
+        "storesUp": 7,
+        "price": 275000,
+        "changePct": null
+      }
+    ]
+  }
 }

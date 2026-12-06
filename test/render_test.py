@@ -80,8 +80,13 @@ m7_boxes = [b for b in pk_boxes if b['id'] == 'hadou']
 # 商品詳細の「最高買取」ラベルは1位店舗のエリアで変わる（同額は offers の並び順で先の店＝JSのreduceと同じ）
 _hadou_offers = [o for o in hadou['offers'] if o['type'] == 'buy' and (o.get('cond') or 'sealed') == 'sealed']
 _hadou_best = max(_hadou_offers, key=lambda o: o['price'])
-_hadou_area = next(s['areaKey'] for s in data['stores'] if s['id'] == _hadou_best['storeId'])
-HADOU_BEST_LABEL = '郵送 最高買取' if _hadou_area == '郵送' else '名古屋・大須 最高買取'
+_hadou_store = next(s for s in data['stores'] if s['id'] == _hadou_best['storeId'])
+def best_label(store):
+    """app.js の bestStoreLabel() と同じ規則"""
+    if store.get('scope') == 'national':
+        return '郵送 最高買取' if store.get('areaKey') == '郵送' else '全国 最高買取'
+    return '名古屋・大須 最高買取'
+HADOU_BEST_LABEL = best_label(_hadou_store)
 
 def matches(c, q):
     return any(q in str(v) for v in [c.get('name'), c.get('code'), c.get('set'), c.get('rarity')] if v)
@@ -309,6 +314,64 @@ scenarios += [
      ['すべての価格', 'PSA10 買取ランキング']),
 ]
 
+# ---- 📍 愛知 ↔ 🗾 全国 ワンタップ切替（2026-12-06 大改修） ----
+aichi_ids = {s['id'] for s in data['stores'] if s.get('scope') == 'aichi'}
+all_ids = {s['id'] for s in data['stores']}
+aichi_pk = [s for s in data['stores'] if s.get('scope') == 'aichi' and 'pokeca' in s['games']]
+all_pk = [s for s in data['stores'] if 'pokeca' in s['games']]
+
+def top_box_in(ids, cond='sealed'):
+    best = None
+    for b in pk_boxes:
+        for o in b['offers']:
+            if o['type'] == 'buy' and (o.get('cond') or 'sealed') == cond and o['storeId'] in ids:
+                if best is None or o['price'] > best[1]['price']:
+                    best = (b, o)
+    return best
+
+aichi_top_b, aichi_top_o = top_box_in(aichi_ids)
+trend = data['checkerTrends']
+tpk = trend['pokeca'][0]
+top = trend['onepiece'][0]
+aichi_box_n = len([b for b in pk_boxes if any(o['type'] == 'buy' and o['storeId'] in aichi_ids for o in b['offers'])])
+
+scenarios += [
+    ("scope aichi home", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.scope='aichi'; state.query=''; render();",
+     ['📍 愛知', '🗾 全国', f'{len(aichi_pk)}店', f'{len(all_pk)}店', aichi_top_b['name'], f'¥{comma(aichi_top_o["price"])}']),
+    ("scope all home", "state.scope='all'; render();",
+     ['📍 愛知', '🗾 全国', '買取チェッカー 急上昇TOP10（ポケカ）', tpk['name'], f"{tpk['storesUp']}店が値上げ", f'¥{comma(tpk["price"])}', 'kaitori-checker.com']),
+    ("scope all trends onepiece", "state.game='onepiece'; state.scope='all'; render();",
+     ['急上昇TOP10（ワンピ）', top['name'], f"{top['storesUp']}店が値上げ", f'¥{comma(top["price"])}']),
+    ("scope aichi stores", "state.game='pokeca'; state.tab='stores'; state.scope='aichi'; render();",
+     [f'店舗一覧（愛知 {len(aichi_pk)}店）', 'トレカマスター', '愛知の店頭買取だけを表示']),
+    ("scope all stores", "state.scope='all'; render();",
+     [f'店舗一覧（全国 {len(all_pk)}店）', '買取ひよこ🐣', 'Blue Rocket（ブルロケ）秋葉原昭和通り店', 'TCG DELTA 秋葉原店', '全国（郵送買取・秋葉原を含む）の店を表示中']),
+    ("scope aichi box count", "state.tab='search'; state.mode='box'; state.band='all'; state.scope='aichi'; state.query=''; render();",
+     [f'{aichi_box_n}件・BOXの発売新しい順']),
+    ("new store bluerocket", "state.tab='home'; state.scope='all'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
+     ['Blue Rocket（ブルロケ）秋葉原昭和通り店', '30th CELEBRATION', '¥17,500', 'ストームエメラルダ', '¥6,700']),
+    ("new store bluerocket open", "state.game='onepiece'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
+     ['EGGHEAD CRISIS', '¥12,200', 'メモリアルコレクション', '¥18,500']),
+    ("new store homura akiba psa", "state.game='pokeca'; state.scope='all'; state.page={type:'store',id:'homura_akiba'}; state.storeKind='psa'; state.psaBand='all'; state.query=''; render();",
+     ['買取ホムラ 秋葉原店', 'PSA10 6件', 'ブラッキーVMAX', '¥29,000']),
+    ("new store torecalounge box", "state.game='pokeca'; state.scope='all'; state.page={type:'store',id:'torecalounge'}; state.storeKind='box'; state.band='all'; render();",
+     ['トレカラウンジ別館 買取センター（秋葉原）', '¥40,000', '¥15,500']),
+    ("scope national best label", "state.scope='all'; state.page=null; state.detail={kind:'box',id:'terastal'}; state.detailCond='sealed'; state.detailArea='all'; render();",
+     ['テラスタルフェスex', '全国 最高買取']),
+    ("shinsoku 16:20 update", "state.scope='all'; state.detail={kind:'box',id:'munikis'}; state.detailArea='郵送'; state.detailCond='sealed'; render();",
+     ['シンソク', '¥6,400']),
+]
+
+# 「📍 愛知」では全国の店・急上昇TOP10を出さない（ネガティブ確認）
+negative_scenarios = [
+    ("aichi hides national", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.scope='aichi'; state.query=''; render();",
+     ['買取チェッカー 急上昇TOP10（ポケカ）', '買取ひよこ🐣', 'Blue Rocket']),
+    ("aichi stores hide mail", "state.tab='stores'; state.game='pokeca'; state.scope='aichi'; render();",
+     ['シンソク（トレカ買取・販売）', 'ラントゥ（Runto）買取', '買取ひよこ🐣（郵送買取専門店）']),
+    ("all shows national", "state.scope='all'; state.tab='stores'; render();",
+     []),
+]
+
 # ---- static: アイコン・テーマ色・はなちゃんピンク ----
 html_src = open(f'{BASE}/index.html', encoding='utf-8').read()
 css_src = open(f'{BASE}/styles.css', encoding='utf-8').read()
@@ -369,6 +432,10 @@ for label, bad in [('psa offers sourceUrl/asOf/price', bad_offers), ('psa image 
     print(('OK ' if ok else 'NG ') + f'data {label}' + ('' if ok else f' {bad[:5]}'))
 
 for name, js, expects in scenarios:
+    # 既存シナリオは「🗾 全国」（全店）表示を前提に検証する。
+    # 「📍 愛知」表示は state.scope='aichi' を明示する scope シナリオで検証。
+    if 'state.scope' not in js:
+        ctx.eval("state.scope='all';")
     ctx.eval(js)
     html = ctx.eval("document.getElementById('view').innerHTML + document.getElementById('appHeader').innerHTML + document.getElementById('tabbar').innerHTML + document.getElementById('ctaSlot').innerHTML")
     problems = []
@@ -382,10 +449,20 @@ for name, js, expects in scenarios:
     if problems: fails += 1
     print(f'{status}{name:22s} len={len(html):6d} {" / ".join(problems)}')
 
+for name, js, forbid in negative_scenarios:
+    if 'state.scope' not in js:
+        ctx.eval("state.scope='all';")
+    ctx.eval(js)
+    html = ctx.eval("document.getElementById('view').innerHTML + document.getElementById('appHeader').innerHTML")
+    problems = [f'contains: {b}' for b in forbid if b in html]
+    status = 'OK ' if not problems else 'NG '
+    if problems: fails += 1
+    print(f'{status}{name:22s} len={len(html):6d} {" / ".join(problems)}')
+
 print()
 # BOX一覧が発売日の新しい順（data.json の boxes 順）で出ているか
 for game in ('pokeca', 'onepiece'):
-    ctx.eval(f"state.detail=null; state.page=null; state.tab='search'; state.mode='box'; state.game='{game}'; state.query=''; state.band='all'; render();")
+    ctx.eval(f"state.scope='all'; state.detail=null; state.page=null; state.tab='search'; state.mode='box'; state.game='{game}'; state.query=''; state.band='all'; render();")
     h = ctx.eval("document.getElementById('view').innerHTML")
     names = [b['name'] for b in data['boxes'] if b['game'] == game]
     pos = [h.find(n) for n in names]

@@ -8,10 +8,17 @@
 
 const LS = {
   game: 'ttn.game',
+  scope: 'ttn.scope.v1',
   favs: 'ttn.favs.v1',
   holdings: 'ttn.holdings.v1',
   hist: 'ttn.hist.v1'
 };
+
+/* 表示エリア：📍愛知＝愛知の店頭買取 / 🗾全国＝郵送・秋葉原など全国の店も含む比較 */
+const SCOPES = [
+  { id: 'aichi', label: '📍 愛知', sub: '愛知の店頭買取' },
+  { id: 'all', label: '🗾 全国', sub: '郵送・秋葉原も' }
+];
 
 const TABS = [
   { id: 'home', label: 'ホーム', icon: 'home' },
@@ -55,6 +62,7 @@ function icon(name, cls) {
 const state = {
   data: null,
   game: 'pokeca',
+  scope: 'aichi',
   tab: 'home',
   mode: 'card',
   query: '',
@@ -78,7 +86,7 @@ const state = {
   sheet: null
 };
 
-const AREAS = ['すべて', '大須', '上前津', '栄', '名駅', '堀田', '清水', '豊橋', '北名古屋', '郵送'];
+const AREAS = ['すべて', '大須', '上前津', '栄', '名駅', '堀田', '清水', '豊橋', '北名古屋', '秋葉原', '郵送'];
 
 const BANDS = [
   { id: 'all', label: 'すべて' },
@@ -144,7 +152,11 @@ const STORE_COLORS = ['#e13268', '#e0453f', '#0e9f6e', '#8b5cf6', '#f59e0b', '#0
 
 const gameObj = (id) => state.data.games.find((g) => g.id === id);
 const storeById = (id) => state.data.stores.find((s) => s.id === id);
-const storesFor = (g) => state.data.stores.filter((s) => s.games.includes(g));
+/* 店舗の scope（aichi / national）と、いまの表示エリア判定 */
+const scopeOf = (id) => { const s = storeById(id); return s ? (s.scope || 'aichi') : 'national'; };
+const inScope = (id) => state.scope === 'all' || scopeOf(id) === 'aichi';
+const storesFor = (g) => state.data.stores.filter((s) => s.games.includes(g) && inScope(s.id));
+const scopedStoreCount = (g) => storesFor(g).length;
 const cardsFor = (g) => state.data.cards.filter((c) => c.game === g);
 const boxesFor = (g) => state.data.boxes.filter((b) => b.game === g);
 const psaFor = (g) => (state.data.psaCards || []).filter((c) => c.game === g);
@@ -158,8 +170,9 @@ function findItem(kind, id) {
 const itemKey = (kind, id) => `${kind}:${id}`;
 const parseKey = (k) => { const [kind, ...rest] = String(k).split(':'); return { kind, id: rest.join(':') }; };
 
-const buyOffers = (item) => item.offers.filter((o) => o.type === 'buy');
-const sellOffers = (item) => item.offers.filter((o) => o.type === 'sell');
+const buyOffers = (item) => item.offers.filter((o) => o.type === 'buy' && inScope(o.storeId));
+const sellOffers = (item) => item.offers.filter((o) => o.type === 'sell' && inScope(o.storeId));
+const hasScopedBuy = (item, cond) => buyOffers(item).some((o) => !cond || (o.cond || 'sealed') === cond);
 
 function bestBuy(item, cond) {
   let list = buyOffers(item);
@@ -251,7 +264,7 @@ const guaranteesAll = () => (state.data.guarantees || []).filter((g) => !g.game 
 const guaranteesFor = (storeId) => guaranteesAll().filter((g) => g.storeId === storeId);
 function guaranteeStoreIds() {
   const ids = [];
-  guaranteesAll().forEach((g) => { if (!ids.includes(g.storeId)) ids.push(g.storeId); });
+  guaranteesAll().forEach((g) => { if (!ids.includes(g.storeId) && inScope(g.storeId)) ids.push(g.storeId); });
   return ids;
 }
 function latestSets() {
@@ -290,6 +303,8 @@ function loadPrefs() {
   try {
     const g = localStorage.getItem(LS.game);
     if (g && gameObj(g)) state.game = g;
+    const sc = localStorage.getItem(LS.scope);
+    if (sc === 'aichi' || sc === 'all') state.scope = sc;
     const f = JSON.parse(localStorage.getItem(LS.favs) || 'null');
     if (f) { state.favs.pokeca = Array.isArray(f.pokeca) ? f.pokeca : []; state.favs.onepiece = Array.isArray(f.onepiece) ? f.onepiece : []; }
     const h = JSON.parse(localStorage.getItem(LS.holdings) || 'null');
@@ -336,6 +351,13 @@ function avatar(store, size) {
   return `<div class="avatar" style="background:${STORE_COLORS[i % STORE_COLORS.length]}${size ? `;width:${size}px;height:${size}px` : ''}">${esc(ch)}</div>`;
 }
 
+/* 商品詳細の「最高買取」ラベル：全国の店（郵送以外）が1位のときは「全国 最高買取」 */
+function bestStoreLabel(s) {
+  if (!s) return '名古屋・大須 最高買取';
+  if (s.scope === 'national') return s.areaKey === '郵送' ? '郵送 最高買取' : '全国 最高買取';
+  return '名古屋・大須 最高買取';
+}
+
 function pageTitle() {
   if (!state.page) return '';
   if (state.page.type === 'store') {
@@ -368,6 +390,13 @@ function headerHtml() {
     </div>`;
   }
   const g = gameObj(state.game) || { label: 'トレカ' };
+  const gameStores = state.data.stores.filter((s) => s.games.includes(state.game));
+  const counts = { aichi: gameStores.filter((s) => (s.scope || 'aichi') === 'aichi').length, all: gameStores.length };
+  const scopeBar = `<div class="scope-bar" role="group" aria-label="表示するエリア">
+      ${SCOPES.map((sc) => `<button class="scope-btn" type="button" data-act="scope" data-scope="${sc.id}" aria-pressed="${state.scope === sc.id}" title="${esc(sc.sub)}">
+        <span class="sb-label">${sc.label}</span><b>${counts[sc.id]}店</b>
+      </button>`).join('')}
+    </div>`;
   return `<div class="hd">
     <div class="hd-left">
       <button class="hd-mascot" type="button" data-act="tab" data-tab="home" aria-label="ホームへ">
@@ -382,7 +411,7 @@ function headerHtml() {
         ${icon('chevron', 'chev')}
       </button>
     </div>
-  </div>`;
+  </div>${scopeBar}`;
 }
 
 function tabbarHtml() {
@@ -667,10 +696,35 @@ function homePsaHtml() {
   </section>`;
 }
 
+function checkerTrendsHtml() {
+  const t = state.data.checkerTrends;
+  if (!t || state.scope !== 'all') return '';
+  const list = t[state.game] || [];
+  if (!list.length) return '';
+  const gameLabel = state.game === 'onepiece' ? 'ワンピ' : 'ポケカ';
+  return `<section class="section">
+    ${sectionHead(`買取チェッカー 急上昇TOP10（${gameLabel}）`, 'chart')}
+    <div class="panel trend-panel">
+      ${list.map((x) => `<a class="trend-row" href="${esc(t.sourceUrl)}" target="_blank" rel="noopener noreferrer">
+        <span class="tr-rank">${x.rank}</span>
+        <span class="tr-main"><span class="tr-name">${esc(x.name)}</span><span class="tr-meta">${x.storesUp}店が値上げ${x.changePct != null ? `・前日比 +${x.changePct}%` : ''}</span></span>
+        <span class="tr-price">${yen(x.price)}<small>最高</small></span>
+      </a>`).join('')}
+    </div>
+    <p class="hint">出典: ${esc(t.source)}（${esc(t.sourceUrl)}）・${esc(String(t.fetchedAt).slice(0, 16).replace('T', ' '))}取得。${esc(t.note)}</p>
+  </section>`;
+}
+
+/* 愛知表示のときに全国へ誘導するボタン */
+function scopeSwitchBtn(label) {
+  return `<button class="btn scope-cta" type="button" data-act="scope" data-scope="all">🗾 ${esc(label || '全国に切り替える')}${icon('chevron')}</button>`;
+}
+
 function screenHome() {
   return `${todayLineHtml()}
     ${shortcutsHtml()}
     ${latestSetHtml()}
+    ${checkerTrendsHtml()}
     ${noticeCardHtml()}
     ${homePsaHtml()}
     ${homeGapHtml()}
@@ -688,6 +742,7 @@ function cardsFiltered() {
   return cardsFor(state.game)
     .filter((c) => state.setFilter === 'all' || c.set === state.setFilter)
     .filter((c) => !q || [c.name, c.code, c.set, c.rarity].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((c) => hasScopedBuy(c))
     .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); })
     .sort((a, b) => {
       const pa = bestBuy(a); const pb = bestBuy(b);
@@ -698,6 +753,7 @@ function boxesFiltered() {
   const q = state.query.trim().toLowerCase();
   return boxesFor(state.game)
     .filter((b) => !q || [b.name, b.release].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((b) => hasScopedBuy(b, boxCond()))
     .filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); })
     .sort((a, b) => {
       // 発売日の新しい順（data.json の boxes 順と同じ）。同発売日は data.json の並びのまま
@@ -710,6 +766,7 @@ function psaFiltered() {
   const q = state.query.trim().toLowerCase();
   const list = psaFor(state.game)
     .filter((c) => !q || [c.name, c.code, c.rarity, c.set, c.note].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((c) => hasScopedBuy(c))
     .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null, state.psaBand); });
   if (state.psaSort === 'gap') {
     return list
@@ -808,18 +865,18 @@ function searchResultsHtml() {
     if (!list.length) {
       return `<div class="empty">${state.game === 'onepiece'
         ? 'ワンピースのシングル価格はまだ未登録なんです。<br>「BOX」に切り替えると、主要BOXの買取を比べられますよ🌸'
-        : 'あれっ、見つかりませんでした…！<br>別のキーワードや価格帯で探してみてくださいね🔍'}${state.query ? `<br><small>「${esc(state.query)}」</small>` : ''}</div>`;
+        : 'あれっ、見つかりませんでした…！<br>別のキーワードや価格帯で探してみてくださいね🔍'}${state.query ? `<br><small>「${esc(state.query)}」</small>` : ''}${state.scope === 'aichi' ? `<br><br>郵送・秋葉原の店も含めて探す？<br>${scopeSwitchBtn('全国の店も含めて探す')}` : ''}</div>`;
     }
     return list.map((c) => listRow('card', c)).join('');
   }
   if (state.mode === 'box') {
     const list = boxesFiltered();
-    if (!list.length) return '<div class="empty">あれっ、BOXが見つかりませんでした…！<br>キーワードを変えてみてくださいね🔍</div>';
+    if (!list.length) return `<div class="empty">あれっ、BOXが見つかりませんでした…！<br>キーワードを変えてみてくださいね🔍${state.scope === 'aichi' ? `<br><br>郵送・秋葉原の店も含めて探す？<br>${scopeSwitchBtn('全国の店も含めて探す')}` : ''}</div>`;
     return list.map((b) => listRow('box', b)).join('');
   }
   if (state.mode === 'gap') {
     const rows = gapRows();
-    if (!rows.length) return '<div class="empty">この価格帯に合う商品はありませんでした〜。<br>価格帯をゆるめてみてください🌸</div>';
+    if (!rows.length) return `<div class="empty">この価格帯に合う商品はありませんでした〜。<br>価格帯をゆるめてみてください🌸${state.scope === 'aichi' ? `<br><br>${scopeSwitchBtn('全国の店も含めて探す')}` : ''}</div>`;
     return rows.map(gapRowHtml).join('');
   }
   const rows = cardsFor(state.game).map((c) => ({ c, a: arbOf(c) })).filter((x) => x.a && x.a.diff >= state.minDiff).sort((a, b) => b.a.diff - a.a.diff);
@@ -1036,8 +1093,11 @@ function screenStores() {
 
   const meta = state.data.meta;
   return `<section class="section">
-      ${sectionHead('店舗一覧', 'building')}
+      ${sectionHead(`店舗一覧（${state.scope === 'all' ? '全国' : '愛知'} ${scopedStoreCount(state.game)}店）`, 'building')}
       <div class="panel">${stores}</div>
+      <p class="hint">${state.scope === 'all'
+    ? '全国（郵送買取・秋葉原を含む）の店を表示中。画面上部の「📍 愛知」で愛知の店頭買取だけに絞れます。'
+    : 'いまは愛知の店頭買取だけを表示しています。郵送買取・秋葉原の店は画面上部の「🗾 全国」で。'}</p>
       <p class="hint">愛知の宝島は一宮・稲沢・師勝・長久手・小牧・高蔵寺。大須店は公式の店舗一覧にありません（未確認）。</p>
     </section>
     <section class="section">
@@ -1180,8 +1240,8 @@ function screenSetPage() {
   const sortedCards = cards.slice().sort((a, b) => {
     const pa = bestBuy(a); const pb = bestBuy(b);
     return (pb ? pb.price : -1) - (pa ? pa.price : -1);
-  }).filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); });
-  const boxRows = boxes.filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); });
+  }).filter((c) => hasScopedBuy(c)).filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); });
+  const boxRows = boxes.filter((b) => hasScopedBuy(b, boxCond())).filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); });
   const bandChips = `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
   const boxHtml = boxRows.map((b) => {
     const p = bestBuy(b, boxCond()); const st = p ? storeById(p.storeId) : null;
@@ -1269,7 +1329,7 @@ function screenDetail() {
     </div>`;
 
   const sumRight = `<div class="sum-card">
-      <div class="sum-head"><span class="lbl"><span class="dot"></span>${bestStore && bestStore.areaKey === '郵送' ? '郵送 最高買取' : '名古屋・大須 最高買取'}</span><span class="det">詳細${icon('chevron')}</span></div>
+      <div class="sum-head"><span class="lbl"><span class="dot"></span>${esc(bestStoreLabel(bestStore))}</span><span class="det">詳細${icon('chevron')}</span></div>
       <div class="sum-kind">${isBox ? (state.detailCond === 'opened' ? 'シュリンク無し' : '未開封BOX') : isPsa ? 'PSA10 買取' : '店頭買取'}</div>
       <div class="sum-big">${yen(best ? best.price : null)}</div>
       <div class="sum-note">${bestStore ? `${esc(bestStore.short)}・${storeCount(item)}店舗比較` : '買取価格は未登録'}</div>
@@ -1308,7 +1368,7 @@ function screenDetail() {
         </div>
       </div>`;
     }).join('')
-    : '<div class="empty">条件に合うお店が見つかりませんでした…<br>フィルタを外してみてくださいね🌸</div>';
+    : `<div class="empty">条件に合うお店が見つかりませんでした…<br>フィルタを外してみてくださいね🌸${state.scope === 'aichi' ? `<br><br>愛知の店にはこの商品の買取がありません。<br>${scopeSwitchBtn('郵送・秋葉原の価格も見る')}` : ''}</div>`;
 
   const sellCards = sellList.map((o) => {
     const s = storeById(o.storeId);
@@ -1523,6 +1583,12 @@ document.addEventListener('click', (e) => {
       render(true);
       return;
     }
+    case 'scope': {
+      state.scope = el.getAttribute('data-scope') === 'all' ? 'all' : 'aichi';
+      save(LS.scope, state.scope);
+      render(true);
+      return;
+    }
     case 'shortcut': {
       const mode = el.getAttribute('data-mode');
       if (mode) {
@@ -1535,6 +1601,12 @@ document.addEventListener('click', (e) => {
     }
     case 'store': {
       const sid = el.getAttribute('data-id');
+      const st = storeById(sid);
+      if (st && state.scope === 'aichi' && st.scope === 'national') {
+        state.scope = 'all';
+        save(LS.scope, state.scope);
+        toast('🗾 全国の店舗表示に切り替えました');
+      }
       state.storeKind = defaultStoreKind(sid);
       openPage({ type: 'store', id: sid });
       return;
