@@ -1,11 +1,19 @@
 {
   "meta": {
     "app": "ハナトレ！名古屋",
-    "version": "0.9.5",
-    "updatedAt": "2026-12-06T20:35:00+09:00",
+    "version": "0.9.6",
+    "updatedAt": "2026-12-06T21:40:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "トレカ海賊団 大須本店 X @toreka_pirates 2026-12-06「PSA10強化買取表」画像4枚（原寸DL→絵柄と価格を目視照合・3枚／https://x.com/toreka_pirates/status/2129447857388457995）",
+      "バズーカ豊田 X @bazuka_toyota 2026-12-06「ポケカレトロ保証」（旧裏1,800／VS・e 4,000／ADV・PCG 1,200／LEGEND 1,200／DP・Pt 1,200／Lv.X 2,000／https://x.com/bazuka_toyota/status/2129482428834345195）",
+      "NJY 名古屋大須店 X @NJY_Nagoya 2026-12-06更新「ポケカPSA10買取表」30枚（カード名と価格を照合して17枚／https://x.com/NJY_Nagoya/status/2129170596781261221）・AR/CHR保証4,000円（https://x.com/NJY_Nagoya/status/2129416757605769221）",
+      "Bee本舗 名古屋大須店 X @honpo_bee_osu 2026-12-03「PSA鑑定品 買取情報」（ゲンガー&ミミッキュGX SA PSA10 470,000／ミュウツー&ミュウGX SA PSA10 400,000）・2026-12-06「ポケカ買取情報」（メガレックウザex MUR 45,000／メガリザードンXex MUR 80,000）",
+      "トレカリミテッド X @torecalimited 2026-12-06「ワンピースBOX買取表」（BOX名と価格を目視照合して12BOX／https://x.com/torecalimited/status/2129437443854373373）",
+      "トップカード 名古屋大須店 X @top_card1 2026-12-06「サポートのSR買取表」更新（形式が合わず価格は未収録）",
+      "トレカミライ 名古屋大須本店 X @torekamirai 2026-12-06 営業時間（13:00-20:00・買取受付13:00-19:30／価格表は未確認）",
+      "買取EXPO 公式サイト PSA保証買取（PSA10 AR以上 一律4,100円・大須店/天白店持込可／2026-12-06確認・https://kaitori-expo.com/expo-build/cms/buyback/）",
       "TCG Rendezvous X @TCGRendezvous 2026-12-06 14:04「高額PSA10買取表」（マリオピカチュウ465万・ルイージ245万／https://x.com/TCGRendezvous/status/2129441833847836737）",
       "magi店舗 オンライン買取価格表 2026-12-06 19:02（全店共通の最高買取価格・3枚／https://magi.camp/kaitori/pokemon）",
       "aNueNuE -アヌエ- 公式サイト 買取カード一覧 2026-12-06（店頭買取価格・5枚／https://anuenue-a1.com/card-list/）",
@@ -242,6 +250,14 @@
       "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "date": "2026-12-06",
+        "shop": "愛知7店",
+        "game": "",
+        "storeId": "",
+        "title": "12/06 夜：愛知の店を7店追加（海賊団・バズーカ豊田・NJY・Bee・リミテッド・トップカード・トレカミライ）",
+        "body": "「📍 愛知」に愛知県内のお店を7店まとめて追加しました。NJY名古屋大須はXのPSA10買取表（12/06更新・トレーナーズ30枚）から17枚、トレカ海賊団大須本店はPSA10強化買取表（12/06・画像4枚を原寸で目視照合）から3枚、Bee本舗名古屋大須は価格つき買取情報からPSA10 2枚とシングル2枚（メガレックウザex MUR 45,000円・メガリザードンXex MUR 80,000円）、トレカリミテッドはワンピースBOX買取表（12/06）から12BOXを反映しました。保証はNJYのPSA10 AR・CHR 4,000円、買取EXPOのPSA10 AR以上4,100円、バズーカ豊田のポケカレトロ保証6種（旧裏キラ1,800円〜）を追加。バズーカ豊田・トップカード・トレカミライは価格表の形式が合わず未収録（推測値は入れていません）。"
+      },
       {
         "date": "2026-12-06",
         "shop": "PSA10・愛知6店",
@@ -1705,6 +1721,167 @@
       "areaKey": "大須",
       "xBuy": "TCGRendezvous",
       "scope": "aichi"
+    },
+    {
+      "id": "pirates",
+      "name": "トレカ海賊団 大須本店",
+      "short": "海賊団大須",
+      "area": "大須（上前津駅 徒歩3分）",
+      "address": "名古屋市中区大須3-32-11",
+      "hours": "12:00-20:00（買取受付12:00〜19:30）",
+      "tel": "",
+      "x": "toreka_pirates",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで毎日『PSA10強化買取表』を画像4枚で投稿（12/06更新／ピカチュウ・ブイズ・トレーナー・高額GX・EX）。表の枠の多くは『ask』（要問合せ）表記で、価格が入っているカードだけを収録しています。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "toreka_pirates",
+      "scope": "aichi"
+    },
+    {
+      "id": "bazuka",
+      "name": "トレカショップ バズーカ 豊田店",
+      "short": "バズーカ豊田",
+      "area": "豊田（豊田市駅直結 GAZA専門店街3F）",
+      "address": "豊田市喜多町1-140 GAZA専門店街3F",
+      "hours": "11:00-19:30（定休日 元旦）",
+      "tel": "0565-47-7007",
+      "x": "bazuka_toyota",
+      "games": [
+        "pokeca"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "PSA10買取表をカテゴリ別（SAR／高額タッグ／VMAX／ブイズ／リザードン）にXへ画像投稿（12/06）。画像は型番の判読が難しいため、カード別の価格は誤反映を避けて未収録。ポケカレトロの最低保証（旧裏キラ1,800円〜）を保証一覧に追加しました。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "豊田",
+      "xBuy": "bazuka_toyota",
+      "scope": "aichi"
+    },
+    {
+      "id": "njy",
+      "name": "NJY 名古屋大須店",
+      "short": "NJY大須",
+      "area": "大須（上前津駅・大須観音駅）",
+      "address": "名古屋市中区大須3-16-4 第4水野ビル",
+      "hours": "平日12:00-20:00／土日祝11:00-20:00（買取受付は11時〜）",
+      "tel": "",
+      "x": "NJY_Nagoya",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで毎日『PSA10買取表』（トレーナーズ中心30枚）を画像投稿し、12/06更新分を反映。AR・CHRのPSA10保証買取4,000円も実施中。PSA10の販売は+800円で郵送可。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "NJY_Nagoya",
+      "scope": "aichi"
+    },
+    {
+      "id": "bee_osu",
+      "name": "Bee本舗 名古屋大須店",
+      "short": "Bee大須",
+      "area": "大須（大須観音駅 徒歩9分）",
+      "address": "名古屋市中区大須3-11-34 ジーストア名古屋1F",
+      "hours": "平日12:00-20:00（買取12:00-19:00）／土日祝11:00-20:00（買取11:30-19:00）・年中無休",
+      "tel": "05-2253-6647",
+      "x": "honpo_bee_osu",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで高額PSA10・MURの買取情報を価格つきテキストで投稿（12/03・12/06）。公式の買取表はperaichiでPSA・未開封BOX等のタブ別に公開。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "honpo_bee_osu",
+      "buybackUrl": "https://bee-osu-pokemon.hp.peraichi.com/",
+      "scope": "aichi"
+    },
+    {
+      "id": "limited",
+      "name": "トレカリミテッド（大須）",
+      "short": "トレカリミテッド",
+      "area": "大須（上前津駅 徒歩4分）",
+      "address": "名古屋市中区大須3-30-93 メガタウン1-18",
+      "hours": "平日12:30-20:30／土日祝11:30-20:30",
+      "tel": "",
+      "x": "torecalimited",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで毎日『ポケカBOX買取表』『ワンピースBOX買取表』を画像投稿（12/06更新）。ワンピBOX表はBOX名の記載があり12種を反映。ポケカBOX表はBOX名・型番の記載がなく、型番照合ができないため今回は未収録。当店基準A-で500円減額（一部対象外）、BOXのみ買取優先・即日現金。ワンピはテープありのみ買取。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "torecalimited",
+      "scope": "aichi"
+    },
+    {
+      "id": "top_card",
+      "name": "トップカード 名古屋大須店",
+      "short": "トップカード",
+      "area": "大須（上前津駅・矢場町駅 徒歩5分）",
+      "address": "名古屋市中区大須3-10-24 トラスト赤門通ビル2F",
+      "hours": "平日11:00-20:30／土日祝10:30-20:30",
+      "tel": "052-212-8989",
+      "x": "top_card1",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "Xで『サポートのSR買取表』を更新（12/06）。SRトレーナーズ中心の買取表で、いま収録しているシングル（SAR・CSR・MUR）と形式が合わないため今回は価格を未収録。店頭の特価販売情報は毎日投稿。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "top_card1",
+      "scope": "aichi"
+    },
+    {
+      "id": "torekamirai",
+      "name": "トレカミライ 名古屋大須本店",
+      "short": "トレカミライ",
+      "area": "大須（上前津駅 徒歩3分）",
+      "address": "名古屋市中区大須3-18-29 3F",
+      "hours": "13:00-20:00（買取受付13:00-19:30・不定休）",
+      "tel": "",
+      "x": "torekamirai",
+      "games": [
+        "pokeca",
+        "onepiece"
+      ],
+      "lastChecked": "2026-12-06",
+      "note": "PSA鑑定品の買取を強化中。Xの直近の投稿は営業時間の告知が中心で、価格つきの買取表は未確認のため価格は未収録。郵送買取も対応。",
+      "sourceType": "actual",
+      "methods": [
+        "店頭買取",
+        "郵送買取"
+      ],
+      "areaKey": "大須",
+      "xBuy": "torekamirai",
+      "scope": "aichi"
     }
   ],
   "cards": [
@@ -2339,6 +2516,15 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（[M2] インフェルノX・型番/レアリティ一致：PK-M2-116 メガリザードンXex MUR／2026-12-06取得）"
+        },
+        {
+          "storeId": "bee_osu",
+          "type": "buy",
+          "price": 80000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/honpo_bee_osu/status/2129398059750875330",
+          "note": "Bee本舗名古屋大須店 X 12/06『ポケカ買取情報』（メガレックウザex MUR 45,000円／メガリザードンXex MUR 80,000円）"
         }
       ]
     },
@@ -4355,6 +4541,15 @@
           "source": "actual",
           "sourceUrl": "https://fullahead-buy.com/?shopbrand=pk&subcat=33",
           "note": "フルアヘッド公式 買取価格表（[M6] ストームエメラルダ・型番/レアリティ一致：PK-M6-113 メガレックウザex MUR／2026-12-06取得）"
+        },
+        {
+          "storeId": "bee_osu",
+          "type": "buy",
+          "price": 45000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/honpo_bee_osu/status/2129398059750875330",
+          "note": "Bee本舗名古屋大須店 X 12/06『ポケカ買取情報』（メガレックウザex MUR 45,000円／メガリザードンXex MUR 80,000円）"
         }
       ]
     },
@@ -11256,6 +11451,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -11401,6 +11606,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/ko7kory/status/2129431762195579130",
           "note": "ネクストジェン X 12/06 13:17 ワンピBOX強化買取（画像を原寸DL→目視照合）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -11564,6 +11779,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -11710,6 +11935,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/ko7kory/status/2129431762195579130",
           "note": "ネクストジェン X 12/06 13:17 ワンピBOX強化買取（画像を原寸DL→目視照合）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -11857,6 +12092,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 11600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12004,6 +12249,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12161,6 +12416,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 8100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12308,6 +12573,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12455,6 +12730,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12612,6 +12897,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12759,6 +13054,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 32100,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     },
@@ -12906,6 +13211,16 @@
           "source": "actual",
           "sourceUrl": "https://kaitori-homura.com/column/2026/10/21/onepiece-box-buyback-price-list/",
           "note": "ホムラ 12/06 12:15 ワンピBOX表（全店共通）"
+        },
+        {
+          "storeId": "limited",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 27600,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
+          "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
         }
       ]
     }
@@ -13236,6 +13551,126 @@
       "asOf": "2026-11-23",
       "source": "actual",
       "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2124701814134391200"
+    },
+    {
+      "storeId": "njy",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（AR・CHR）",
+      "amount": 4000,
+      "conditions": [
+        "AR・CHRのPSA10が対象",
+        "在庫状況・相場変動により予告なく終了する場合あり",
+        "名古屋大須店への持ち込みが対象"
+      ],
+      "note": "NJY X 12/06 12:24『AR・CHR買取保証 4,000円』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/NJY_Nagoya/status/2129416757605769221"
+    },
+    {
+      "storeId": "expo",
+      "game": "pokeca",
+      "label": "PSA10 鑑定品（AR以上・一律）",
+      "amount": 4100,
+      "conditions": [
+        "PSA10のAR以上が対象（一律保証）",
+        "PSAの買取は郵送のみ、保証買取は大須店・天白店への持ち込みも可",
+        "ケース割れ・インクド・日焼けなどがある場合は対象外・減額の場合あり"
+      ],
+      "note": "買取EXPO 公式サイト PSA保証買取（12/06確認）",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：旧裏キラ",
+      "amount": 1800,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：VS・web・カードe キラ",
+      "amount": 4000,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：ADV・PCG キラ",
+      "amount": 1200,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：LEGEND ホロ／ミラーキラ",
+      "amount": 1200,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：DP・Pt キラ",
+      "amount": 1200,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
+    },
+    {
+      "storeId": "bazuka",
+      "game": "pokeca",
+      "label": "レトロ保証：Lv.X キラ",
+      "amount": 2000,
+      "conditions": [
+        "白かけ・ケース傷・スレなどがない美品が対象",
+        "状態により減額または買取不可の場合あり",
+        "旧裏・カードeなどの古いカード全般も買取強化中"
+      ],
+      "note": "バズーカ豊田 X 12/06 16:45『ポケカレトロ保証』",
+      "asOf": "2026-12-06",
+      "source": "actual",
+      "sourceUrl": "https://x.com/bazuka_toyota/status/2129482428834345195"
     }
   ],
   "psaCards": [
@@ -13370,6 +13805,15 @@
           "source": "actual",
           "sourceUrl": "https://www.koduckya.jp/cards?status=3",
           "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 2700000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13436,6 +13880,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 1450000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13502,6 +13955,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 2100000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13571,6 +14033,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 145000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13637,6 +14108,15 @@
           "source": "actual",
           "sourceUrl": "https://anuenue-a1.com/card-list/",
           "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 175000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13694,6 +14174,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 175000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
+        },
+        {
+          "storeId": "pirates",
+          "type": "buy",
+          "price": 170000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/toreka_pirates/status/2129447857388457995",
+          "note": "トレカ海賊団 大須本店 12/06『PSA10強化買取表』（画像4枚を原寸DL→絵柄と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13742,6 +14240,24 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 42000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
+        },
+        {
+          "storeId": "pirates",
+          "type": "buy",
+          "price": 42500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/toreka_pirates/status/2129447857388457995",
+          "note": "トレカ海賊団 大須本店 12/06『PSA10強化買取表』（画像4枚を原寸DL→絵柄と価格を目視照合）"
         }
       ],
       "note": "札のラベル（セット名・番号）まで照合"
@@ -13826,6 +14342,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 1100000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13883,6 +14408,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 480000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -13940,6 +14474,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 380000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -14015,6 +14558,15 @@
           "source": "actual",
           "sourceUrl": "https://anuenue-a1.com/card-list/",
           "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 240000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -14081,6 +14633,15 @@
           "source": "actual",
           "sourceUrl": "https://anuenue-a1.com/card-list/",
           "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 230000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -14156,6 +14717,24 @@
           "source": "actual",
           "sourceUrl": "https://anuenue-a1.com/card-list/",
           "note": "aNueNuE公式サイト 買取カード一覧 12/06時点（PSA10）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 225000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
+        },
+        {
+          "storeId": "pirates",
+          "type": "buy",
+          "price": 214000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/toreka_pirates/status/2129447857388457995",
+          "note": "トレカ海賊団 大須本店 12/06『PSA10強化買取表』（画像4枚を原寸DL→絵柄と価格を目視照合）"
         }
       ],
       "note": "シンソクは札のラベル、リプレイは札の印刷名で同一絵柄を確認"
@@ -14426,6 +15005,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 640000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14465,6 +15053,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 380000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14855,6 +15452,15 @@
           "source": "actual",
           "sourceUrl": "https://www.koduckya.jp/cards?status=3",
           "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "bee_osu",
+          "type": "buy",
+          "price": 470000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/honpo_bee_osu/status/2128459236111974767",
+          "note": "Bee本舗名古屋大須店 X 12/03『PSA鑑定品 買取情報』（テキスト表記の価格）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -14894,6 +15500,15 @@
           "source": "actual",
           "sourceUrl": "https://www.koduckya.jp/cards?status=3",
           "note": "KoDuckYa 公式買取表 12/06更新（カード名・型番・価格をサイトで確認）"
+        },
+        {
+          "storeId": "bee_osu",
+          "type": "buy",
+          "price": 400000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/honpo_bee_osu/status/2128459236111974767",
+          "note": "Bee本舗名古屋大須店 X 12/03『PSA鑑定品 買取情報』（テキスト表記の価格）"
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
@@ -17049,6 +17664,15 @@
           "source": "actual",
           "sourceUrl": "https://x.com/Vault_Nagoya/status/2129423973255671991",
           "note": "Vault名古屋 X PSA10買取表 12/06（画像を原寸で目視照合・当日限定価格）"
+        },
+        {
+          "storeId": "njy",
+          "type": "buy",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://x.com/NJY_Nagoya/status/2129170596781261221",
+          "note": "NJY 12/06更新『PSA10買取表』（受付11時〜・画像を原寸DL→カード名と価格を目視照合）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17300,6 +17924,14 @@
     }
   ],
   "notices": [
+    {
+      "date": "2026-12-06",
+      "shop": "愛知7店",
+      "game": "",
+      "storeId": "",
+      "title": "12/06 夜：愛知の店を7店追加（海賊団・バズーカ豊田・NJY・Bee・リミテッド・トップカード・トレカミライ）",
+      "body": "「📍 愛知」に愛知県内のお店を7店まとめて追加しました。NJY名古屋大須はXのPSA10買取表（12/06更新・トレーナーズ30枚）から17枚、トレカ海賊団大須本店はPSA10強化買取表（12/06・画像4枚を原寸で目視照合）から3枚、Bee本舗名古屋大須は価格つき買取情報からPSA10 2枚とシングル2枚（メガレックウザex MUR 45,000円・メガリザードンXex MUR 80,000円）、トレカリミテッドはワンピースBOX買取表（12/06）から12BOXを反映しました。保証はNJYのPSA10 AR・CHR 4,000円、買取EXPOのPSA10 AR以上4,100円、バズーカ豊田のポケカレトロ保証6種（旧裏キラ1,800円〜）を追加。バズーカ豊田・トップカード・トレカミライは価格表の形式が合わず未収録（推測値は入れていません）。"
+    },
     {
       "date": "2026-12-06",
       "shop": "PSA10・愛知6店",

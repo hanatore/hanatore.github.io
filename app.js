@@ -1506,7 +1506,7 @@ function render(scroll) {
   else if (state.tab === 'favs') view.innerHTML = screenFavs();
   else if (state.tab === 'quote') view.innerHTML = screenQuote();
   else view.innerHTML = screenStores();
-  if (scroll) window.scrollTo(0, 0);
+  if (scroll) { view.scrollTop = 0; if (window.scrollY) window.scrollTo(0, 0); }
 }
 
 function renderSearchResults() {
