@@ -726,9 +726,9 @@ function screenHome() {
     ${latestSetHtml()}
     ${checkerTrendsHtml()}
     ${noticeCardHtml()}
+    ${homeRankingHtml()}
     ${homePsaHtml()}
     ${homeGapHtml()}
-    ${homeRankingHtml()}
     ${homeGuaranteeHtml()}
     ${homeArbHtml()}
     ${homeSellHtml()}
