@@ -109,7 +109,7 @@ op05_shinsoku = max(o['price'] for o in op05['offers'] if o['storeId'] == 'shins
 scenarios = [
     ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['買取ランキング','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
     ("search/card", "state.tab='search'; state.mode='card'; state.query=''; render();", ['キハダ','メルカリ','最高買取']),
-    ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの最高買取順']),
+    ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの発売新しい順']),
     ("search/arb", "state.mode='arb'; render();", ['+¥1,020','仕入れ→買取']),
     ("search/query", "state.mode='card'; state.query='ナンジャモ'; render();", ['ナンジャモ', f'{NANJAMO_COUNT}件']),
     ("search/empty", "state.query='zzz'; render();", ['あれっ、見つかりませんでした']),
@@ -334,6 +334,17 @@ for name, js, expects in scenarios:
     print(f'{status}{name:22s} len={len(html):6d} {" / ".join(problems)}')
 
 print()
+# BOX一覧が発売日の新しい順（data.json の boxes 順）で出ているか
+for game in ('pokeca', 'onepiece'):
+    ctx.eval(f"state.detail=null; state.page=null; state.tab='search'; state.mode='box'; state.game='{game}'; state.query=''; state.band='all'; render();")
+    h = ctx.eval("document.getElementById('view').innerHTML")
+    names = [b['name'] for b in data['boxes'] if b['game'] == game]
+    pos = [h.find(n) for n in names]
+    ok = all(p >= 0 for p in pos) and pos == sorted(pos)
+    if not ok:
+        fails += 1
+    print(('OK ' if ok else 'NG ') + f'box release order {game} ' + ' -> '.join(names[:3]))
+
 print('RESULT:', 'ALL PASS' if fails == 0 else f'{fails} scenario(s) failed')
 
 # summary of counts for sanity

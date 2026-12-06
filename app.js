@@ -653,8 +653,9 @@ function boxesFiltered() {
     .filter((b) => !q || [b.name, b.release].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
     .filter((b) => { const p = bestBuy(b, boxCond()); return inBand(p ? p.price : null); })
     .sort((a, b) => {
-      const pa = bestBuy(a, boxCond()); const pb = bestBuy(b, boxCond());
-      return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+      // 発売日の新しい順（data.json の boxes 順と同じ）。同発売日は data.json の並びのまま
+      const ra = a.release || ''; const rb = b.release || '';
+      return rb.localeCompare(ra);
     });
 }
 
@@ -777,7 +778,7 @@ function resultCountText() {
         : state.mode === 'gap' ? gapRows().length
           : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
   const order = state.mode === 'arb' ? '仕入れ→買取の差額順'
-    : state.mode === 'box' ? 'BOXの最高買取順'
+    : state.mode === 'box' ? 'BOXの発売新しい順'
       : state.mode === 'psa' ? 'PSA10の最高買取順'
         : state.mode === 'gap' ? '価格差の大きい順' : '最高買取の高い順';
   return `${n}件・${order}`;
