@@ -61,6 +61,8 @@ const state = {
   setFilter: 'all',
   boxCond: 'sealed',
   band: 'all',
+  psaBand: 'all',
+  psaSort: 'price',
   minDiff: 0,
   open: new Set(),
   page: null,
@@ -83,6 +85,16 @@ const BANDS = [
   { id: 'u1', label: '〜1万円' },
   { id: 'u5', label: '〜5万円' },
   { id: 'o5', label: '5万円〜' }
+];
+
+/* PSA10用の細かい価格帯（低額帯を見つけやすくする） */
+const PSA_BANDS = [
+  { id: 'all', label: 'すべての価格' },
+  { id: 'p1', label: '〜1万円' },
+  { id: 'p3', label: '1〜3万円' },
+  { id: 'p5', label: '3〜5万円' },
+  { id: 'p10', label: '5万円〜10万円' },
+  { id: 'po10', label: '10万円〜' }
 ];
 
 /* ---------------- utils ---------------- */
@@ -177,9 +189,30 @@ function inBand(price, band) {
   const b = band === undefined ? state.band : band;
   if (b === 'all') return true;
   if (price == null) return false;
-  if (b === 'u1') return price <= 10000;
+  if (b === 'u1' || b === 'p1') return price <= 10000;
+  if (b === 'p3') return price > 10000 && price <= 30000;
+  if (b === 'p5') return price > 30000 && price <= 50000;
+  if (b === 'p10') return price > 50000 && price <= 100000;
+  if (b === 'po10') return price > 100000;
   if (b === 'u5') return price > 10000 && price <= 50000;
   return price > 50000;
+}
+
+function psaBandChipsHtml() {
+  return `<div class="chips">${PSA_BANDS.map((b) => `<button class="chip" type="button" data-act="psa-band" data-band="${b.id}" aria-pressed="${state.psaBand === b.id}">${b.label}</button>`).join('')}</div>`;
+}
+
+function psaSortChipsHtml() {
+  return `<div class="chips">${[['price', '最高買取順'], ['gap', '価格差順']].map(([id, label]) => `<button class="chip" type="button" data-act="psa-sort" data-sort="${id}" aria-pressed="${state.psaSort === id}">${label}</button>`).join('')}</div>`;
+}
+
+/* PSA10の店舗差ランキング（2店以上で価格差があるもの） */
+function psaGapRows(list, band) {
+  return (list || psaFor(state.game))
+    .map((item) => ({ kind: 'psa', item, g: buySpread(item), p: bestBuy(item) }))
+    .filter((x) => x.g && x.g.diff > 0)
+    .filter((x) => inBand(x.p ? x.p.price : null, band === undefined ? state.psaBand : band))
+    .sort((a, b) => b.g.diff - a.g.diff);
 }
 
 /* 店舗ごとの最高買取を比べ、最高値と最安値の差を返す（2店舗以上のときだけ） */
@@ -595,27 +628,41 @@ function todayLineHtml() {
 }
 
 function homePsaHtml() {
-  const rows = psaRanking(psaFor(state.game)).filter((c) => bestBuy(c)).slice(0, 8);
-  const head = sectionHead('PSA10 買取ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="psa"');
-  if (!rows.length) {
+  const all = psaFor(state.game);
+  if (!all.length) {
     return `<section class="section">
-      ${head}
+      ${sectionHead('PSA10 買取ランキング', 'chart', 'すべて見る', 'shortcut', 'data-mode="psa"')}
       <div class="empty">${state.game === 'onepiece' ? 'ワンピのPSA10買取表はまだないみたいです〜💎' : 'PSA10の買取表はまだ登録がないみたいです〜💎'}</div>
     </section>`;
   }
-  return `<section class="section">
-    ${head}
-    <div class="rail">${rows.map((c, i) => {
-    const b = bestBuy(c);
-    const s = storeById(b.storeId) || {};
-    return `<button class="rank-card psa-card" type="button" data-act="detail" data-kind="psa" data-id="${esc(c.id)}">
+  const band = state.psaBand;
+  const rows = psaRanking(all).filter((c) => { const b = bestBuy(c); return b && inBand(b.price, band); }).slice(0, 8);
+  const gaps = psaGapRows(all, band).slice(0, 5);
+  const buyHead = sectionHead('PSA10 買取ランキング', 'chart', 'すべて見る', 'shortcut', `data-mode="psa" data-psa-sort="price" data-psa-band="${band}"`);
+  const gapHead = sectionHead('PSA10 価格差ランキング', 'coin', 'すべて見る', 'shortcut', `data-mode="psa" data-psa-sort="gap" data-psa-band="${band}"`);
+  const buyHtml = rows.length
+    ? `<div class="rail">${rows.map((c, i) => {
+      const b = bestBuy(c);
+      const s = storeById(b.storeId) || {};
+      return `<button class="rank-card psa-card" type="button" data-act="detail" data-kind="psa" data-id="${esc(c.id)}">
         <span class="rank-num">${i + 1}</span>
         ${thumb(c, 'psa')}
         <span class="rank-name">${esc(c.name)}</span>
         <span><span class="price">${yen(b.price)}</span></span>
         <span class="sub">${esc(s.short || '')}・PSA10</span>
       </button>`;
-  }).join('')}</div>
+    }).join('')}</div>`
+    : `<div class="empty">この価格帯のPSA10はまだ登録がないみたいです〜💎<br>価格帯を広げてみてくださいね</div>`;
+  const gapHtml = gaps.length
+    ? `<div class="panel">${gaps.map(gapRowHtml).join('')}</div>`
+    : `<div class="empty">この価格帯で2店以上の価格差があるPSA10はまだないみたいです〜<br>価格帯を変えてみてください💎</div>`;
+  return `<section class="section">
+    ${buyHead}
+    ${psaBandChipsHtml()}
+    ${buyHtml}
+    <p class="hint">価格帯をタップすると、買取ランキングと価格差ランキングの両方が切り替わります💎</p>
+    ${gapHead}
+    ${gapHtml}
     <p class="hint">PSA10（鑑定品）の買取価格です。ケースのキズ・日焼け・旧ラベルなどで減額・対象外になることがあるので、売る前に各店の最新表で確認してくださいね💎</p>
   </section>`;
 }
@@ -661,13 +708,20 @@ function boxesFiltered() {
 
 function psaFiltered() {
   const q = state.query.trim().toLowerCase();
-  return psaFor(state.game)
-    .filter((c) => !q || [c.name, c.code, c.set, c.note].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
-    .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null); })
-    .sort((a, b) => {
-      const pa = bestBuy(a); const pb = bestBuy(b);
-      return (pb ? pb.price : -1) - (pa ? pa.price : -1);
-    });
+  const list = psaFor(state.game)
+    .filter((c) => !q || [c.name, c.code, c.rarity, c.set, c.note].filter(Boolean).some((v) => String(v).toLowerCase().includes(q)))
+    .filter((c) => { const p = bestBuy(c); return inBand(p ? p.price : null, state.psaBand); });
+  if (state.psaSort === 'gap') {
+    return list
+      .map((c) => ({ c, g: buySpread(c), p: bestBuy(c) }))
+      .filter((x) => x.g && x.g.diff > 0)
+      .sort((a, b) => b.g.diff - a.g.diff)
+      .map((x) => x.c);
+  }
+  return list.sort((a, b) => {
+    const pa = bestBuy(a); const pb = bestBuy(b);
+    return (pb ? pb.price : -1) - (pa ? pa.price : -1);
+  });
 }
 
 function psaRanking(list) {
@@ -693,7 +747,7 @@ function gapRowHtml({ kind, item, g, p }) {
 
 function listMeta(kind, item) {
   if (kind === 'box') return ['BOX', `${storeCountCond(item, boxCond())}店舗`].join('・');
-  if (kind === 'psa') return ['PSA10', item.code, storeCount(item) ? `${storeCount(item)}店舗` : '']
+  if (kind === 'psa') return ['PSA10', item.rarity, item.code, storeCount(item) ? `${storeCount(item)}店舗` : '']
     .filter((v) => v && String(v).trim() && v !== '—').join('・');
   return [item.rarity, item.code]
     .filter((v) => v && String(v).trim() && v !== '—')
@@ -743,7 +797,9 @@ function searchResultsHtml() {
   if (state.mode === 'psa') {
     const list = psaFiltered();
     if (!list.length) {
-      return `<div class="empty">PSA10の買取価格がまだないみたいです…<br>キーワードや価格帯を変えてみてくださいね💎</div>`;
+      return `<div class="empty">${state.psaSort === 'gap'
+        ? 'この価格帯で2店以上の価格差があるPSA10はまだないみたいです…<br>「最高買取順」や価格帯を変えてみてくださいね💎'
+        : 'PSA10の買取価格がまだないみたいです…<br>キーワードや価格帯を変えてみてくださいね💎'}</div>`;
     }
     return list.map((c) => listRow('psa', c)).join('');
   }
@@ -779,7 +835,7 @@ function resultCountText() {
           : cardsFor(state.game).filter((c) => { const a = arbOf(c); return a && a.diff >= state.minDiff; }).length;
   const order = state.mode === 'arb' ? '仕入れ→買取の差額順'
     : state.mode === 'box' ? 'BOXの発売新しい順'
-      : state.mode === 'psa' ? 'PSA10の最高買取順'
+      : state.mode === 'psa' ? (state.psaSort === 'gap' ? 'PSA10の価格差順' : 'PSA10の最高買取順')
         : state.mode === 'gap' ? '価格差の大きい順' : '最高買取の高い順';
   return `${n}件・${order}`;
 }
@@ -800,9 +856,12 @@ function screenSearch() {
         <button class="chip" type="button" data-act="box-cond" data-cond="sealed" aria-pressed="${state.boxCond === 'sealed'}">シュリンク有</button>
         <button class="chip" type="button" data-act="box-cond" data-cond="opened" aria-pressed="${state.boxCond === 'opened'}">シュリンク無</button>
       </div>` : '';
-  const bandChips = ['card', 'box', 'psa', 'gap'].includes(state.mode)
-    ? `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`
-    : '';
+  const bandChips = state.mode === 'psa'
+    ? psaBandChipsHtml()
+    : ['card', 'box', 'gap'].includes(state.mode)
+      ? `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`
+      : '';
+  const psaSortChips = state.mode === 'psa' ? psaSortChipsHtml() : '';
   return `<div class="searchbar">
       <div class="search-input-wrap">
         ${icon('search', 'mag')}
@@ -817,7 +876,7 @@ function screenSearch() {
       <button type="button" role="tab" data-act="mode" data-mode="gap" aria-selected="${state.mode === 'gap'}">価格差</button>
       <button type="button" role="tab" data-act="mode" data-mode="arb" aria-selected="${state.mode === 'arb'}">サヤ取り</button>
     </div>
-    ${chips}${bandChips}${diffChips}${boxCond}
+    ${chips}${bandChips}${psaSortChips}${diffChips}${boxCond}
     <div class="count-line" id="countLine">${resultCountText()}</div>
     <div class="panel" id="searchResults" style="margin-bottom:14px">${searchResultsHtml()}</div>`;
 }
@@ -1022,14 +1081,15 @@ function defaultStoreKind(storeId) {
   return best;
 }
 
-function storePageRows(kind) {
+function storePageRows(kind, noBand) {
   const pool = kind === 'box' ? boxesFor(state.game) : kind === 'psa' ? psaFor(state.game) : cardsFor(state.game);
+  const band = kind === 'psa' ? state.psaBand : undefined;
   return pool.map((item) => ({
     item,
     o: storeBuyOffer(item, state.page.id, kind),
     best: bestBuy(item, kind === 'box' ? boxCond() : undefined),
     sp: buySpread(item, kind === 'box' ? boxCond() : undefined)
-  })).filter((x) => x.o).filter((x) => inBand(x.best ? x.best.price : x.o.price))
+  })).filter((x) => x.o).filter((x) => noBand || inBand(x.best ? x.best.price : x.o.price, band))
     .sort((a, b) => b.o.price - a.o.price);
 }
 
@@ -1079,11 +1139,13 @@ function screenStorePage() {
   if (!s) return '<div class="empty">お店が見つかりませんでした…</div>';
   const kind = state.storeKind;
   const rows = storePageRows(kind);
-  const cards = storePageRows('card').length;
-  const boxes = storePageRows('box').length;
-  const psas = storePageRows('psa').length;
+  const cards = storePageRows('card', true).length;
+  const boxes = storePageRows('box', true).length;
+  const psas = storePageRows('psa', true).length;
   const gCount = guaranteesFor(s.id).length;
-  const bandChips = `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
+  const bandChips = kind === 'psa'
+    ? psaBandChipsHtml()
+    : `<div class="chips">${BANDS.map((b) => `<button class="chip" type="button" data-act="band" data-band="${b.id}" aria-pressed="${state.band === b.id}">${b.id === 'all' ? 'すべての価格' : b.label}</button>`).join('')}</div>`;
   return `<div class="store-hero">
     <div class="sh-top">${avatar(s, 46)}
       <div class="sh-main"><div class="sh-name">${esc(s.name)}</div><div class="sh-meta">${esc(s.areaKey)}・${esc(s.hours)}</div></div>
@@ -1463,7 +1525,11 @@ document.addEventListener('click', (e) => {
     }
     case 'shortcut': {
       const mode = el.getAttribute('data-mode');
-      if (mode) { state.mode = mode; state.tab = 'search'; state.query = ''; state.setFilter = 'all'; state.detail = null; state.page = null; }
+      if (mode) {
+        state.mode = mode; state.tab = 'search'; state.query = ''; state.setFilter = 'all'; state.detail = null; state.page = null;
+        const pb = el.getAttribute('data-psa-band'); if (pb) state.psaBand = pb;
+        const ps = el.getAttribute('data-psa-sort'); if (ps) state.psaSort = ps;
+      }
       render(true);
       return;
     }
@@ -1482,6 +1548,8 @@ document.addEventListener('click', (e) => {
     case 'guarantee-page': openPage({ type: 'guarantee' }); return;
     case 'store-kind': state.storeKind = el.getAttribute('data-kind'); render(); return;
     case 'band': state.band = el.getAttribute('data-band') || 'all'; render(); return;
+    case 'psa-band': state.psaBand = el.getAttribute('data-band') || 'all'; render(); return;
+    case 'psa-sort': state.psaSort = el.getAttribute('data-sort') || 'price'; render(); return;
     case 'game-sheet': openSheet(gameSheetHtml()); return;
     case 'game-set': {
       const g = el.getAttribute('data-game');
@@ -1493,6 +1561,8 @@ document.addEventListener('click', (e) => {
         state.mode = 'card';
         state.page = null;
         state.band = 'all';
+        state.psaBand = 'all';
+        state.psaSort = 'price';
         state.storeKind = 'card';
         try { localStorage.setItem(LS.game, g); } catch (err) { /* noop */ }
       }

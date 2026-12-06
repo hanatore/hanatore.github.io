@@ -2,10 +2,12 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.0",
-    "updatedAt": "2026-12-06T16:15:00+09:00",
+    "updatedAt": "2026-12-06T16:35:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "おたちゅう。秋葉原5号店 ポケカPSA鑑定品【PSA10】買取価格表 2026年12月5日（全589行から型番・レアリティ・カード名・価格を1行ずつ照合して低額帯30枚を収録／https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/）",
+      "トレカクラブ 郵送買取 PSA10ポケモンカード買取価格表（2026-12-06取得・API全502件から型番とカード名が一致する商品のみ／カード画像も同APIの image_url を1枚ずつ目視確認／https://torecaclub.com/）",
       "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-12-06 14:46 JST（14:35枠で再確認・大須店13:00-19:00受付中。ハドウシーカー6,300／6,000・30th16,800／16,000・ストームエメラルダ6,800／6,000・アビスアイ6,600／6,200・ニンジャスピナー6,300／6,000・151 38,000／36,500は据え置き、メガドリームex9,700→10,000／8,800→9,000、熱風のアリーナのシュリ無15,500→15,200。OP-01 25,000・OP-05 33,000・OP-16 7,400・OP-17 7,600・OP-18 7,100・EB-01 18,500・EB-02 20,000・EB-03 10,800・EB-04 13,000・EB-05 7,400・PRB-01 17,600・PRB-02 8,600は据え置き／https://kaitori-expo.com/expo-build/cms/buyback/）",
       "買取サムライ X @kaitori_samurai 12/06 14:00「12/6本日の買取価格です」（BOX画像4枚を原寸DL→絵柄・型番・価格を目視照合：ハドウシーカー6,800→6,600／シュリ無6,200→6,000、アビスアイ6,500→6,400／6,600据え置き、151のシュリ無32,000→30,000（シュリ有35,000据え置き）／30th17,200・15,000、ストームエメラルダ6,800・5,500、ニンジャスピナー6,300・5,800、ムニキスゼロ6,300・5,800、メガドリームex10,000・8,500、インフェルノX12,800・10,000、メガブレイブ6,300・5,400、メガシンフォニア6,300・5,400、ブラックボルト19,000・16,000、ホワイトフレア18,000・15,500、ロケット団17,500、熱風16,000・12,000、テラスタルフェス14,000・13,000、超電ブレイカー22,000・15,000、楽園ドラゴーナ14,500、OP-18 6,600は据え置き／https://x.com/kaitori_samurai/status/2129440828099805338）",
       "買取番長 X @KaitoriBancho 12/06 14:02〜14:05の各買取表（画像を原寸DL→絵柄・価格を目視照合：ハドウシーカー6,800→6,300／シュリ無6,200→5,500、ストームエメラルダ6,800→6,600、アビスアイ6,500→6,300、インフェルノX13,000→12,800、メガブレイブ6,500→6,300（シュリ無は買取なし）、メガシンフォニア6,300→6,100、超電ブレイカー25,200→24,000、30thのシュリ無15,800→16,000（シュリ有17,000据え置き）／ニンジャスピナー6,300・5,500、ムニキスゼロ6,500・6,200、メガドリームex9,000・8,500、ブラックボルト20,000・15,000、ホワイトフレア19,500・14,500、熱風16,000・12,000、ロケット団19,000・14,500、テラスタルフェス14,000・11,500、楽園ドラゴーナ14,500・10,000は据え置き／OP-18 7,000→7,100、OP-17 7,600・EB-05 7,600据え置き／https://x.com/KaitoriBancho/status/2129442062428930345 ・https://x.com/KaitoriBancho/status/2129442180020555977 ・https://x.com/KaitoriBancho/status/2129441809327940046 ・https://x.com/KaitoriBancho/status/2129441403512263136）",
@@ -1287,7 +1289,7 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-05",
       "note": "宅配買取（秋葉原5号店）。公式サイトのポケカBOX表は「2026年12月1日 買取情報」のまま（12/02更新なし、12/01の実データで収録済み）。",
       "sourceType": "actual",
       "methods": [
@@ -1384,7 +1386,7 @@
       "games": [
         "pokeca"
       ],
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-06",
       "note": "ポケカのPSA鑑定品専門。毎日12:30から先着受付で、上限に達するとその日は終了。全国送料無料（発払いで送り、1点以上成立したら対象送料を買取代金に上乗せ／シングルまとめて買取のみは対象外）。即日査定で契約成立日の翌営業日までに振込（土日祝は振込不可）。画像表にないカードも検索結果に出れば申込可。AR・MAのPSA10は¥4,200、SARのPSA10は¥6,000の最低保証。",
       "sourceType": "actual",
       "methods": [
@@ -14119,9 +14121,947 @@
         }
       ],
       "note": "札の印刷名で照合（表に型番なし）"
+    },
+    {
+      "id": "psa-sv2a-pikachu-ar-173",
+      "game": "pokeca",
+      "name": "ピカチュウ",
+      "code": "#173/165",
+      "rarity": "AR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-pikachu-ar-173.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 9000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-hitokage-ar-168",
+      "game": "pokeca",
+      "name": "ヒトカゲ",
+      "code": "#168/165",
+      "rarity": "AR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-hitokage-ar-168.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 8000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-mewtwo-ar-183",
+      "game": "pokeca",
+      "name": "ミュウツー",
+      "code": "#183/165",
+      "rarity": "AR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-mewtwo-ar-183.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 7000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s8b-charizard-chr-187",
+      "game": "pokeca",
+      "name": "リザードン",
+      "code": "#187/184",
+      "rarity": "CHR",
+      "set": "S8b VMAXクライマックス",
+      "grade": "PSA10",
+      "image": "./assets/psa/s8b-charizard-chr-187.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 7500,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m2a-mega-charizardx-ma-223",
+      "game": "pokeca",
+      "name": "メガリザードンXex",
+      "code": "#223/193",
+      "rarity": "MA",
+      "set": "M2a MEGAドリームex",
+      "grade": "PSA10",
+      "image": "./assets/psa/m2a-mega-charizardx-ma-223.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 8000,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m2a-mega-gengar-ma-230",
+      "game": "pokeca",
+      "name": "メガゲンガーex",
+      "code": "#230/193",
+      "rarity": "MA",
+      "set": "M2a MEGAドリームex",
+      "grade": "PSA10",
+      "image": "./assets/psa/m2a-mega-gengar-ma-230.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 5500,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 5500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s12a-glaceon-vstar-217",
+      "game": "pokeca",
+      "name": "グレイシアVSTAR",
+      "code": "#217/172",
+      "rarity": "SAR",
+      "set": "S12a VSTARユニバース",
+      "grade": "PSA10",
+      "image": "./assets/psa/s12a-glaceon-vstar-217.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 8500,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s12a-lucario-vstar-226",
+      "game": "pokeca",
+      "name": "ルカリオVSTAR",
+      "code": "#226/172",
+      "rarity": "SAR",
+      "set": "S12a VSTARユニバース",
+      "grade": "PSA10",
+      "image": "./assets/psa/s12a-lucario-vstar-226.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 7000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 8500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m3-meowth-ex-114",
+      "game": "pokeca",
+      "name": "ニャースex",
+      "code": "#114/080",
+      "rarity": "SAR",
+      "set": "M3 ムニキスゼロ",
+      "grade": "PSA10",
+      "image": "./assets/psa/m3-meowth-ex-114.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 8000,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 10000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m1l-mega-venusaur-087",
+      "game": "pokeca",
+      "name": "メガフシギバナex",
+      "code": "#087/063",
+      "rarity": "SAR",
+      "set": "M1L メガブレイブ",
+      "grade": "PSA10",
+      "image": "./assets/psa/m1l-mega-venusaur-087.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 6000,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 8000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-blastoise-ex-202",
+      "game": "pokeca",
+      "name": "カメックスex",
+      "code": "#202/165",
+      "rarity": "SAR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-blastoise-ex-202.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 23000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 26000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-venusaur-ex-200",
+      "game": "pokeca",
+      "name": "フシギバナex",
+      "code": "#200/165",
+      "rarity": "SAR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-venusaur-ex-200.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 20000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 23000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-mew-ex-208",
+      "game": "pokeca",
+      "name": "ミュウex",
+      "code": "#208/165",
+      "rarity": "UR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-mew-ex-208.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 13000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 18000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2a-erika-invitation-196",
+      "game": "pokeca",
+      "name": "エリカの招待",
+      "code": "#196/165",
+      "rarity": "SR",
+      "set": "SV2a 151",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2a-erika-invitation-196.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 12000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 14000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s12a-charizard-vstar-212",
+      "game": "pokeca",
+      "name": "リザードンVSTAR",
+      "code": "#212/172",
+      "rarity": "SAR",
+      "set": "S12a VSTARユニバース",
+      "grade": "PSA10",
+      "image": "./assets/psa/s12a-charizard-vstar-212.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 18000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 21000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s12a-mewtwo-vstar-221",
+      "game": "pokeca",
+      "name": "ミュウツーVSTAR",
+      "code": "#221/172",
+      "rarity": "SAR",
+      "set": "S12a VSTARユニバース",
+      "grade": "PSA10",
+      "image": "./assets/psa/s12a-mewtwo-vstar-221.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 16000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 21000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s8b-mimikyu-v-233",
+      "game": "pokeca",
+      "name": "ミミッキュV",
+      "code": "#233/184",
+      "rarity": "CSR",
+      "set": "S8b VMAXクライマックス",
+      "grade": "PSA10",
+      "image": "./assets/psa/s8b-mimikyu-v-233.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 18000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 21000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s8b-umbreon-vmax-245",
+      "game": "pokeca",
+      "name": "ブラッキーVMAX",
+      "code": "#245/184",
+      "rarity": "CSR",
+      "set": "S8b VMAXクライマックス",
+      "grade": "PSA10",
+      "image": "./assets/psa/s8b-umbreon-vmax-245.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 20000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 24000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv8a-pikachu-ex-236",
+      "game": "pokeca",
+      "name": "ピカチュウex",
+      "code": "#236/187",
+      "rarity": "UR",
+      "set": "SV8a テラスタルフェス",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv8a-pikachu-ex-236.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 15000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 19000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv9-lillie-clefairy-ex-126",
+      "game": "pokeca",
+      "name": "リーリエのピッピex",
+      "code": "#126/100",
+      "rarity": "SAR",
+      "set": "SV9 バトルパートナーズ",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv9-lillie-clefairy-ex-126.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 25000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 28000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv2d-nanjamo-091",
+      "game": "pokeca",
+      "name": "ナンジャモ",
+      "code": "#091/071",
+      "rarity": "SR",
+      "set": "SV2D クレイバースト",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv2d-nanjamo-091.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 12000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 14500,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m2a-pikachu-ex-234",
+      "game": "pokeca",
+      "name": "ピカチュウex",
+      "code": "#234/193",
+      "rarity": "SAR",
+      "set": "M2a MEGAドリームex",
+      "grade": "PSA10",
+      "image": "./assets/psa/m2a-pikachu-ex-234.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 29000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv8-pikachu-ex-136",
+      "game": "pokeca",
+      "name": "ピカチュウex",
+      "code": "#136/106",
+      "rarity": "UR",
+      "set": "SV8 超電ブレイカー",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv8-pikachu-ex-136.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 36000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s8b-pikachu-vmax-279",
+      "game": "pokeca",
+      "name": "ピカチュウVMAX",
+      "code": "#279/184",
+      "rarity": "UR",
+      "set": "S8b VMAXクライマックス",
+      "grade": "PSA10",
+      "image": "./assets/psa/s8b-pikachu-vmax-279.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 36000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-m1l-lillie-resolve-091",
+      "game": "pokeca",
+      "name": "リーリエの決心",
+      "code": "#091/063",
+      "rarity": "SAR",
+      "set": "M1L メガブレイブ",
+      "grade": "PSA10",
+      "image": "./assets/psa/m1l-lillie-resolve-091.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-05",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/05更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv5a-greninja-ex-090",
+      "game": "pokeca",
+      "name": "ゲッコウガex",
+      "code": "#090/066",
+      "rarity": "SAR",
+      "set": "SV5a クリムゾンヘイズ",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv5a-greninja-ex-090.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 30000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 42000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s12a-giratina-vstar-261",
+      "game": "pokeca",
+      "name": "ギラティナVSTAR",
+      "code": "#261/172",
+      "rarity": "UR",
+      "set": "S12a VSTARユニバース",
+      "grade": "PSA10",
+      "image": "./assets/psa/s12a-giratina-vstar-261.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 32000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 38000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv9a-cynthia-garchomp-ex-087",
+      "game": "pokeca",
+      "name": "シロナのガブリアスex",
+      "code": "#087/063",
+      "rarity": "SAR",
+      "set": "SV9a 熱風のアリーナ",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv9a-cynthia-garchomp-ex-087.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 42000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 49000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-s8b-pikachu-vmax-csr-223",
+      "game": "pokeca",
+      "name": "ピカチュウVMAX",
+      "code": "#223/184",
+      "rarity": "CSR",
+      "set": "S8b VMAXクライマックス",
+      "grade": "PSA10",
+      "image": "./assets/psa/s8b-pikachu-vmax-csr-223.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 34000,
+          "asOf": "2026-12-03",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/03更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 40000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
+    },
+    {
+      "id": "psa-sv9a-hibiki-hooh-ex-086",
+      "game": "pokeca",
+      "name": "ヒビキのホウオウex",
+      "code": "#086/063",
+      "rarity": "SAR",
+      "set": "SV9a 熱風のアリーナ",
+      "grade": "PSA10",
+      "image": "./assets/psa/sv9a-hibiki-hooh-ex-086.png",
+      "offers": [
+        {
+          "storeId": "otachu",
+          "type": "buy",
+          "price": 32000,
+          "asOf": "2026-12-01",
+          "source": "actual",
+          "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/psa-pokemon-cards/",
+          "note": "おたちゅう。秋葉原5号店 PSA10買取表（12/01更新の行・全国宅配買取）"
+        },
+        {
+          "storeId": "torecaclub",
+          "type": "buy",
+          "price": 35000,
+          "asOf": "2026-12-06",
+          "source": "actual",
+          "sourceUrl": "https://torecaclub.com/",
+          "note": "トレカクラブ 郵送買取 PSA10価格表（2026-12-06取得）"
+        }
+      ],
+      "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
     }
   ],
   "notices": [
+    {
+      "date": "2026-12-06",
+      "shop": "PSA10低額帯",
+      "game": "pokeca",
+      "storeId": "",
+      "title": "12/06：PSA10 低額帯（〜5万円台）を30枚追加＆価格帯・価格差フィルターを強化",
+      "body": "PSA10の買取比較に、おたちゅう。とトレカクラブの実買取表から〜1万円10枚・1〜3万円12枚・3〜5万円8枚の計30枚を新規収録しました（例：151のピカチュウAR 9,000〜10,000円、カメックスex SAR 23,000〜26,000円、MEGAドリームexのメガリザードンXex MA 8,000〜10,000円）。ホームとPSA10タブに「〜1万円／1〜3万円／3〜5万円／5〜10万円／10万円〜」の価格帯チップを追加し、買取ランキングと価格差ランキングの両方をワンタップで絞り込めます。PSA10タブは「最高買取順／価格差順」の切り替えも追加しました。"
+    },
     {
       "date": "2026-12-06",
       "shop": "16:20更新・買取ひよこ／フルアヘッド",

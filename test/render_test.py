@@ -277,6 +277,38 @@ scenarios += [
      [mail6_names[s] for s in MAIL6 if s != 'torecaclub']),
 ]
 
+# ---- PSA10 低額帯フィルター（2026-12-06追加） ----
+psa_p1 = [c for c in psa_pk if best_psa(c) <= 10000]
+psa_p3 = [c for c in psa_pk if 10000 < best_psa(c) <= 30000]
+psa_p5 = [c for c in psa_pk if 30000 < best_psa(c) <= 50000]
+psa_p1_gap = [c for c in psa_p1 if buy_spread(c) and buy_spread(c)['diff'] > 0]
+psa_p1_top = max(psa_p1_gap, key=lambda c: buy_spread(c)['diff'])
+psa_p1_top_sp = buy_spread(psa_p1_top)
+psa_p1_best = max(psa_p1, key=best_psa)
+otachu_psa = [c for c in psa_pk if any(o['storeId'] == 'otachu' for o in c['offers'])]
+otachu_p1 = [c for c in otachu_psa if best_psa(c) <= 10000]
+
+scenarios += [
+    # ホームの価格帯チップが買取ランキングと価格差ランキングの両方に効く
+    ("psa home band p1", "state.detail=null; state.page=null; state.tab='home'; state.game='pokeca'; state.query=''; state.psaBand='p1'; state.psaSort='price'; render();",
+     ['PSA10 買取ランキング', 'PSA10 価格差ランキング', '〜1万円', psa_p1_best['name'], f'¥{comma(best_psa(psa_p1_best))}',
+      psa_p1_top['name'], f"差額 ¥{comma(psa_p1_top_sp['diff'])} · {psa_p1_top_sp['stores']}店"]),
+    ("psa home band p5", "state.psaBand='p5'; render();",
+     ['3〜5万円', 'PSA10 価格差ランキング', max(psa_p5, key=best_psa)['name']]),
+    # PSA10タブ：低額帯の件数と「価格差順」
+    ("psa search low band", "state.tab='search'; state.mode='psa'; state.query=''; state.psaBand='p1'; state.psaSort='price'; render();",
+     [f'{len(psa_p1)}件・PSA10の最高買取順', '〜1万円', psa_p1_best['name']]),
+    ("psa search gap sort p1", "state.psaSort='gap'; render();",
+     [f'{len(psa_p1_gap)}件・PSA10の価格差順', '価格差順', psa_p1_top['name'], f"差額 ¥{comma(psa_p1_top_sp['diff'])} · {psa_p1_top_sp['stores']}店"]),
+    ("psa search p3 band", "state.psaBand='p3'; state.psaSort='price'; render();",
+     [f'{len(psa_p3)}件・PSA10の最高買取順', '1〜3万円']),
+    # 店舗ページのPSA10も価格帯で絞れる（タブの件数は全体のまま）
+    ("psa store otachu p1", "state.tab='stores'; state.page={type:'store',id:'otachu'}; state.storeKind='psa'; state.psaBand='p1'; state.query=''; render();",
+     ['おたちゅう', f'PSA10 {len(otachu_psa)}件', f'{len(otachu_p1)}件・この店の買取が高い順', otachu_p1[0]['name']]),
+    ("psa filters reset", "state.page=null; state.tab='home'; state.psaBand='all'; state.psaSort='price'; render();",
+     ['すべての価格', 'PSA10 買取ランキング']),
+]
+
 # ---- static: アイコン・テーマ色・はなちゃんピンク ----
 html_src = open(f'{BASE}/index.html', encoding='utf-8').read()
 css_src = open(f'{BASE}/styles.css', encoding='utf-8').read()
@@ -319,6 +351,23 @@ if not ok:
 print(('OK ' if ok else 'NG ') + f'static favicon.ico ({ico[4]} images)')
 
 fails = static_fails
+
+# ---- PSA10 データの整合性（出典・日付・画像）----
+bad_offers = [c['id'] for c in data['psaCards']
+              if not c.get('offers') or any((not o.get('sourceUrl')) or (not o.get('asOf')) or (not o.get('price')) for o in c['offers'])]
+missing_img = []
+for c in data['psaCards']:
+    img = c.get('image') or ''
+    if img.startswith('./'):
+        img = img[2:]
+    if img and not os.path.exists(f'{BASE}/{img}'):
+        missing_img.append(c['id'])
+for label, bad in [('psa offers sourceUrl/asOf/price', bad_offers), ('psa image files', missing_img)]:
+    ok = not bad
+    if not ok:
+        fails += 1
+    print(('OK ' if ok else 'NG ') + f'data {label}' + ('' if ok else f' {bad[:5]}'))
+
 for name, js, expects in scenarios:
     ctx.eval(js)
     html = ctx.eval("document.getElementById('view').innerHTML + document.getElementById('appHeader').innerHTML + document.getElementById('tabbar').innerHTML + document.getElementById('ctaSlot').innerHTML")
