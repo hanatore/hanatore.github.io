@@ -154,7 +154,7 @@ scenarios = [
     ("aichi search m6", "state.detail=null; state.page=null; state.tab='search'; state.mode='card'; state.setFilter='M6 ストームエメラルダ'; state.band='all'; state.query=''; render();", ['メガレックウザex', f'{len(m6_cards)}件']),
     ("aichi search m5", "state.setFilter='M5 アビスアイ'; render();", ['メガダークライex', f'{len(m5_cards)}件']),
     ("aichi rayquaza detail", "state.setFilter='all'; state.detail={kind:'card',id:'m6-rayquaza-mur'}; state.detailCond='sealed'; state.detailArea='all'; render();", ['メガレックウザex', '竜星名古屋', '¥60,000', f"店舗差 最大¥{comma(rayquaza_sp['diff'])}"]),
-    ("aichi lugia detail", "state.detail={kind:'card',id:'m6a-lugia'}; render();", ['ルギア', '晴れる屋2', '¥16,000', f"店舗差 最大¥{comma(lugia_sp['diff'])}"]),
+    ("aichi lugia detail", "state.detail={kind:'card',id:'m6a-lugia'}; render();", ['ルギア', '晴れる屋2', f"¥{comma(best_buy(lugia))}", f"店舗差 最大¥{comma(lugia_sp['diff'])}"]),
     ("aichi girafull store", "state.detail=null; state.page={type:'store',id:'girafull'}; state.storeKind='card'; state.band='all'; state.query=''; render();", ['GIRAFULL', f'シングル {len(girafile_cards)}件', 'メガルカリオZex']),
     ("aichi arashi store", "state.page={type:'store',id:'arashi'}; state.storeKind='card'; render();", ['竜星の嵐 名古屋店', 'シングル', '¥40,000']),
     # ---- v2 onepiece gap ----

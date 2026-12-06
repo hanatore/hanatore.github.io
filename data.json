@@ -2,10 +2,23 @@
  "meta": {
   "app": "ハナトレ！名古屋",
   "version": "0.8.8",
-  "updatedAt": "2026-12-05T14:50:00+09:00",
-  "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-05に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+  "updatedAt": "2026-12-06T10:52:00+09:00",
+  "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
   "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
   "sources": [
+   "シンソク 公式 郵送買取価格一覧 ポケカ（2026-12-06 10:36時点・状態S。151 38,100→39,000、アビスアイ5,800→5,900、楽園ドラゴーナ14,500→14,000、ほか据え置き／https://shinsoku-tcg.com/yuso-kaitori）",
+   "シンソク 公式 郵送買取価格一覧 ワンピース（2026-12-06 10:36時点・状態S。EB-03 10,100→10,600の一方、EB-05 7,500→7,000、OP-17 7,300→7,100、EB-01 18,200→17,600／OP-18 6,600・OP-16 7,100・EB-04 11,400・EB-02 20,100・OP-05 38,100・OP-01 28,700・PRB-01 18,100・PRB-02 8,600・HEROINES PRECIOUS 12,500は据え置き／https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
+   "ラントゥ（Runto）公式HP 買取カート価格（2026-12-06 10:44取得・バリエーション別。151はシュリンク有が43,000→38,000で在庫復活、シュリ無38,000→30,000／30thはシュリ有16,500→17,000、インフェルノXシュリ有14,000→13,500、ハドウシーカー6,700→6,600/6,300→6,200、ストームエメラルダのシュリ無6,200→6,000／https://runto666.com/product-category/card/）",
+   "森森買取 本日の買取価格（2026年12月06日 更新・未開封BOXカテゴリ。超電ブレイカー25,000→24,000、ほか据え置き。楽園ドラゴーナは掲載なし／https://www.morimori-kaitori.jp/category/0112001）",
+   "トレカバンク 郵送買取商品一覧（2026-12-06 10:41取得・397件／ハドウシーカー7,000→6,100（残り317点）・PRB-01 18,500→23,000・OP-05 38,000→44,000・EB-01 16,500→16,000／https://store.torecabank.com/mail_buy_list）",
+   "おたちゅう。秋葉原5号店 ポケカBOX買取表（2026年12月4日更新・行更新12/5。30th CELEBRATION 11,000/10,000→14,000/12,000、超電ブレイカー21,000→20,000、ブラックボルト16,000→15,000、ホワイトフレア15,000→14,000／https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/）",
+   "晴れる屋2 公式ポケカ買取リスト 更新日時 2026/12/06 09:41・42枚（メガルカリオZex SAR 10,000→9,500、メガアブソルZex SAR 4,300→4,000、メガガブリアスZex SAR 4,500→4,200、コルニの本気SAR 2,500→2,200、カメックスAR 1,200→800、リオルAR 400→200等12枚値下げ／https://www.hareruya2.com/pages/buying-list?series_name=mega ／ products_all.json）",
+   "プレイズ（お宝創庫グループ）本部POS価格（2026-12-06 10:21 生成・状態A・全店共通／ルギア（クリスタルタイプ）142/103が16,000→10,000、ほか49枚は変動なし）",
+   "買取ルデヤ ポケカ買取表（2026年12月6日 10:40現在・59商品／全種据え置き確認・https://kaitori-rudeya.com/category/detail/114）／ワンピース（同10:40現在・https://kaitori-rudeya.com/category/detail/224）",
+   "トレカキャンプ 買取情報 X @Torecacamp_buy 12/06 10:43時点で未開封BOX表は未投稿（最新は12/05 19:54のADV期ポケモンex強化買取と17:05のリオル買取強化）",
+   "KoDuckYa 大須店 X @KoDuckYa 12/06 00:42〜00:52はPSA10買取表（12/06付・全119種類）のみで、BOX減額なし表は10:43時点で未投稿（12/05 12:27のBOX表を据え置き）",
+   "カードラボ名古屋大須店 X @osu_clabo 12/06 10:43時点で当日の投稿なし（最新は12/05 20:35のWS販売情報／買取表未投稿）",
+   "トレカマスター大須 X @TCG_Master_Osu 12/06 10:03は遊戯王12/6限定WANTEDとワンピのフラシ・エクバ買取のみで、ポケカM7買取表の新規投稿なし（12/05 10:04版を維持）／三洋堂トレカ館大須 X @sanyodoTCG_osu 12/06 10:04〜10:05はワンピ・デュエマの買取保証ポストのみ／GIRAFULL名古屋大須 X @GIRAFULL_nagoya 12/06 10:05はホロカ・デュエマ予約案内のみ／竜星の嵐名古屋 X @card_arashi_n 12/06のポケカ投稿なし",
    "トレカマスター大須万松寺通店 X @TCG_Master_Osu 12/05 10:04「12/05 更新版 超高額買取WANTED」M7ハドウシーカー（画像2枚を原寸DL→絵柄・型番・価格を目視照合：メガルカリオZex MUR 42,000・SAR 9,500・SR 1,600／メガガブリアスZex SAR 4,300・SR 500／メガアブソルZex SAR 4,000・SR 700／コルニの本気SAR 2,500・SR 700／マキシの熱血SAR 1,800／テレパス超エネルギーSR 800／リオルAR 300／カメックスAR 900／キュウコンAR 350／メガルカリオZex RR 500／https://x.com/TCG_Master_Osu/status/2129019030875103644）",
    "シンソク 公式 郵送買取価格一覧 ポケカ（2026-12-05 10:33取得・状態S。ハドウシーカー6,800→6,700、30th17,000→17,100、ストームエメラルダ6,500→6,600、MEGAドリームex10,000→10,200、テラスタルフェス14,800→14,600、熱風16,000→16,100／https://shinsoku-tcg.com/yuso-kaitori）",
    "シンソク 公式 郵送買取価格一覧 ワンピース（2026-12-05 10:33取得・状態S。OP-18 5,000→6,600、EB-05 6,500→7,500、OP-17 7,100→7,300、OP-16 6,800→7,100、EB-03 8,600→10,100、PRB-01 17,900→18,100／https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
@@ -1372,30 +1385,30 @@
      "type": "buy",
      "price": 5500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／099/073"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／099/073"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 5500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／099/073"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／099/073"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 5500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／099/073"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／099/073"
     }
    ]
   },
@@ -1437,30 +1450,30 @@
      "type": "buy",
      "price": 4000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／350/190"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／350/190"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 4000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／350/190"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／350/190"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 4000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／350/190"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／350/190"
     }
    ]
   },
@@ -1502,30 +1515,30 @@
      "type": "buy",
      "price": 3000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／206/165"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／206/165"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 3000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／206/165"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／206/165"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 3000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／206/165"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／206/165"
     }
    ]
   },
@@ -1567,30 +1580,30 @@
      "type": "buy",
      "price": 6000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/184"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 6000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/184"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 6000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/184"
     }
    ]
   },
@@ -1632,30 +1645,30 @@
      "type": "buy",
      "price": 2000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／216/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／216/184"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 2000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／216/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／216/184"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 2000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／216/184"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／216/184"
     }
    ]
   },
@@ -1680,30 +1693,30 @@
      "type": "buy",
      "price": 4500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／097/071"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／097/071"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 4500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／097/071"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／097/071"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 4500,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／097/071"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／097/071"
     }
    ]
   },
@@ -1728,39 +1741,39 @@
      "type": "buy",
      "price": 700,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／238/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／238/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 700,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／238/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／238/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 700,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／238/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／238/193"
     },
     {
      "storeId": "hareruya2",
      "type": "buy",
      "price": 1100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／238/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／238/193"
     },
     {
      "storeId": "torecamp",
@@ -1794,30 +1807,30 @@
      "type": "buy",
      "price": 10000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／130/101"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／130/101"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 10000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／130/101"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／130/101"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 10000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／130/101"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／130/101"
     }
    ]
   },
@@ -1842,39 +1855,39 @@
      "type": "buy",
      "price": 70000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／116/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／116/080"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 70000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／116/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／116/080"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 70000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／116/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／116/080"
     },
     {
      "storeId": "hareruya2",
      "type": "buy",
      "price": 70000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／116/080"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／116/080"
     },
     {
      "storeId": "arashi",
@@ -1915,28 +1928,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 250000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／766/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／766/742"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 250000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／766/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／766/742"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 250000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／766/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／766/742"
     },
     {
      "storeId": "arashi",
@@ -1977,37 +1990,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 55000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／764/742"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／764/742"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 70000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／764/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／764/742"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 70000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／764/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／764/742"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 70000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／764/742"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／764/742"
     },
     {
      "storeId": "arashi",
@@ -2058,39 +2071,39 @@
      "type": "buy",
      "price": 60000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/080"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 60000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/080"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 60000,
      "cond": "A",
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/080"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/080"
     },
     {
      "storeId": "hareruya2",
      "type": "buy",
      "price": 58000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／110/080"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／110/080"
     },
     {
      "storeId": "torecamp",
@@ -2132,10 +2145,10 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 38000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／114/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／114/078"
     },
     {
      "storeId": "girafull",
@@ -2150,28 +2163,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 30000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 30000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 30000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/078"
     },
     {
      "storeId": "amtaf",
@@ -2248,11 +2261,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 10000,
-     "asOf": "2026-12-05",
+     "price": 9500,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／110/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／110/078"
     },
     {
      "storeId": "girafull",
@@ -2267,28 +2280,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/078"
     },
     {
      "storeId": "amtaf",
@@ -2356,11 +2369,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 4300,
-     "asOf": "2026-12-05",
+     "price": 4000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／108/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／108/078"
     },
     {
      "storeId": "girafull",
@@ -2375,28 +2388,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/078"
     },
     {
      "storeId": "amtaf",
@@ -2455,11 +2468,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 4500,
-     "asOf": "2026-12-05",
+     "price": 4200,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／111/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／111/078"
     },
     {
      "storeId": "girafull",
@@ -2474,28 +2487,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／111/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／111/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／111/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／111/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 3000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／111/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／111/078"
     },
     {
      "storeId": "arashi",
@@ -2545,11 +2558,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 2500,
-     "asOf": "2026-12-05",
+     "price": 2200,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／112/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／112/078"
     },
     {
      "storeId": "girafull",
@@ -2564,28 +2577,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/078"
     },
     {
      "storeId": "toremasu",
@@ -2626,11 +2639,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 1800,
-     "asOf": "2026-12-05",
+     "price": 1500,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／113/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／113/078"
     },
     {
      "storeId": "girafull",
@@ -2645,28 +2658,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/078"
     },
     {
      "storeId": "toremasu",
@@ -2707,11 +2720,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 900,
-     "asOf": "2026-12-05",
+     "price": 800,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／109/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／109/078"
     },
     {
      "storeId": "girafull",
@@ -2726,28 +2739,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／109/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／109/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／109/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／109/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／109/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／109/078"
     },
     {
      "storeId": "toremasu",
@@ -2789,10 +2802,10 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 1800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／096/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／096/078"
     },
     {
      "storeId": "girafull",
@@ -2807,28 +2820,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／096/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／096/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／096/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／096/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／096/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／096/078"
     },
     {
      "storeId": "amtaf",
@@ -2887,11 +2900,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 800,
-     "asOf": "2026-12-05",
+     "price": 700,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／105/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／105/078"
     },
     {
      "storeId": "girafull",
@@ -2906,28 +2919,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／105/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／105/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／105/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／105/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／105/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／105/078"
     },
     {
      "storeId": "arashi",
@@ -2978,10 +2991,10 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 750,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／101/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／101/078"
     },
     {
      "storeId": "girafull",
@@ -2996,28 +3009,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／101/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／101/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／101/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／101/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／101/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／101/078"
     },
     {
      "storeId": "toremasu",
@@ -3058,11 +3071,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 700,
-     "asOf": "2026-12-05",
+     "price": 600,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／093/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／093/078"
     },
     {
      "storeId": "girafull",
@@ -3077,28 +3090,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／093/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／093/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／093/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／093/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／093/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／093/078"
     },
     {
      "storeId": "arashi",
@@ -3149,10 +3162,10 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／098/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／098/078"
     },
     {
      "storeId": "girafull",
@@ -3167,28 +3180,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／098/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／098/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／098/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／098/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／098/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／098/078"
     },
     {
      "storeId": "arashi",
@@ -3238,11 +3251,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 1200,
-     "asOf": "2026-12-05",
+     "price": 800,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／081/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／081/078"
     },
     {
      "storeId": "girafull",
@@ -3257,28 +3270,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／081/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／081/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／081/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／081/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／081/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／081/078"
     },
     {
      "storeId": "amtaf",
@@ -3328,11 +3341,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 500,
-     "asOf": "2026-12-05",
+     "price": 450,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／080/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／080/078"
     },
     {
      "storeId": "girafull",
@@ -3347,28 +3360,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／080/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／080/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／080/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／080/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／080/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／080/078"
     },
     {
      "storeId": "amtaf",
@@ -3418,11 +3431,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 400,
-     "asOf": "2026-12-05",
+     "price": 200,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／085/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／085/078"
     },
     {
      "storeId": "girafull",
@@ -3437,28 +3450,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 150,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／085/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／085/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 150,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／085/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／085/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 150,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／085/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／085/078"
     },
     {
      "storeId": "amtaf",
@@ -3508,11 +3521,11 @@
     {
      "storeId": "hareruya2",
      "type": "buy",
-     "price": 50,
-     "asOf": "2026-12-05",
+     "price": 30,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／090/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／090/078"
     },
     {
      "storeId": "girafull",
@@ -3527,28 +3540,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／090/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／090/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／090/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／090/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／090/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／090/078"
     },
     {
      "storeId": "amtaf",
@@ -3590,10 +3603,10 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／057/078"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／057/078"
     },
     {
      "storeId": "girafull",
@@ -3608,28 +3621,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／057/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／057/078"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／057/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／057/078"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／057/078"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／057/078"
     },
     {
      "storeId": "arashi",
@@ -3671,37 +3684,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 36000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／113/076"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／113/076"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 40000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/076"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 40000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/076"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 40000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/076"
     },
     {
      "storeId": "arashi",
@@ -3734,37 +3747,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 17000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／110/076"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／110/076"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/076"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/076"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／110/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／110/076"
     },
     {
      "storeId": "torecamp",
@@ -3797,37 +3810,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 2800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／108/076"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／108/076"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 1500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/076"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 1500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/076"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 1500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／108/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／108/076"
     },
     {
      "storeId": "torecamp",
@@ -3860,37 +3873,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 950,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／112/076"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／112/076"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/076"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/076"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/076"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/076"
     },
     {
      "storeId": "torecamp",
@@ -3923,37 +3936,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／118/081"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／118/081"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／118/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／118/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／118/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／118/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／118/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／118/081"
     },
     {
      "storeId": "arashi",
@@ -3986,37 +3999,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 9000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／114/081"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／114/081"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／114/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／114/081"
     },
     {
      "storeId": "torecamp",
@@ -4049,37 +4062,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 2400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／117/081"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／117/081"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／117/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／117/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／117/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／117/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／117/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／117/081"
     }
    ]
   },
@@ -4103,37 +4116,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 2500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／115/081"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／115/081"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／115/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／115/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／115/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／115/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 1200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／115/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／115/081"
     },
     {
      "storeId": "torecamp",
@@ -4166,37 +4179,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 1300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／112/081"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／112/081"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 1000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／112/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／112/081"
     },
     {
      "storeId": "torecamp",
@@ -4229,28 +4242,28 @@
      "storeId": "playze_osu",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/081"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/081"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／113/081"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／113/081"
     },
     {
      "storeId": "torecamp",
@@ -4283,37 +4296,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／240/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／240/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／240/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／240/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／240/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／240/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／240/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／240/193"
     },
     {
      "storeId": "torecamp",
@@ -4346,37 +4359,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／234/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／234/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／234/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／234/193"
     },
     {
      "storeId": "torecamp",
@@ -4409,37 +4422,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／250/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／250/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／250/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／250/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／250/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／250/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／250/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／250/193"
     }
    ]
   },
@@ -4463,37 +4476,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／246/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／246/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／246/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／246/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／246/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／246/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／246/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／246/193"
     },
     {
      "storeId": "torecamp",
@@ -4526,37 +4539,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 7400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／237/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／237/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／237/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／237/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／237/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／237/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／237/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／237/193"
     },
     {
      "storeId": "torecamp",
@@ -4589,37 +4602,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 4200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／242/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／242/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 3500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／242/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／242/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 3500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／242/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／242/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 3500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／242/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／242/193"
     },
     {
      "storeId": "torecamp",
@@ -4652,37 +4665,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 2200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／236/193"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／236/193"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／236/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／236/193"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／236/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／236/193"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 2000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／236/193"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／236/193"
     },
     {
      "storeId": "torecamp",
@@ -4715,37 +4728,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 27000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／092/063"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／092/063"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "arashi",
@@ -4778,37 +4791,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／091/063"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／091/063"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 8000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／091/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／091/063"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 8000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／091/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／091/063"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 8000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／091/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／091/063"
     }
    ]
   },
@@ -4832,37 +4845,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／092/063"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／092/063"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／092/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／092/063"
     },
     {
      "storeId": "arashi",
@@ -4895,37 +4908,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／087/063"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／087/063"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
      "price": 5000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／087/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／087/063"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
      "price": 5000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／087/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／087/063"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
      "price": 5000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-05 10:21生成）／087/063"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／087/063"
     },
     {
      "storeId": "torecamp",
@@ -4958,37 +4971,37 @@
      "storeId": "hareruya2",
      "type": "buy",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.hareruya2.com/pages/buying-list?series_name=mega",
-     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/05 09:41更新）／142/103"
+     "note": "晴れる屋2 公式ポケカ買取リスト（2026/12/06 09:41更新）／142/103"
     },
     {
      "storeId": "playze_osu",
      "type": "buy",
-     "price": 16000,
-     "asOf": "2026-12-03",
+     "price": 10000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-03 10:22生成）／142/103"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／142/103"
     },
     {
      "storeId": "playze_horita",
      "type": "buy",
-     "price": 16000,
-     "asOf": "2026-12-03",
+     "price": 10000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-03 10:22生成）／142/103"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／142/103"
     },
     {
      "storeId": "playze_meieki",
      "type": "buy",
-     "price": 16000,
-     "asOf": "2026-12-03",
+     "price": 10000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.otakarasouko.com/traca_kaitori/",
-     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-03 10:22生成）／142/103"
+     "note": "お宝創庫グループ本部POS価格（状態A・全店共通・2026-12-06 10:21生成）／142/103"
     },
     {
      "storeId": "torecamp",
@@ -5072,31 +5085,31 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 6700,
-     "asOf": "2026-12-05",
+     "price": 6600,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6300,
-     "asOf": "2026-12-05",
+     "price": 6200,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧 ポケカ（状態S・減額なし／13:35取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -5122,11 +5135,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 7000,
-     "asOf": "2026-12-05",
+     "price": 6100,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "トレカバンク郵送買取リスト（2026-12-05 10:34取得・残り1595点）"
+     "note": "トレカバンク郵送買取リスト（2026-12-06 10:41取得・397件）／未開封BOX（シュリンク付き）残り317点"
     },
     {
      "storeId": "otachu",
@@ -5163,10 +5176,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -5339,21 +5352,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 16500,
-     "asOf": "2026-12-05",
+     "price": 17000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -5370,10 +5383,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 17100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -5399,21 +5412,21 @@
      "storeId": "otachu",
      "type": "buy",
      "cond": "sealed",
-     "price": 11000,
-     "asOf": "2026-12-01",
+     "price": 14000,
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "otachu",
      "type": "buy",
      "cond": "opened",
-     "price": 10000,
-     "asOf": "2026-12-01",
+     "price": 12000,
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "nextgen",
@@ -5430,10 +5443,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -5617,20 +5630,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -5647,10 +5660,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -5696,11 +5709,11 @@
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
-     "price": 6500,
-     "asOf": "2026-12-05",
+     "price": 6000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -5833,21 +5846,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 14000,
-     "asOf": "2026-12-05",
+     "price": 13500,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -5864,10 +5877,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 13000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -5914,10 +5927,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -6041,20 +6054,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -6071,10 +6084,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -6111,10 +6124,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -6277,21 +6290,21 @@
      "storeId": "runto",
      "type": "buy",
      "cond": "sealed",
-     "price": 43000,
-     "asOf": "2026-12-05",
+     "price": 38000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）（シュリ有43,000は在庫切れ・受付停止）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）（シュリ有38,000は在庫復活）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 38000,
-     "asOf": "2026-12-05",
+     "price": 30000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -6307,11 +6320,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 38100,
-     "asOf": "2026-12-05",
+     "price": 39000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "otachu",
@@ -6338,10 +6351,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 37500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -6495,20 +6508,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 23000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -6544,31 +6557,31 @@
      "storeId": "otachu",
      "type": "buy",
      "cond": "sealed",
-     "price": 21000,
-     "asOf": "2026-12-01",
+     "price": 20000,
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "otachu",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
-     "price": 25000,
-     "asOf": "2026-12-05",
+     "price": 24000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -6732,20 +6745,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -6761,11 +6774,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 14500,
-     "asOf": "2026-12-03",
+     "price": 14000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/03 昼改定 郵送買取価格一覧（状態S・減額なし／13:30取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -6959,20 +6972,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -6989,10 +7002,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -7008,31 +7021,31 @@
      "storeId": "otachu",
      "type": "buy",
      "cond": "sealed",
-     "price": 16000,
-     "asOf": "2026-12-01",
+     "price": 15000,
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "otachu",
      "type": "buy",
      "cond": "opened",
      "price": 10000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）（通常BOX。デラックスBOXは21,000）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）（通常BOX。デラックスBOXは21,000）"
     },
     {
      "storeId": "rudeya",
@@ -7176,20 +7189,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -7206,10 +7219,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -7235,31 +7248,31 @@
      "storeId": "otachu",
      "type": "buy",
      "cond": "sealed",
-     "price": 15000,
-     "asOf": "2026-12-01",
+     "price": 14000,
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "otachu",
      "type": "buy",
      "cond": "opened",
      "price": 8000,
-     "asOf": "2026-12-01",
+     "asOf": "2026-12-05",
      "source": "actual",
      "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+     "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
     },
     {
      "storeId": "morimori",
      "type": "buy",
      "cond": "sealed",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）（通常BOX。デラックスBOXは19,000）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）（通常BOX。デラックスBOXは19,000）"
     },
     {
      "storeId": "rudeya",
@@ -7403,20 +7416,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 14000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -7433,10 +7446,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 19000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -7473,10 +7486,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -7610,20 +7623,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -7640,10 +7653,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -7680,10 +7693,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 16600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -7867,20 +7880,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 6300,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）（シュリ無6,300は在庫切れ）"
     },
     {
      "storeId": "koduckya",
@@ -7897,10 +7910,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -7947,10 +7960,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -8114,20 +8127,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 6200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -8144,10 +8157,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -8194,10 +8207,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -8361,20 +8374,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 6200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -8390,11 +8403,11 @@
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 5800,
-     "asOf": "2026-12-05",
+     "price": 5900,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -8441,10 +8454,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -8598,20 +8611,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
-     "price": 6200,
-     "asOf": "2026-12-05",
+     "price": 6000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）（シュリ無6,200は在庫復活）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -8628,10 +8641,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -8678,10 +8691,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -8845,20 +8858,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 5700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -8875,10 +8888,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 5800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -8925,10 +8938,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -9082,20 +9095,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 10000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "runto",
      "type": "buy",
      "cond": "opened",
      "price": 9000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・シュリンク有/無）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・シュリンク有/無）"
     },
     {
      "storeId": "koduckya",
@@ -9112,10 +9125,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 10200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-     "note": "シンソク 12/05 郵送買取価格一覧（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -9162,10 +9175,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/0112001",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／未開封BOXカテゴリ）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／未開封BOXカテゴリ）"
     },
     {
      "storeId": "rudeya",
@@ -9299,20 +9312,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 6500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 6600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -9349,10 +9362,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 4800,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -9416,20 +9429,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 11000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 10100,
-     "asOf": "2026-12-05",
+     "price": 10600,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -9486,10 +9499,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -9571,20 +9584,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 7500,
-     "asOf": "2026-12-05",
+     "price": 7000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -9668,10 +9681,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 12500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "hiyoko",
@@ -9725,20 +9738,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7200,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 7300,
-     "asOf": "2026-12-05",
+     "price": 7100,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -9841,20 +9854,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 7000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 7100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -9977,20 +9990,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 11400,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10037,10 +10050,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 12000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -10104,20 +10117,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 20100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10174,10 +10187,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 20000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -10241,20 +10254,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 15000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
-     "price": 18200,
-     "asOf": "2026-12-05",
+     "price": 17600,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10280,11 +10293,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 16500,
-     "asOf": "2026-12-02",
+     "price": 16000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "トレカバンク郵送買取リスト（2026-12-02 10:36取得）"
+     "note": "トレカバンク郵送買取リスト（2026-12-06 10:41取得・397件）／未開封BOX（テープ付き）残り10点"
     },
     {
      "storeId": "otachu",
@@ -10301,10 +10314,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -10368,20 +10381,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 35000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 38100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10417,11 +10430,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 38000,
-     "asOf": "2026-12-02",
+     "price": 44000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "トレカバンク郵送買取リスト（2026-12-02 10:36取得）"
+     "note": "トレカバンク郵送買取リスト（2026-12-06 10:41取得・397件）／未開封BOX（テープ付き）残り10点"
     },
     {
      "storeId": "otachu",
@@ -10438,10 +10451,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 38000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -10505,20 +10518,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 25000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 28700,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "expo",
@@ -10585,10 +10598,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 30000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -10652,20 +10665,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 18000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 18100,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10701,11 +10714,11 @@
      "storeId": "torecabank",
      "type": "buy",
      "cond": "sealed",
-     "price": 18500,
-     "asOf": "2026-12-05",
+     "price": 23000,
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://store.torecabank.com/mail_buy_list",
-     "note": "トレカバンク郵送買取リスト（2026-12-05 10:34取得・残り10点）"
+     "note": "トレカバンク郵送買取リスト（2026-12-06 10:41取得・397件）／未開封BOX（テープ付き）残り10点"
     },
     {
      "storeId": "otachu",
@@ -10789,20 +10802,20 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8000,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://runto666.com/product-category/card/",
-     "note": "Runto公式HP 買取カート価格（2026-12-05 10:35取得・ワンピBOX）"
+     "note": "Runto公式HP 買取カート価格（2026-12-06 10:44取得・ワンピBOX）"
     },
     {
      "storeId": "shinsoku",
      "type": "buy",
      "cond": "sealed",
      "price": 8600,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-     "note": "シンソク 12/05 郵送買取価格一覧 ワンピ（状態S・減額なし／10:33取得）"
+     "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
     },
     {
      "storeId": "samurai",
@@ -10869,10 +10882,10 @@
      "type": "buy",
      "cond": "sealed",
      "price": 8500,
-     "asOf": "2026-12-05",
+     "asOf": "2026-12-06",
      "source": "actual",
      "sourceUrl": "https://www.morimori-kaitori.jp/category/2403",
-     "note": "森森買取 本日の買取価格（2026-12-05 更新／ワンピースBOX）"
+     "note": "森森買取 本日の買取価格（2026-12-06 更新／ワンピースBOX）"
     },
     {
      "storeId": "rudeya",
@@ -13316,6 +13329,38 @@
   }
  ],
  "notices": [
+  {
+   "date": "2026-12-06",
+   "shop": "朝の10:30組",
+   "game": "pokeca",
+   "storeId": "",
+   "title": "12/06朝：151がシンソク39,000・ラントゥ38,000（シュリ有復活）／30thはラントゥ17,000へ、トレカバンクはハドウシーカー6,100",
+   "body": "12/06朝の各店更新を反映しました。151（ポケモンカード151）はシンソクが38,100→39,000で最高値を更新、ラントゥはシュリンク有が43,000→38,000で在庫復活（シュリ無は38,000→30,000へ大幅値下げ）しました。30th CELEBRATIONはラントゥがシュリ有16,500→17,000へ上げ、シンソク17,100・森森16,600・ルデヤ12,800は据え置きです。ハドウシーカーはラントゥ6,700→6,600（シュリ無6,200）、トレカバンクが7,000→6,100（残り317点）へ下げ、シンソク6,600・森森6,300・ルデヤ6,000は据え置き。森森は超電ブレイカー25,000→24,000、メガブレイブ6,500→6,000。おたちゅうは12/5行の取りこぼしを反映し、30thを11,000/10,000→14,000/12,000、超電ブレイカー21,000→20,000、ブラックボルト16,000→15,000、ホワイトフレア15,000→14,000としました。"
+  },
+  {
+   "date": "2026-12-06",
+   "shop": "朝の10:30組（ワンピース）",
+   "game": "onepiece",
+   "storeId": "",
+   "title": "12/06朝ワンピ：シンソクはEB-03 10,600へ上げ、EB-05 7,000・OP-17 7,100・EB-01 17,600へ下げ",
+   "body": "シンソクのワンピ郵送買取はEB-03が10,100→10,600へ上がった一方、EB-05 7,500→7,000、OP-17 7,300→7,100、EB-01 18,200→17,600へ下がりました（OP-18 6,600・OP-16 7,100・EB-04 11,400・EB-02 20,100・OP-05 38,100・OP-01 28,700・PRB-01 18,100・PRB-02 8,600・HEROINES PRECIOUS 12,500は据え置き）。トレカバンクはPRB-01が18,500→23,000、OP-05が38,000→44,000へ大幅に上がり、郵送勢で最高値になりました。ラントゥと森森のワンピBOX、ルデヤは全種据え置きです。"
+  },
+  {
+   "date": "2026-12-06",
+   "shop": "晴れる屋2・プレイズ（シングル）",
+   "game": "pokeca",
+   "storeId": "hareruya2",
+   "title": "12/06 晴れる屋2：M7のSAR・ARが値下げ（メガルカリオZex SAR 9,500、カメックスAR 800）／プレイズはルギア16,000→10,000",
+   "body": "晴れる屋2の公式買取リスト（12/06 09:41更新）でシングル42枚を照合し12枚の値下げを反映しました。メガルカリオZex SAR（110/078）10,000→9,500、メガアブソルZex SAR 4,300→4,000、メガガブリアスZex SAR 4,500→4,200、コルニの本気SAR 2,500→2,200、マキシの熱血SAR 1,800→1,500、シンボラーex SAR 900→800、テレパス超エネルギーSR 800→700、メガアブソルZex SR 700→600、カメックスAR 1,200→800、キュウコンAR 500→450、リオルAR 400→200、レジギガスAR 50→30です（メガルカリオZex MUR 38,000は据え置き）。プレイズ（お宝創庫POS 12/06 10:21生成）は50枚を照合し、ルギア（クリスタルタイプ）142/103だけが16,000→10,000へ下がりました（POS表記は「ルギア(142/103)」）。"
+  },
+  {
+   "date": "2026-12-06",
+   "shop": "BOX表 未投稿の店",
+   "game": "pokeca",
+   "storeId": "",
+   "title": "12/06朝：コダック屋・カードラボ・トレカキャンプは当日BOX表が未投稿のため据え置き",
+   "body": "コダック屋大須は12/06 00:42〜00:52にPSA10買取表（12/6付・全119種類）を出したのみで、BOX減額なし表はまだ出ていません（12/05 12:27の表を据え置き）。カードラボ名古屋大須は最新が12/05 20:35のWS販売情報で当日の投稿なし、トレカキャンプは最新が12/05 19:54のADV期ポケモンex強化買取で未開封BOX表は未投稿です。トレカマスター大須は12/06 10:03に遊戯王限定WANTEDとワンピのフラシ・エクバ買取を出したのみでポケカM7表は12/05版のまま。いずれも表が出た時点で次の枠（13:25・14:35）に反映します。なおコダック屋は年末年始休業を12/29〜1/1と告知しています。"
+  },
   {
    "date": "2026-12-05",
    "shop": "14:35枠（買取サムライ・買取番長・GIRAFULL）",
