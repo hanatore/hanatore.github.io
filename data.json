@@ -2,7 +2,7 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-06T22:20:00+09:00",
+    "updatedAt": "2026-12-07T09:15:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
@@ -1139,8 +1139,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-11-30",
-      "note": "海峡通信株式会社の買取店（社用X @kensei0224）。公式サイトでポケカBOXの買取価格を毎日更新（2026-11-30更新）。トレカは店頭買取のみ。",
+      "lastChecked": "2026-12-06",
+      "note": "海峡通信株式会社の買取店（社用X @kensei0224）。公式サイトのポケカ買取表が毎日更新され、2026-12-06付の価格を確認（ポケモン トレーディングカード 全33商品・2ページ）。最新弾はハドウシーカー6,500／30th CELEBRATION 15,000／MEGAドリームex 9,500／楽園ドラゴーナ15,000／ブラックボルト20,000／151 40,500。アビスアイ・ニンジャスピナー・ムニキスゼロ・メガブレイブ・メガシンフォニアは掲載がなくなりサイト内検索でも該当なし（買取表から削除）。30th関連はプレミアムデッキセット エーフィ・ブラッキー9,000・FUTURISTIC BOX 37,000も掲載。ワンピースの買取カテゴリはサイトになし。トレカは店頭買取のみ。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -6090,11 +6090,11 @@
           "storeId": "kaikyo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6000,
-          "asOf": "2026-11-30",
+          "price": 6500,
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -6398,10 +6398,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 15000,
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -7068,16 +7068,6 @@
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         },
         {
-          "storeId": "kaikyo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -7375,16 +7365,6 @@
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         },
         {
-          "storeId": "kaikyo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -7650,16 +7630,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/raion_card/status/2126899389147090995",
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
-        },
-        {
-          "storeId": "kaikyo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -7993,10 +7963,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 9500,
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -8543,16 +8513,6 @@
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         },
         {
-          "storeId": "kaikyo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7000,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -8840,16 +8800,6 @@
           "note": "らいおんBOX買取価格表（11/8更新）シュリンク有／無"
         },
         {
-          "storeId": "kaikyo",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-11-30",
-          "source": "actual",
-          "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
-        },
-        {
           "storeId": "runto",
           "type": "buy",
           "cond": "sealed",
@@ -9120,11 +9070,11 @@
           "storeId": "kaikyo",
           "type": "buy",
           "cond": "sealed",
-          "price": 23000,
-          "asOf": "2026-11-30",
+          "price": 20000,
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -10813,10 +10763,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 15000,
-          "asOf": "2026-11-30",
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -11099,11 +11049,11 @@
           "storeId": "kaikyo",
           "type": "buy",
           "cond": "sealed",
-          "price": 43300,
-          "asOf": "2026-11-30",
+          "price": 40500,
+          "asOf": "2026-12-06",
           "source": "actual",
           "sourceUrl": "https://www.mobile-ichiban.com/Prod/3/04",
-          "note": "公式サイト買取価格表（2026-11-30更新・シュリンク付き未開封）"
+          "note": "モバイル一番（海峡通信）公式サイト ポケモン トレーディングカード買取表（更新日:2026年12月06日・新品/シュリンク付き未開封）"
         },
         {
           "storeId": "runto",
@@ -17924,6 +17874,14 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1207-0915-kaikyo",
+      "storeId": "kaikyo",
+      "store": "海峡通信（モバイル一番）",
+      "date": "12/07 09:15",
+      "title": "海峡通信 12/06更新を検知：ハドウシーカー6,500へ・ブラックボルトと151は値下げ、5BOXは掲載終了",
+      "body": "公式サイト（更新日:2026年12月06日）のポケカ買取表を全2ページ・33商品ぶん確認して反映しました。ハドウシーカー 6,000→6,500円、ブラックボルト 23,000→20,000円、151 43,300→40,500円に更新。30th CELEBRATION 15,000・MEGAドリームex 9,500・楽園ドラゴーナ 15,000は据え置きです。アビスアイ・ニンジャスピナー・ムニキスゼロ・メガブレイブ・メガシンフォニアは掲載がなくなり、サイト内検索でも「該当なし」のため買取表から外しました。"
+    },
     {
       "id": "notice-1206-2220-shinsoku",
       "storeId": "shinsoku",

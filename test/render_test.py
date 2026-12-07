@@ -108,11 +108,13 @@ koduckya_price = max([o['price'] for o in lucario['offers'] if o['storeId'] == '
 op18 = next(b for b in data['boxes'] if b['id'] == 'op18')
 op18_sp = buy_spread(op18, 'sealed')
 bancho_op18 = max(o['price'] for o in op18['offers'] if o['storeId'] == 'bancho' and o['type'] == 'buy')
+f151 = next(b for b in data['boxes'] if b['id'] == 'f151')
+f151_best = best_buy(f151, 'sealed')
 op05 = next(b for b in data['boxes'] if b['id'] == 'op05')
 op05_shinsoku = max(o['price'] for o in op05['offers'] if o['storeId'] == 'shinsoku' and o['type'] == 'buy')
 
 scenarios = [
-    ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['今日のBOX買取（発売順）','サヤ取り候補','お得な販売価格','店舗からのお知らせ','¥43,300']),
+    ("home/pokeca", "state.detail=null; state.tab='home'; state.game='pokeca'; state.query=''; render();", ['今日のBOX買取（発売順）','サヤ取り候補','お得な販売価格','店舗からのお知らせ',f'¥{comma(f151_best)}']),
     ("search/card", "state.tab='search'; state.mode='card'; state.query=''; render();", ['キハダ','メルカリ','最高買取']),
     ("search/box", "state.mode='box'; render();", ['ハドウシーカー','30th CELEBRATION','BOXの発売新しい順']),
     ("search/arb", "state.mode='arb'; render();", ['+¥1,020','仕入れ→買取']),
