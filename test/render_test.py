@@ -361,7 +361,7 @@ scenarios += [
     ("scope national best label", "state.scope='all'; state.page=null; state.detail={kind:'box',id:'terastal'}; state.detailCond='sealed'; state.detailArea='all'; render();",
      ['テラスタルフェスex', '全国 最高買取']),
     ("shinsoku 16:20 update", "state.scope='all'; state.detail={kind:'box',id:'munikis'}; state.detailArea='郵送'; state.detailCond='sealed'; render();",
-     ['シンソク', '¥6,400']),
+     ['シンソク', '¥6,500']),
 ]
 
 # 「📍 愛知」では全国の店・急上昇TOP10を出さない（ネガティブ確認）

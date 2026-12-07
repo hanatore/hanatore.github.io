@@ -2,10 +2,12 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-07T14:48:00+09:00",
+    "updatedAt": "2026-12-07T14:50:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-07に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "シンソク 公式 郵送買取価格一覧 2026-12-07 14:43 JST（ポケカBOX 192件をtype=BOX&page=1〜5で全件、ワンピBOX 25件を全件取得。埋め込みJSONの状態S価格とブラウザ表示を照合。アビスアイ6,100・ニンジャスピナー6,000・ムニキスゼロ6,500・メガブレイブ6,400・メガシンフォニア6,000・ロケット団18,500・熱風16,000／https://shinsoku-tcg.com/yuso-kaitori）",
+      "おたちゅう。秋葉原5号店 買取表 2026-12-07 14:43 JST（ポケカBOX 142行・Last Updated 12/06／ワンピBOX 26行・Last Updated 12/05・行12/02。12/06保存HTMLと行単位で照合し、ポケカは価格変動なし、ワンピはEB-05 6,000・EB-03 8,500・OP-16 6,500／https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/ ・https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/）",
       "買取番長 X @KaitoriBancho 12/07 14:04〜14:09の各買取表（画像を原寸DL→絵柄・価格を目視照合：ハドウシーカー6,300／シュリ無5,500→6,000、30th 17,000→17,200／16,000、アビスアイ6,300→6,500／5,500、メガドリームex9,000→9,500／8,500、インフェルノX12,800→13,000／9,000、メガブレイブ6,300→6,500（シュリ無×）、メガシンフォニア6,100→6,300（シュリ無×）、ホワイトフレア19,500→19,000／14,500、ストームエメラルダ6,600／5,800・ニンジャスピナー6,300／5,500・ムニキスゼロ6,500／6,200・ブラックボルト20,000／15,000・熱風16,000／12,000・ロケット団19,000／14,500・テラスタル14,000／11,500・超電ブレイカー24,000／16,000・楽園ドラゴーナ14,500／10,000は据え置き／https://x.com/KaitoriBancho/status/2129805513324171563 ・https://x.com/KaitoriBancho/status/2129805598095269918）。ワンピBOX表はOP-18 7,100（カートン85,200）・OP-17 7,600・EB-05 7,600・OP-16 7,500・EB-01 18,000・EB-02 20,000・EB-03 10,500・EB-04 12,500・PRB-01 17,500→17,600・PRB-02 9,000・OP-01 30,000・OP-05 35,000（https://x.com/KaitoriBancho/status/2129805154396602844 ・https://x.com/KaitoriBancho/status/2129804936431145192）。30th関連はFUTURISTIC BOX 42,000・エーフィ&ブラッキー10,000・9種セット10,500（https://x.com/KaitoriBancho/status/2129805233853444165）、ユニアリ表とスペシャルBOX・バラパック表は未収録カテゴリのため見送り（https://x.com/KaitoriBancho/status/2129804876482035739 ・https://x.com/KaitoriBancho/status/2129804261508964484）",
       "AMTAF名古屋大須 X @AMTAF_SHOP_2 12/07 固定ポスト「月曜・火曜は定休日／次回営業日は12/9(水)15:00〜19:30（システムメンテナンス）」（https://x.com/AMTAF_SHOP_2/status/2129583374914498788）と12/06「PSA保証緊急募集 4,500円買取」（https://x.com/AMTAF_SHOP_2/status/2129409409382326608）。@AMTAF_SHOP（大阪・日本橋店）12/07 14:12の「12/7 買取表更新」はシングル買取表（カビゴンex 270,000・カイオーガex 130,000・ルギア 120,000ほか）のため名古屋大須店には未反映（https://x.com/AMTAF_SHOP/status/2129806334522798454）",
       "シンソク 公式 郵送買取価格一覧 2026-12-07 12:33 JST（ポケカBOX 192件・ワンピBOX 25件をtype=BOXで全件取得し、埋め込みJSONの状態S価格とブラウザ表示を1件ずつ照合／ハドウシーカー6,700・アビスアイ6,000・MEGAドリームex10,500・超電ブレイカー23,600・OP18 6,000・OP17/OP16 7,000・EB-04 11,000・PRB-01 18,000・EB-01 17,800・OP-01 28,600。減額なし・状態S。HEROINES PRECIOUS BOXは種別その他で12,500／https://shinsoku-tcg.com/yuso-kaitori ・https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
@@ -252,6 +254,24 @@
       "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "id": "notice-1207-1450-shinsoku",
+        "date": "12/07 14:50",
+        "shop": "シンソク（郵送）",
+        "storeId": "shinsoku",
+        "game": "",
+        "title": "シンソク 12/07午後：アビスアイ6,100・メガブレイブ6,400へ、ロケット団は18,500に",
+        "body": "ポケカBOX192種・ワンピBOX25種を全件再取得し、7件の値動きを反映しました。値上げ＝アビスアイ 6,000→6,100円、ニンジャスピナー 5,800→6,000円、ムニキスゼロ 6,400→6,500円、メガブレイブ 6,000→6,400円、メガシンフォニア 5,800→6,000円。値下げ＝ロケット団の栄光 19,000→18,500円、熱風のアリーナ 16,100→16,000円。ハドウシーカー6,700・30th 17,500・ストームエメラルダ6,800・MEGAドリームex 10,500・151 39,000・超電ブレイカー23,600・OP-18 6,000・OP-05 38,100・EB-02 20,100・HEROINES PRECIOUS 12,500は据え置きです。全種「減額なし」で、表示は状態Sの価格。10万円以上で送料無料・到着日振込・承認時価格保証。"
+      },
+      {
+        "id": "notice-1207-1450-otachu",
+        "date": "12/07 14:50",
+        "shop": "おたちゅう。秋葉原5号店",
+        "storeId": "otachu",
+        "game": "",
+        "title": "おたちゅう：ポケカBOXは全142行据え置き、ワンピEB-05が6,000円に",
+        "body": "ポケカBOX買取表の全142行を再取得し、BOX価格は12/05表から変更なしでした。ページが12/06更新で表組みだけ変わったため自動監視が「ブラックボルト15,000→19,000」と誤検知しましたが、通常のブラックボルトは15,000円のままで、19,000円は別商品の「デラックス ブラックボルト」です（ホワイトフレア14,000／デラックス16,000も同様）。ワンピBOX表（12/05更新・行12/02）は値下げ＝EB-05 Heroines Edition vol.2 8,000→6,000円、EB-03 Heroines Edition 9,000→8,500円、OP-16 決戦の刻 7,000→6,500円。OP-18 6,000・OP-05 35,000・EB-02 22,000・PRB-01 16,000・OP-01 27,000は据え置きです。"
+      },
       {
         "id": "notice-1207-1448-bancho-pk",
         "date": "12/07 14:48",
@@ -1423,8 +1443,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-05",
-      "note": "宅配買取（秋葉原5号店）。公式サイトのポケカBOX表は「2026年12月1日 買取情報」のまま（12/02更新なし、12/01の実データで収録済み）。",
+      "lastChecked": "2026-12-07",
+      "note": "宅配買取（秋葉原5号店）。ポケカBOX表は12/06更新で全142行（シュリンク有無別）、12/07 14:43に全行再取得して価格変動なしを確認。ワンピBOX表は12/05更新（行12/02）でEB-05 6,000・EB-03 8,500・OP-16 6,500へ。",
       "sourceType": "actual",
       "methods": [
         "郵送買取",
@@ -6189,7 +6209,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -6226,20 +6246,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -6506,27 +6526,27 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "sealed",
           "price": 14000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 12000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -6853,7 +6873,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -6870,20 +6890,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -7166,11 +7186,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6000,
+          "price": 6100,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7187,20 +7207,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。秋葉原5号店 ポケカBOX買取表（行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -7473,11 +7493,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 5800,
+          "price": 6000,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7494,20 +7514,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -7740,11 +7760,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6400,
+          "price": 6500,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7761,20 +7781,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -8081,7 +8101,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8098,20 +8118,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 9000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 6000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -8358,7 +8378,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8375,20 +8395,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 12000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 8500,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。秋葉原5号店 ポケカBOX買取表（行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -8621,11 +8641,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6000,
+          "price": 6400,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8642,20 +8662,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -8908,11 +8928,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 5800,
+          "price": 6000,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8929,20 +8949,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 4000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "nextgen",
@@ -9189,7 +9209,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9206,20 +9226,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 15000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 10000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -9456,7 +9476,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9483,20 +9503,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 14000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 8000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -9729,11 +9749,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 19000,
+          "price": 18500,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9750,20 +9770,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 16000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 9000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -9986,11 +10006,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 16100,
+          "price": 16000,
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10007,20 +10027,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 13000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 7500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -10287,7 +10307,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10304,20 +10324,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 12000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 9000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -10584,7 +10604,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10601,20 +10621,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 20000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 12000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026年12月4日更新・行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -10881,7 +10901,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10898,20 +10918,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 11000,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 5500,
-          "asOf": "2026-12-01",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。ポケカBOX買取表（2026-12-01付・行更新12/01／12/02表は未投稿）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "rudeya",
@@ -11168,27 +11188,27 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ポケカBOX（状態S・減額なし／BOX192種全件再取得・実ページ照合）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "sealed",
           "price": 30000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。秋葉原5号店 ポケカBOX買取表（行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "otachu",
           "type": "buy",
           "cond": "opened",
           "price": 25000,
-          "asOf": "2026-12-05",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-          "note": "おたちゅう。秋葉原5号店 ポケカBOX買取表（行更新12/5）"
+          "note": "おたちゅう。ポケカBOX買取表（12/06更新・全142行／12/07 14:43再取得・価格変動なし）"
         },
         {
           "storeId": "morimori",
@@ -11405,7 +11425,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11432,10 +11452,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -11560,7 +11580,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11586,11 +11606,11 @@
           "storeId": "otachu",
           "type": "buy",
           "cond": "sealed",
-          "price": 8000,
-          "asOf": "2026-11-29",
+          "price": 6000,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "rudeya",
@@ -11667,7 +11687,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピその他（未開封BOX・状態S／実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピその他（未開封BOX・状態S／実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -11734,7 +11754,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11761,10 +11781,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/21"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "rudeya",
@@ -11870,7 +11890,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11906,11 +11926,11 @@
           "storeId": "otachu",
           "type": "buy",
           "cond": "sealed",
-          "price": 7000,
-          "asOf": "2026-11-29",
+          "price": 6500,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -12026,7 +12046,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12053,10 +12073,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 11000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -12183,7 +12203,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12219,11 +12239,11 @@
           "storeId": "otachu",
           "type": "buy",
           "cond": "sealed",
-          "price": 9000,
-          "asOf": "2026-11-29",
+          "price": 8500,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -12340,7 +12360,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12377,10 +12397,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 8000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "nextgen",
@@ -12507,7 +12527,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12544,10 +12564,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 22000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -12664,7 +12684,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12701,10 +12721,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 16000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "nextgen",
@@ -12821,7 +12841,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12858,10 +12878,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 13000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -12978,7 +12998,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -13015,10 +13035,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 35000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -13135,7 +13155,7 @@
           "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
+          "note": "シンソク 12/07 14:43 郵送買取価格一覧 ワンピBOX（状態S・減額なし／BOX25種全件再取得・実ページ照合）"
         },
         {
           "storeId": "expo",
@@ -13182,10 +13202,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 27000,
-          "asOf": "2026-11-29",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://otachu-akiba.com/1gocard/buying_price/onepiecscardgame-box/",
-          "note": "行更新 11/26"
+          "note": "おたちゅう。ワンピBOX買取表（12/05更新・行12/02／12/07 14:43再取得）"
         },
         {
           "storeId": "morimori",
@@ -17950,6 +17970,24 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1207-1450-shinsoku",
+      "date": "12/07 14:50",
+      "shop": "シンソク（郵送）",
+      "storeId": "shinsoku",
+      "game": "",
+      "title": "シンソク 12/07午後：アビスアイ6,100・メガブレイブ6,400へ、ロケット団は18,500に",
+      "body": "ポケカBOX192種・ワンピBOX25種を全件再取得し、7件の値動きを反映しました。値上げ＝アビスアイ 6,000→6,100円、ニンジャスピナー 5,800→6,000円、ムニキスゼロ 6,400→6,500円、メガブレイブ 6,000→6,400円、メガシンフォニア 5,800→6,000円。値下げ＝ロケット団の栄光 19,000→18,500円、熱風のアリーナ 16,100→16,000円。ハドウシーカー6,700・30th 17,500・ストームエメラルダ6,800・MEGAドリームex 10,500・151 39,000・超電ブレイカー23,600・OP-18 6,000・OP-05 38,100・EB-02 20,100・HEROINES PRECIOUS 12,500は据え置きです。全種「減額なし」で、表示は状態Sの価格。10万円以上で送料無料・到着日振込・承認時価格保証。"
+    },
+    {
+      "id": "notice-1207-1450-otachu",
+      "date": "12/07 14:50",
+      "shop": "おたちゅう。秋葉原5号店",
+      "storeId": "otachu",
+      "game": "",
+      "title": "おたちゅう：ポケカBOXは全142行据え置き、ワンピEB-05が6,000円に",
+      "body": "ポケカBOX買取表の全142行を再取得し、BOX価格は12/05表から変更なしでした。ページが12/06更新で表組みだけ変わったため自動監視が「ブラックボルト15,000→19,000」と誤検知しましたが、通常のブラックボルトは15,000円のままで、19,000円は別商品の「デラックス ブラックボルト」です（ホワイトフレア14,000／デラックス16,000も同様）。ワンピBOX表（12/05更新・行12/02）は値下げ＝EB-05 Heroines Edition vol.2 8,000→6,000円、EB-03 Heroines Edition 9,000→8,500円、OP-16 決戦の刻 7,000→6,500円。OP-18 6,000・OP-05 35,000・EB-02 22,000・PRB-01 16,000・OP-01 27,000は据え置きです。"
+    },
     {
       "id": "notice-1207-1448-bancho-pk",
       "date": "12/07 14:48",
