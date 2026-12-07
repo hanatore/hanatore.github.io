@@ -351,7 +351,7 @@ scenarios += [
     ("scope aichi box count", "state.tab='search'; state.mode='box'; state.band='all'; state.scope='aichi'; state.query=''; render();",
      [f'{aichi_box_n}件・BOXの発売新しい順']),
     ("new store bluerocket", "state.tab='home'; state.scope='all'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
-     ['Blue Rocket（ブルロケ）秋葉原昭和通り店', '30th CELEBRATION', '¥17,500', 'ストームエメラルダ', '¥6,700']),
+     ['Blue Rocket（ブルロケ）秋葉原昭和通り店', '30th CELEBRATION', '¥17,700', 'ストームエメラルダ', '¥6,800']),
     ("new store bluerocket open", "state.game='onepiece'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
      ['EGGHEAD CRISIS', '¥12,200', 'メモリアルコレクション', '¥18,500']),
     ("new store homura akiba psa", "state.game='pokeca'; state.scope='all'; state.page={type:'store',id:'homura_akiba'}; state.storeKind='psa'; state.psaBand='all'; state.query=''; render();",

@@ -2,10 +2,11 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-07T09:15:00+09:00",
-    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-06に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
+    "updatedAt": "2026-12-07T10:50:00+09:00",
+    "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-07に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "Blue Rocket（ブルロケ）秋葉原昭和通り店 公式サイト買取価格（2026-12-07 10:45取得・商品一覧9ページ全162商品をdata-product-name / data-product-price で全件照合。30th 17,700/16,000・ストームエメラルダ6,800/6,000・アビスアイ6,000/5,800・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500／https://bluerocket-tcg.com/products）",
       "トレカ海賊団 大須本店 X @toreka_pirates 2026-12-06「PSA10強化買取表」画像4枚（原寸DL→絵柄と価格を目視照合・3枚／https://x.com/toreka_pirates/status/2129447857388457995）",
       "バズーカ豊田 X @bazuka_toyota 2026-12-06「ポケカレトロ保証」（旧裏1,800／VS・e 4,000／ADV・PCG 1,200／LEGEND 1,200／DP・Pt 1,200／Lv.X 2,000／https://x.com/bazuka_toyota/status/2129482428834345195）",
       "NJY 名古屋大須店 X @NJY_Nagoya 2026-12-06更新「ポケカPSA10買取表」30枚（カード名と価格を照合して17枚／https://x.com/NJY_Nagoya/status/2129170596781261221）・AR/CHR保証4,000円（https://x.com/NJY_Nagoya/status/2129416757605769221）",
@@ -242,7 +243,6 @@
       "買取ひよこ X @kaitorihiyoko 12/06 15:47 本日の買取強化品（30th CELEBRATION シュリンク有17,700／無16,300・1パック300円・10パック〜／https://x.com/kaitorihiyoko/status/2129467799705940134）",
       "ポケモンカード公式 商品情報 拡張パックの販売日（ハドウシーカー2026-11-27・30th CELEBRATION 2026-09-16・ストームエメラルダ2026-07-31・アビスアイ2026-05-22・ニンジャスピナー2026-03-13・ムニキスゼロ2026-01-23・MEGAドリームex2025-11-28・インフェルノX2025-09-26・メガブレイブ/メガシンフォニア2025-08-01・ブラックボルト/ホワイトフレア2025-06-06・ロケット団の栄光2025-04-18・熱風のアリーナ2025-03-14・テラスタルフェスex2024-12-06・超電ブレイカー2024-10-18・楽園ドラゴーナ2024-09-13・ポケモンカード151 2023-06-16／https://www.pokemon-card.com/products/index.html?productType=expansion）",
       "ONE PIECEカードゲーム公式 PRODUCTS 発売日（OP-18 2026-11-21・EB-05/HEROINES PRECIOUS BOX 2026-10-31・OP-17 2026-08-22・OP-16 2026-05-30・EB-04 2026-01-31・EB-03 2025-10-25・PRB-02 2025-07-26・EB-02 2025-01-25・PRB-01 2024-07-27・EB-01 2024-01-27・OP-05 2023-08-26・OP-01 2022-07-22／https://www.onepiece-cardgame.com/products/）",
-      "Blue Rocket（ブルロケ）秋葉原昭和通り店 公式サイト買取価格（12/06時点・30th 17,500/16,000・ストームエメラルダ6,700/6,000・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500／https://bluerocket-tcg.com/products）",
       "買取ホムラ ポケカBOX買取表 2026年12月6日 12:15更新（63種・シュリンク有無別・全店共通／https://kaitori-homura.com/column/2026/10/21/pokemon-box-buyback-price-list/）／ワンピBOX表 同日12:15更新／PSA10表 11/21 14:19更新",
       "トレカラウンジ別館買取センター 公式X @torecalounge4 2026-12-06 BOX買取表（シュリンク有/無・30th 17,600/15,400・151 40,000/30,000・テラスタルフェスex 15,500/13,500／https://x.com/torecalounge4）",
       "TCG DELTA 秋葉原店 公式X @tcgdelta 2026-12-06 BOX買取表（ハドウシーカー6,500・30th 16,600・超電ブレイカー24,000・楽園ドラゴーナ14,000／https://x.com/tcgdelta）",
@@ -1572,8 +1572,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-06",
-      "note": "公式サイトの商品ページに買取価格（税込）を掲載。シュリンク有無別で、30th CELEBRATION 17,500/16,000・ストームエメラルダ6,700/6,000・ムニキスゼロ6,500/6,300・アビスアイ（シュリ無し）5,700・EB-04 12,200・EB-01 18,500（12/06時点）。店頭は予約承認当日の持込で価格保証、郵送は当日発送で価格保証。",
+      "lastChecked": "2026-12-07",
+      "note": "公式サイトの商品ページに買取価格（税込）を掲載。シュリンク有無別で、2026-12-07時点で30th CELEBRATION 17,700/16,000・ストームエメラルダ6,800/6,000・アビスアイ6,000/5,800・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500。店頭は予約承認当日の持込で価格保証、郵送は当日発送で価格保証。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -6607,21 +6607,21 @@
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "sealed",
-          "price": 17500,
-          "asOf": "2026-12-06",
+          "price": 17700,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://bluerocket-tcg.com/products/1274",
-          "note": "ブルロケ秋葉原 公式商品ページ（12/06・シュリンク有）"
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         },
         {
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "opened",
           "price": 16000,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://bluerocket-tcg.com/products/1275",
-          "note": "ブルロケ秋葉原 公式商品ページ（12/06・シュリンク無し）"
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク無し）"
         },
         {
           "storeId": "homura_akiba",
@@ -6924,21 +6924,21 @@
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "sealed",
-          "price": 6700,
-          "asOf": "2026-12-06",
+          "price": 6800,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク有）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/1209",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         },
         {
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "opened",
           "price": 6000,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無し）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/1276",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク無し）"
         },
         {
           "storeId": "homura_akiba",
@@ -7241,11 +7241,11 @@
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "opened",
-          "price": 5700,
-          "asOf": "2026-12-06",
+          "price": 5800,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無しのみ）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/125",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク無し）"
         },
         {
           "storeId": "homura_akiba",
@@ -7296,6 +7296,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bluerocket",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://bluerocket-tcg.com/products/87",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         }
       ]
     },
@@ -7816,20 +7826,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6500,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク有）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/83",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         },
         {
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "opened",
           "price": 6300,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・シュリンク無し）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/123",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク無し）"
         },
         {
           "storeId": "homura_akiba",
@@ -12028,10 +12038,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 12200,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 公式買取ページ（12/06・OP-14/15と同列の買取表）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/236",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         },
         {
           "storeId": "homura_akiba",
@@ -12833,10 +12843,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 18500,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://bluerocket-tcg.com/products",
-          "note": "ブルロケ秋葉原 強化買取（12/06・シュリンク有）"
+          "sourceUrl": "https://bluerocket-tcg.com/products/227",
+          "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
         },
         {
           "storeId": "homura_akiba",
@@ -17874,6 +17884,14 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1207-1050-bluerocket",
+      "storeId": "bluerocket",
+      "store": "Blue Rocket（ブルロケ）秋葉原",
+      "date": "12/07 10:50",
+      "title": "ブルロケ 12/07価格：30th 17,700・ストームエメラルダ6,800へ、アビスアイのシュリ有6,000が新登場",
+      "body": "公式商品一覧（全9ページ・162商品）をdata-product-name / data-product-priceで全件照合しました。30th CELEBRATION シュリンク有 17,500→17,700円、ストームエメラルダ シュリンク有 6,700→6,800円、アビスアイ シュリンク無し 5,700→5,800円に更新。アビスアイのシュリンク有 6,000円が新たに掲載されたので追加しました。30thシュリンク無し16,000・ストームエメラルダ無し6,000・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500は据え置きです。店頭買取は13:00〜19:00受付、郵送は当日発送で価格保証。"
+    },
     {
       "id": "notice-1207-0915-kaikyo",
       "storeId": "kaikyo",
