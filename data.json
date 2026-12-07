@@ -2,10 +2,11 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-07T11:12:00+09:00",
+    "updatedAt": "2026-12-07T12:33:09+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-07に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "シンソク 公式 郵送買取価格一覧 2026-12-07 12:33 JST（ポケカBOX 192件・ワンピBOX 25件をtype=BOXで全件取得し、埋め込みJSONの状態S価格とブラウザ表示を1件ずつ照合／ハドウシーカー6,700・アビスアイ6,000・MEGAドリームex10,500・超電ブレイカー23,600・OP18 6,000・OP17/OP16 7,000・EB-04 11,000・PRB-01 18,000・EB-01 17,800・OP-01 28,600。減額なし・状態S。HEROINES PRECIOUS BOXは種別その他で12,500／https://shinsoku-tcg.com/yuso-kaitori ・https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
       "Blue Rocket（ブルロケ）秋葉原昭和通り店 公式サイト買取価格（2026-12-07 11:10再取得・商品一覧9ページをdata-product-name / data-product-price で全件照合。30th 17,700/16,000・ストームエメラルダ6,800/6,000・アビスアイ6,000/5,800・ムニキスゼロ6,500/6,300・EB-04 12,500・EB-01 18,500／https://bluerocket-tcg.com/products）",
       "トレカ海賊団 大須本店 X @toreka_pirates 2026-12-06「PSA10強化買取表」画像4枚（原寸DL→絵柄と価格を目視照合・3枚／https://x.com/toreka_pirates/status/2129447857388457995）",
       "バズーカ豊田 X @bazuka_toyota 2026-12-06「ポケカレトロ保証」（旧裏1,800／VS・e 4,000／ADV・PCG 1,200／LEGEND 1,200／DP・Pt 1,200／Lv.X 2,000／https://x.com/bazuka_toyota/status/2129482428834345195）",
@@ -1212,8 +1213,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-02",
-      "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30・12/01のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。12/01のポケカBOX表は登録18種のうち11種が前日より値下げ（151 38,000／30th 14,800／ハドウシーカー6,000）。公式サイトの郵送買取価格一覧と同価格。ワンピBOXの12/01 X表は未投稿のため公式サイトの価格一覧を出典にしている。 12/02 12:31のBOX表でハドウシーカー6,600（10:52時点6,200から+400）・30th 16,200（+600）・熱風16,500（-100）に更新。他は据え置き。ワンピ未開封BOXの12/02投稿は未確認（PSA10は12/02 12:4xにポケカ・ワンピのピックアップ投稿あり）。",
+      "lastChecked": "2026-12-07",
+      "note": "名古屋に店舗なし。全国から郵送買取（10万円以上で送料無料・到着日振込・承認時価格保証）、店頭は関東12店。X @shinsoku_price がポケカ/ワンピ/遊戯王/WS/DBの未開封BOX買取表を毎日投稿。11/30・12/01のBOX表は画像掲載分すべて「無制限×減額なし」（シュリンク破れ・箱潰れも同額、過度な潰れ・シュリンクカット・日焼けは返却/減額）。PSA10は@shinsoku_priceの11/30「減額なしPSA買取情報」でサポート・高額ピカチュウの表を公開（郵送でも減額なし、ケース割れ・インクド・日焼けは返却、旧ラベルは対象外）。PSA専用アカウント@shinsoku_psaの投稿は11/30時点でX上404（非公開/削除）のため、同内容を公式買取表アカウントで確認。12/01のポケカBOX表は登録18種のうち11種が前日より値下げ（151 38,000／30th 14,800／ハドウシーカー6,000）。公式サイトの郵送買取価格一覧と同価格。ワンピBOXの12/01 X表は未投稿のため公式サイトの価格一覧を出典にしている。 12/02 12:31のBOX表でハドウシーカー6,600（10:52時点6,200から+400）・30th 16,200（+600）・熱風16,500（-100）に更新。他は据え置き。ワンピ未開封BOXの12/02投稿は未確認（PSA10は12/02 12:4xにポケカ・ワンピのピックアップ投稿あり）。 12/07 12:33にポケカBOX40種・ワンピBOX25種の全価格を再取得（type=BOXで全件・状態S）。ハドウシーカー6,700、超電ブレイカー23,600など11件が変動、ほか据え置き。",
       "sourceType": "actual",
       "methods": [
         "郵送買取",
@@ -6120,11 +6121,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6500,
-          "asOf": "12/06 22:20",
+          "price": 6700,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -6438,10 +6439,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 17500,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "otachu",
@@ -6785,10 +6786,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6800,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7101,11 +7102,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 5900,
-          "asOf": "12/06 22:20",
+          "price": 6000,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7409,10 +7410,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5800,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -7676,10 +7677,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6400,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8012,11 +8013,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 10300,
-          "asOf": "12/06 22:20",
+          "price": 10500,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 16:20検知分→16:30再確認 郵送買取価格一覧（状態S・減額なし／公式 https://shinsoku-tcg.com/yuso-kaitori）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8290,10 +8291,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 13000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8557,10 +8558,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -8844,10 +8845,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 5800,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9121,10 +9122,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 20000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9388,10 +9389,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 18500,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9665,10 +9666,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 19000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -9922,10 +9923,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 16100,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10219,10 +10220,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 14600,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10515,11 +10516,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 25500,
-          "asOf": "2026-12-03",
+          "price": 23600,
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/03 昼改定 郵送買取価格一覧（状態S・減額なし／13:30取得）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -10813,10 +10814,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 14000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -11100,10 +11101,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 39000,
-          "asOf": "12/06 22:20",
+          "asOf": "2026-12-07",
           "source": "actual",
           "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
-          "note": "シンソク 12/06 郵送買取価格一覧 ポケカ（状態S・減額なし／10:36時点）"
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ポケカBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "otachu",
@@ -11336,11 +11337,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 6600,
-          "asOf": "2026-12-06",
+          "price": 6000,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11492,10 +11493,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 7000,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11599,10 +11600,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 12500,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピその他（未開封BOX・状態S／実ページ照合）"
         },
         {
           "storeId": "hiyoko",
@@ -11665,11 +11666,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 7100,
-          "asOf": "2026-12-06",
+          "price": 7000,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11801,11 +11802,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 7100,
-          "asOf": "2026-12-06",
+          "price": 7000,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -11957,11 +11958,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 11400,
-          "asOf": "2026-12-06",
+          "price": 11000,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12115,10 +12116,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 10600,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12272,10 +12273,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 8600,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12439,10 +12440,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 20100,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12595,11 +12596,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 18100,
-          "asOf": "2026-12-06",
+          "price": 18000,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12752,11 +12753,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 17600,
-          "asOf": "2026-12-06",
+          "price": 17800,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -12910,10 +12911,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 38100,
-          "asOf": "2026-12-06",
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "samurai",
@@ -13066,11 +13067,11 @@
           "storeId": "shinsoku",
           "type": "buy",
           "cond": "sealed",
-          "price": 28700,
-          "asOf": "2026-12-06",
+          "price": 28600,
+          "asOf": "2026-12-07",
           "source": "actual",
-          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori/onepiece",
-          "note": "シンソク 12/06 郵送買取価格一覧 ワンピ（状態S・減額なし／10:36時点）"
+          "sourceUrl": "https://shinsoku-tcg.com/yuso-kaitori",
+          "note": "シンソク 12/07 12:33 郵送買取価格一覧 ワンピBOX（状態S・減額なし／全BOX再取得・実ページ照合）"
         },
         {
           "storeId": "expo",
@@ -17884,6 +17885,14 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1207-1233-shinsoku",
+      "storeId": "shinsoku",
+      "store": "シンソク（郵送）",
+      "date": "12/07 12:33",
+      "title": "シンソク 12/07昼の価格：ハドウシーカー6,700・超電ブレイカー23,600へ、OP-18は6,000に",
+      "body": "ポケカBOX40種・ワンピBOX25種の全価格を公式サイトで取り直し、11件の値動きを反映しました。値上げ＝ハドウシーカー 6,500円→6,700円、アビスアイ 5,900円→6,000円、メガドリームex 10,300円→10,500円、メモリアルコレクション【EB-01】 17,600円→17,800円。値下げ＝超電ブレイカー 25,500円→23,600円、神の支配【OP-18】 6,600円→6,000円、世界最強の戦士【OP-17】 7,100円→7,000円、決戦の刻【OP-16】 7,100円→7,000円、EGGHEAD CRISIS【EB-04】 11,400円→11,000円、THE BEST【PRB-01】 18,100円→18,000円、ロマンスドーン【OP-01】 28,700円→28,600円。30th 17,500・ストームエメラルダ6,800・151 39,000・ニンジャスピナー5,800・インフェルノX 13,000・ブラックボルト20,000・ホワイトフレア18,500・OP-05 38,100・EB-02 20,100は据え置きです。シンソクは全種「減額なし」で、表示は状態S（シュリンク付き美品）の価格。10万円以上で送料無料・到着日振込・承認時価格保証。"
+    },
     {
       "id": "notice-1207-1110-bluerocket",
       "storeId": "bluerocket",
