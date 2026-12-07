@@ -2,10 +2,12 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-07T12:33:09+09:00",
+    "updatedAt": "2026-12-07T14:48:00+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-07に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "買取番長 X @KaitoriBancho 12/07 14:04〜14:09の各買取表（画像を原寸DL→絵柄・価格を目視照合：ハドウシーカー6,300／シュリ無5,500→6,000、30th 17,000→17,200／16,000、アビスアイ6,300→6,500／5,500、メガドリームex9,000→9,500／8,500、インフェルノX12,800→13,000／9,000、メガブレイブ6,300→6,500（シュリ無×）、メガシンフォニア6,100→6,300（シュリ無×）、ホワイトフレア19,500→19,000／14,500、ストームエメラルダ6,600／5,800・ニンジャスピナー6,300／5,500・ムニキスゼロ6,500／6,200・ブラックボルト20,000／15,000・熱風16,000／12,000・ロケット団19,000／14,500・テラスタル14,000／11,500・超電ブレイカー24,000／16,000・楽園ドラゴーナ14,500／10,000は据え置き／https://x.com/KaitoriBancho/status/2129805513324171563 ・https://x.com/KaitoriBancho/status/2129805598095269918）。ワンピBOX表はOP-18 7,100（カートン85,200）・OP-17 7,600・EB-05 7,600・OP-16 7,500・EB-01 18,000・EB-02 20,000・EB-03 10,500・EB-04 12,500・PRB-01 17,500→17,600・PRB-02 9,000・OP-01 30,000・OP-05 35,000（https://x.com/KaitoriBancho/status/2129805154396602844 ・https://x.com/KaitoriBancho/status/2129804936431145192）。30th関連はFUTURISTIC BOX 42,000・エーフィ&ブラッキー10,000・9種セット10,500（https://x.com/KaitoriBancho/status/2129805233853444165）、ユニアリ表とスペシャルBOX・バラパック表は未収録カテゴリのため見送り（https://x.com/KaitoriBancho/status/2129804876482035739 ・https://x.com/KaitoriBancho/status/2129804261508964484）",
+      "AMTAF名古屋大須 X @AMTAF_SHOP_2 12/07 固定ポスト「月曜・火曜は定休日／次回営業日は12/9(水)15:00〜19:30（システムメンテナンス）」（https://x.com/AMTAF_SHOP_2/status/2129583374914498788）と12/06「PSA保証緊急募集 4,500円買取」（https://x.com/AMTAF_SHOP_2/status/2129409409382326608）。@AMTAF_SHOP（大阪・日本橋店）12/07 14:12の「12/7 買取表更新」はシングル買取表（カビゴンex 270,000・カイオーガex 130,000・ルギア 120,000ほか）のため名古屋大須店には未反映（https://x.com/AMTAF_SHOP/status/2129806334522798454）",
       "シンソク 公式 郵送買取価格一覧 2026-12-07 12:33 JST（ポケカBOX 192件・ワンピBOX 25件をtype=BOXで全件取得し、埋め込みJSONの状態S価格とブラウザ表示を1件ずつ照合／ハドウシーカー6,700・アビスアイ6,000・MEGAドリームex10,500・超電ブレイカー23,600・OP18 6,000・OP17/OP16 7,000・EB-04 11,000・PRB-01 18,000・EB-01 17,800・OP-01 28,600。減額なし・状態S。HEROINES PRECIOUS BOXは種別その他で12,500／https://shinsoku-tcg.com/yuso-kaitori ・https://shinsoku-tcg.com/yuso-kaitori/onepiece）",
       "Blue Rocket（ブルロケ）秋葉原昭和通り店 公式サイト買取価格（2026-12-07 11:10再取得・商品一覧9ページをdata-product-name / data-product-price で全件照合。30th 17,700/16,000・ストームエメラルダ6,800/6,000・アビスアイ6,000/5,800・ムニキスゼロ6,500/6,300・EB-04 12,500・EB-01 18,500／https://bluerocket-tcg.com/products）",
       "トレカ海賊団 大須本店 X @toreka_pirates 2026-12-06「PSA10強化買取表」画像4枚（原寸DL→絵柄と価格を目視照合・3枚／https://x.com/toreka_pirates/status/2129447857388457995）",
@@ -26,7 +28,6 @@
       "トレカクラブ 郵送買取 PSA10ポケモンカード買取価格表（2026-12-06取得・API全502件から型番とカード名が一致する商品のみ／カード画像も同APIの image_url を1枚ずつ目視確認／https://torecaclub.com/）",
       "買取EXPO 公式サイト 買取価格一覧 最終更新 2026-12-06 14:46 JST（14:35枠で再確認・大須店13:00-19:00受付中。ハドウシーカー6,300／6,000・30th16,800／16,000・ストームエメラルダ6,800／6,000・アビスアイ6,600／6,200・ニンジャスピナー6,300／6,000・151 38,000／36,500は据え置き、メガドリームex9,700→10,000／8,800→9,000、熱風のアリーナのシュリ無15,500→15,200。OP-01 25,000・OP-05 33,000・OP-16 7,400・OP-17 7,600・OP-18 7,100・EB-01 18,500・EB-02 20,000・EB-03 10,800・EB-04 13,000・EB-05 7,400・PRB-01 17,600・PRB-02 8,600は据え置き／https://kaitori-expo.com/expo-build/cms/buyback/）",
       "買取サムライ X @kaitori_samurai 12/06 14:00「12/6本日の買取価格です」（BOX画像4枚を原寸DL→絵柄・型番・価格を目視照合：ハドウシーカー6,800→6,600／シュリ無6,200→6,000、アビスアイ6,500→6,400／6,600据え置き、151のシュリ無32,000→30,000（シュリ有35,000据え置き）／30th17,200・15,000、ストームエメラルダ6,800・5,500、ニンジャスピナー6,300・5,800、ムニキスゼロ6,300・5,800、メガドリームex10,000・8,500、インフェルノX12,800・10,000、メガブレイブ6,300・5,400、メガシンフォニア6,300・5,400、ブラックボルト19,000・16,000、ホワイトフレア18,000・15,500、ロケット団17,500、熱風16,000・12,000、テラスタルフェス14,000・13,000、超電ブレイカー22,000・15,000、楽園ドラゴーナ14,500、OP-18 6,600は据え置き／https://x.com/kaitori_samurai/status/2129440828099805338）",
-      "買取番長 X @KaitoriBancho 12/06 14:02〜14:05の各買取表（画像を原寸DL→絵柄・価格を目視照合：ハドウシーカー6,800→6,300／シュリ無6,200→5,500、ストームエメラルダ6,800→6,600、アビスアイ6,500→6,300、インフェルノX13,000→12,800、メガブレイブ6,500→6,300（シュリ無は買取なし）、メガシンフォニア6,300→6,100、超電ブレイカー25,200→24,000、30thのシュリ無15,800→16,000（シュリ有17,000据え置き）／ニンジャスピナー6,300・5,500、ムニキスゼロ6,500・6,200、メガドリームex9,000・8,500、ブラックボルト20,000・15,000、ホワイトフレア19,500・14,500、熱風16,000・12,000、ロケット団19,000・14,500、テラスタルフェス14,000・11,500、楽園ドラゴーナ14,500・10,000は据え置き／OP-18 7,000→7,100、OP-17 7,600・EB-05 7,600据え置き／https://x.com/KaitoriBancho/status/2129442062428930345 ・https://x.com/KaitoriBancho/status/2129442180020555977 ・https://x.com/KaitoriBancho/status/2129441809327940046 ・https://x.com/KaitoriBancho/status/2129441403512263136）",
       "GIRAFULL名古屋大須 X @GIRAFULL_nagoya 12/06 14:13 ポケカ高価買取（画像を原寸DL→カード絵柄「メガガブリアスZex SR」を目視照合：メガガブリアスZex SR 600→800。同日13:25の汎用デッキパーツ表のリオル[でんこうせっか]1,000・リオル[パンチ]800・ダイゴのメタグロスex500・ノコッチ150・ロケット団のラムダ200は別カード（ARリオル等）のため反映せず／https://x.com/GIRAFULL_nagoya/status/2129444197501694390）",
       "竜星の嵐 名古屋店 X @card_arashi_n 12/05 21:41「ポケカ高価買取表 12/5更新版」（未反映だったため今回反映。画像を原寸DL→カード絵柄・型番を目視照合：メガルカリオZex SAR110/078 8,000→10,000、SR096/078 1,000→1,800、RR057/078 300→600、メガアブソルZex SR093/078 1,000→500、テレパス超エネルギーSR105/078 800→700。リオル[でんこうせっか]800・リオル[パンチ]700・メガアブソルZex RR50・マシマシラ20は登録カードと別仕様のため見送り。12/06はポケカの新規投稿なし／https://x.com/card_arashi_n/status/2129194504699969619）",
       "アムタフ名古屋大須 X @AMTAF_SHOP_2 12/06は12時オープンBOX表（13:25枠で反映済み）以降、14:45時点でポケカBOX表の追加投稿なし。PSA保証4,500円・遊戯王表は未収録カテゴリのため見送り",
@@ -251,6 +252,69 @@
       "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "id": "notice-1207-1448-bancho-pk",
+        "date": "12/07 14:48",
+        "shop": "買取番長",
+        "storeId": "bancho",
+        "game": "pokeca",
+        "title": "買取番長 12/07昼の表：ハドウシーカー シュリ無6,000・メガドリームex 9,500へ",
+        "body": "14:04〜14:09の各買取表（画像3枚を原寸DL→絵柄・価格を目視照合）を反映しました。値上げ＝ハドウシーカー シュリンク無し 5,500→6,000円、30th CELEBRATION 17,000→17,200円、アビスアイ 6,300→6,500円、メガドリームex 9,000→9,500円、インフェルノX 12,800→13,000円、メガブレイブ 6,300→6,500円、メガシンフォニア 6,100→6,300円。値下げ＝ホワイトフレア 19,500→19,000円。ハドウシーカー シュリ有6,300・ストームエメラルダ6,600／5,800・ニンジャスピナー6,300／5,500・ムニキスゼロ6,500／6,200・ブラックボルト20,000／15,000・熱風16,000／12,000・ロケット団19,000／14,500・テラスタル14,000／11,500・超電ブレイカー24,000／16,000・楽園ドラゴーナ14,500／10,000は据え置き、151は掲載なし。30thは規定数集まり次第終了。営業14:30〜20:30。"
+      },
+      {
+        "id": "notice-1207-1448-bancho-op",
+        "date": "12/07 14:48",
+        "shop": "買取番長",
+        "storeId": "bancho",
+        "game": "onepiece",
+        "title": "買取番長 12/07：PRB-01 THE BESTが17,500→17,600円、OP-18は7,100円で据え置き",
+        "body": "テープ付きBOX：PRB-01 THE BEST 17,600円（+100）、OP-18 神の支配 7,100円（カートン85,200）、OP-17 世界最強の戦士 7,600（超強化買取も同額）、EB-05 7,600、OP-16 決戦の刻 7,500、EB-01 メモリアルコレクション 18,000、EB-02 Anime 25th 20,000、EB-03 Heroines Edition 10,500、EB-04 EGGHEAD CRISIS 12,500、PRB-02 9,000、OP-01 ロマンスドーン 30,000、OP-05 新時代の主役 35,000は据え置き。テープカット品・再テープ品は買取不可です。"
+      },
+      {
+        "id": "notice-1207-1448-amtaf",
+        "date": "12/07 14:48",
+        "shop": "アムタフ名古屋大須",
+        "storeId": "amtaf",
+        "game": "pokeca",
+        "title": "アムタフ名古屋大須は本日定休、次回12/9(水)15:00開店。PSA10保証は4,500円に",
+        "body": "月曜・火曜は定休日のため、本日の名古屋大須店のBOX買取表はありません（12/06 12時オープン表の価格のまま）。次回営業は12/9(水)、システムメンテナンスのため15:00〜19:30の開店です。12/06にPSA保証がPSA10 4,000→4,500円の緊急募集になっていたので保証額を更新しました（PSA9は2,000円）。なお本日14:12のアムタフ公式（@AMTAF_SHOP）の「12/7 買取表更新」は大阪・日本橋店のシングル表なので、名古屋大須店の価格としては反映していません。"
+      },
+      {
+        "id": "notice-1207-1233-shinsoku",
+        "date": "12/07 12:33",
+        "shop": "シンソク（郵送）",
+        "storeId": "shinsoku",
+        "game": "",
+        "title": "シンソク 12/07昼の価格：ハドウシーカー6,700・超電ブレイカー23,600へ、OP-18は6,000に",
+        "body": "ポケカBOX40種・ワンピBOX25種の全価格を公式サイトで取り直し、11件の値動きを反映しました。値上げ＝ハドウシーカー 6,500円→6,700円、アビスアイ 5,900円→6,000円、メガドリームex 10,300円→10,500円、メモリアルコレクション【EB-01】 17,600円→17,800円。値下げ＝超電ブレイカー 25,500円→23,600円、神の支配【OP-18】 6,600円→6,000円、世界最強の戦士【OP-17】 7,100円→7,000円、決戦の刻【OP-16】 7,100円→7,000円、EGGHEAD CRISIS【EB-04】 11,400円→11,000円、THE BEST【PRB-01】 18,100円→18,000円、ロマンスドーン【OP-01】 28,700円→28,600円。30th 17,500・ストームエメラルダ6,800・151 39,000・ニンジャスピナー5,800・インフェルノX 13,000・ブラックボルト20,000・ホワイトフレア18,500・OP-05 38,100・EB-02 20,100は据え置きです。シンソクは全種「減額なし」で、表示は状態S（シュリンク付き美品）の価格。10万円以上で送料無料・到着日振込・承認時価格保証。"
+      },
+      {
+        "id": "notice-1207-1110-bluerocket",
+        "date": "12/07 11:10",
+        "shop": "Blue Rocket（ブルロケ）秋葉原",
+        "storeId": "bluerocket",
+        "game": "",
+        "title": "ブルロケ EB-04 EGGHEAD CRISISが12,200→12,500円に値上げ",
+        "body": "公式商品一覧（全9ページ）を再取得して全件照合しました。EB-04 EGGHEAD CRISIS シュリンク有が12,200→12,500円に値上げです。30th 17,700/16,000・ストームエメラルダ6,800/6,000・アビスアイ6,000/5,800・ムニキスゼロ6,500/6,300・EB-01 18,500は据え置きでした。店頭買取は13:00〜19:00受付、郵送は当日発送で価格保証。"
+      },
+      {
+        "id": "notice-1207-1050-bluerocket",
+        "date": "12/07 10:50",
+        "shop": "Blue Rocket（ブルロケ）秋葉原",
+        "storeId": "bluerocket",
+        "game": "",
+        "title": "ブルロケ 12/07価格：30th 17,700・ストームエメラルダ6,800へ、アビスアイのシュリ有6,000が新登場",
+        "body": "公式商品一覧（全9ページ・162商品）をdata-product-name / data-product-priceで全件照合しました。30th CELEBRATION シュリンク有 17,500→17,700円、ストームエメラルダ シュリンク有 6,700→6,800円、アビスアイ シュリンク無し 5,700→5,800円に更新。アビスアイのシュリンク有 6,000円が新たに掲載されたので追加しました。30thシュリンク無し16,000・ストームエメラルダ無し6,000・ムニキスゼロ6,500/6,300・EB-04 12,200・EB-01 18,500は据え置きです。店頭買取は13:00〜19:00受付、郵送は当日発送で価格保証。"
+      },
+      {
+        "id": "notice-1207-0915-kaikyo",
+        "date": "12/07 09:15",
+        "shop": "海峡通信（モバイル一番）",
+        "storeId": "kaikyo",
+        "game": "",
+        "title": "海峡通信 12/06更新を検知：ハドウシーカー6,500へ・ブラックボルトと151は値下げ、5BOXは掲載終了",
+        "body": "公式サイト（更新日:2026年12月06日）のポケカ買取表を全2ページ・33商品ぶん確認して反映しました。ハドウシーカー 6,000→6,500円、ブラックボルト 23,000→20,000円、151 43,300→40,500円に更新。30th CELEBRATION 15,000・MEGAドリームex 9,500・楽園ドラゴーナ 15,000は据え置きです。アビスアイ・ニンジャスピナー・ムニキスゼロ・メガブレイブ・メガシンフォニアは掲載がなくなり、サイト内検索でも「該当なし」のため買取表から外しました。"
+      },
       {
         "date": "2026-12-06",
         "shop": "愛知7店",
@@ -998,8 +1062,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-06",
-      "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休。12/03 12:42にPSA10買取表も更新。カード別のPSA10価格表は公開しておらず、PSA保証買取はPSA10 4,000円／PSA9 2,000円（11/23投稿・在庫状況で変動）。",
+      "lastChecked": "2026-12-07",
+      "note": "買取専門・その場で全額現金。強化買取表をXで公開。月曜・火曜は定休（12/07は定休日）。次回営業は12/09(水)15:00〜19:30（システムメンテナンスのため15時開店）。PSA保証は12/06からPSA10 4,500円／PSA9 2,000円に増額（在庫状況・相場で変動）。BOX表は12/06 12時オープン表の価格（ハドウシーカー6,300／5,500・30th16,500／14,500ほか）のまま。なお@AMTAF_SHOPは大阪・日本橋店のアカウントで、12/07の「買取表更新」はシングル買取表のため名古屋には未反映。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -1094,8 +1158,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-03",
-      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。12/03 14:04の表はハドウシーカー6,800・30th16,000（シュリ無15,200）・超電ブレイカー25,100・ニンジャスピナー6,000・ストームエメラルダ6,300・インフェルノX13,000・メガブレイブ6,000・メガシンフォニア5,800、OP-18 6,600。PSA10（AR/CHR）¥4,000保証／PSA9 ¥2,000保証（同一カードお一人5枚まで・状態により減額）。",
+      "lastChecked": "2026-12-07",
+      "note": "持ち込みのみ・現金買取（振込希望は当日入金対応）。BOX買取価格をXで日次更新、規定数で価格変更。店舗前に駐車場2台。再シュリンク品は通報対象。営業14:30〜20:30。12/07 14:04〜14:09の表：ハドウシーカー6,300／シュリ無6,000、30th CELEBRATION 17,200／16,000、ストームエメラルダ6,600／5,800、アビスアイ6,500／5,500、ニンジャスピナー6,300／5,500、ムニキスゼロ6,500／6,200、メガドリームex9,500／8,500、インフェルノX13,000／9,000、メガブレイブ6,500（シュリ無なし）、メガシンフォニア6,300（シュリ無なし）、超電ブレイカー24,000／16,000、ブラックボルト20,000／15,000、ホワイトフレア19,000／14,500、熱風のアリーナ16,000／12,000、ロケット団の栄光19,000／14,500、テラスタルフェスex14,000／11,500、楽園ドラゴーナ14,500／10,000。151 BOXは表になし。ワンピはOP-18 7,100・OP-17 7,600・EB-05 7,600・PRB-01 17,600ほか（テープカット品不可）。30th関連はFUTURISTIC BOX 42,000・エーフィ&ブラッキー プレミアムデッキセット10,000・9種セット10,500。PSA10（AR/CHR）¥4,000保証／PSA9 ¥2,000保証（同一カードお一人5枚まで・状態により減額）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取"
@@ -6228,26 +6292,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6300,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 5500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -6316,6 +6360,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ハドウシーカー買取（シュリ無 5,500→6,000）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ハドウシーカー買取（シュリ無 5,500→6,000）"
         }
       ]
     },
@@ -6515,26 +6579,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 17000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442180020555977",
-          "note": "買取番長 X 12/06 14:05 30th CELEBRATION買取（規定数集まり次第終了）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 16000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442180020555977",
-          "note": "買取番長 X 12/06 14:05 30th CELEBRATION買取（規定数集まり次第終了）"
-        },
-        {
           "storeId": "replay",
           "type": "buy",
           "cond": "sealed",
@@ -6673,6 +6717,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805598095269918",
+          "note": "買取番長 X 12/07 14:09 30th CELEBRATION買取（17,000→17,200・規定数集まり次第終了）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17200,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805598095269918",
+          "note": "買取番長 X 12/07 14:09 30th CELEBRATION買取（17,000→17,200・規定数集まり次第終了）"
         }
       ]
     },
@@ -6872,26 +6936,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6600,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 5800,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -6990,6 +7034,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5800,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -7189,26 +7253,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6300,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 5500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -7307,6 +7351,26 @@
           "source": "actual",
           "sourceUrl": "https://bluerocket-tcg.com/products/87",
           "note": "ブルロケ秋葉原 公式商品ページ（12/07・シュリンク有）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 6,300→6,500）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 6,300→6,500）"
         }
       ]
     },
@@ -7496,26 +7560,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6300,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 5500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "pdg",
           "type": "buy",
           "cond": "sealed",
@@ -7574,6 +7618,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 5500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -7763,26 +7827,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 6200,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -7891,6 +7935,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -8100,26 +8164,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 9000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 8500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "pdg",
           "type": "buy",
           "cond": "sealed",
@@ -8188,6 +8232,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 8500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 9,000→9,500）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 9,000→9,500）"
         }
       ]
     },
@@ -8387,26 +8451,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 12800,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 9000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "fullahead",
           "type": "buy",
           "cond": "sealed",
@@ -8445,6 +8489,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 9000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 12,800→13,000）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 13000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 12,800→13,000）"
         }
       ]
     },
@@ -8644,16 +8708,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6300,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -8732,6 +8786,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）・シュリンク無は買取不可（表で×）・6,300→6,500"
         }
       ]
     },
@@ -8931,16 +8995,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 6100,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -9019,6 +9073,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）・シュリンク無は買取不可（表で×）・6,100→6,300"
         }
       ]
     },
@@ -9198,26 +9262,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 20000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 15000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "opened",
@@ -9296,6 +9340,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 15000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -9475,26 +9539,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 19500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 14500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "opened",
@@ -9573,6 +9617,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 19,500→19,000）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）（シュリ有 19,500→19,000）"
         }
       ]
     },
@@ -9732,26 +9796,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 19000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 14500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "opened",
@@ -9830,6 +9874,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 14500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 19000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -9999,26 +10063,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 16000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 12000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -10127,6 +10171,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 12000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 16000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -10296,26 +10360,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 14000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 11500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -10414,6 +10458,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 11500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -10593,26 +10657,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 24000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 16000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "homura",
           "type": "buy",
           "cond": "sealed",
@@ -10701,6 +10745,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 16000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 24000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -10870,26 +10934,6 @@
           "note": "買取サムライ X 12/06 14:00「12/6本日の買取価格です」BOX画像4枚（原寸DL→絵柄・型番・価格を目視照合）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 14500,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "opened",
-          "price": 10000,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129442062428930345",
-          "note": "買取番長 X 12/06 14:05 ポケカBOX表（画像3枚を原寸DL→絵柄・価格を目視照合）"
-        },
-        {
           "storeId": "pdg",
           "type": "buy",
           "cond": "sealed",
@@ -10998,6 +11042,26 @@
           "source": "actual",
           "sourceUrl": "https://x.com/tcgdelta",
           "note": "TCG DELTA 12/06 BOX買取表"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "opened",
+          "price": 10000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 14500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805513324171563",
+          "note": "買取番長 X 12/07 14:09 ポケカBOX表（画像を原寸DL→絵柄・価格を目視照合）"
         }
       ]
     },
@@ -11394,16 +11458,6 @@
           "note": "ルデヤ公式 ワンピースカード買取価格表（2026-12-04 10:33現在）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7100,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129441809327940046",
-          "note": "買取番長 X 12/06 14:04 ワンピース買取表（OP-18 未開封BOX）"
-        },
-        {
           "storeId": "homura_akiba",
           "type": "buy",
           "cond": "sealed",
@@ -11422,6 +11476,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7100,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 OP-18 神の支配（据え置き・カートン85,200・テープカット品不可）"
         }
       ]
     },
@@ -11509,16 +11573,6 @@
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7600,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129441403512263136",
-          "note": "買取番長 X 12/06 14:02 OP-17・EB-05 超強化買取"
-        },
-        {
           "storeId": "hiyoko",
           "type": "buy",
           "cond": "sealed",
@@ -11577,6 +11631,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7600,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129804936431145192",
+          "note": "買取番長 X 12/07 14:07 EB-05超強化買取（据え置き・カートン93,000）"
         }
       ]
     },
@@ -11683,16 +11747,6 @@
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7600,
-          "asOf": "2026-12-06",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129441403512263136",
-          "note": "買取番長 X 12/06 14:02 OP-17・EB-05 超強化買取"
-        },
-        {
           "storeId": "hiyoko",
           "type": "buy",
           "cond": "sealed",
@@ -11750,6 +11804,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7600,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129804936431145192",
+          "note": "買取番長 X 12/07 14:07 OP-17超強化買取（据え置き・カートン93,000）"
         }
       ]
     },
@@ -11817,16 +11881,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 7500,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -11906,6 +11960,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 7500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン92,000）"
         }
       ]
     },
@@ -11973,16 +12037,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 12500,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -12063,6 +12117,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 12500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン152,000）"
         }
       ]
     },
@@ -12130,16 +12194,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 10500,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -12220,6 +12274,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 10500,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン128,000）"
         }
       ]
     },
@@ -12287,16 +12351,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 9000,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -12387,6 +12441,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 9000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン180,000）"
         }
       ]
     },
@@ -12454,16 +12518,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 20000,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -12544,6 +12598,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 20000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン240,000）"
         }
       ]
     },
@@ -12611,16 +12675,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 17500,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -12701,6 +12755,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 17600,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（17,500→17,600・カートン176,000）"
         }
       ]
     },
@@ -12830,16 +12894,6 @@
           "note": "買取ホムラ公式 12/02 12:14更新のワンピBOX買取表"
         },
         {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 18000,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
-        },
-        {
           "storeId": "bluerocket",
           "type": "buy",
           "cond": "sealed",
@@ -12868,6 +12922,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 18000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン216,000）"
         }
       ]
     },
@@ -12925,16 +12989,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 35000,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -13025,6 +13079,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 35000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン420,000）"
         }
       ]
     },
@@ -13092,16 +13156,6 @@
           "source": "actual",
           "sourceUrl": "https://x.com/kaitori_samurai/status/2129078331484303636",
           "note": "買取サムライ 12/05 14:00投稿のワンピBOX買取表（X画像を原寸DL→目視照合・全種前回据え置き）"
-        },
-        {
-          "storeId": "bancho",
-          "type": "buy",
-          "cond": "sealed",
-          "price": 30000,
-          "asOf": "2026-12-05",
-          "source": "actual",
-          "sourceUrl": "https://x.com/KaitoriBancho/status/2129079847674950037",
-          "note": "買取番長 12/05 14:03のワンピBOX買取表（BOXテープ付き／カートン併記・X画像3枚を原寸DL→目視照合）"
         },
         {
           "storeId": "hiyoko",
@@ -13182,6 +13236,16 @@
           "source": "actual",
           "sourceUrl": "https://x.com/torecalimited/status/2129437443854373373",
           "note": "トレカリミテッド 12/06『ワンピースBOX買取表』（画像を原寸DL→BOX名と価格を目視照合／テープありのみ・個数制限あり）"
+        },
+        {
+          "storeId": "bancho",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 30000,
+          "asOf": "2026-12-07",
+          "source": "actual",
+          "sourceUrl": "https://x.com/KaitoriBancho/status/2129805154396602844",
+          "note": "買取番長 X 12/07 14:08 ワンピBOX表（画像を原寸DL→値段を目視照合）（カートン365,000）"
         }
       ]
     }
@@ -13502,16 +13566,17 @@
       "storeId": "amtaf",
       "game": "pokeca",
       "label": "PSA10 鑑定品（保証買取）",
-      "amount": 4000,
+      "amount": 4500,
       "conditions": [
         "PSA10が対象（PSA9は2,000円）",
+        "12/06から4,000円→4,500円に増額（緊急募集）",
         "在庫状況・相場で予告なく変更・終了の場合あり",
         "名古屋大須店・天白店の店頭、または郵送で受付"
       ],
-      "note": "AMTAF名古屋大須店 X 11/23投稿（11/21は4,500円→11/22以降4,000円）",
-      "asOf": "2026-11-23",
+      "note": "AMTAF名古屋大須店 X 12/06「PSA保証緊急募集・金額UP 4,500円買取」（PSA9は2,000円）",
+      "asOf": "2026-12-06",
       "source": "actual",
-      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2124701814134391200"
+      "sourceUrl": "https://x.com/AMTAF_SHOP_2/status/2129409409382326608"
     },
     {
       "storeId": "njy",
@@ -17885,6 +17950,33 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1207-1448-bancho-pk",
+      "date": "12/07 14:48",
+      "shop": "買取番長",
+      "storeId": "bancho",
+      "game": "pokeca",
+      "title": "買取番長 12/07昼の表：ハドウシーカー シュリ無6,000・メガドリームex 9,500へ",
+      "body": "14:04〜14:09の各買取表（画像3枚を原寸DL→絵柄・価格を目視照合）を反映しました。値上げ＝ハドウシーカー シュリンク無し 5,500→6,000円、30th CELEBRATION 17,000→17,200円、アビスアイ 6,300→6,500円、メガドリームex 9,000→9,500円、インフェルノX 12,800→13,000円、メガブレイブ 6,300→6,500円、メガシンフォニア 6,100→6,300円。値下げ＝ホワイトフレア 19,500→19,000円。ハドウシーカー シュリ有6,300・ストームエメラルダ6,600／5,800・ニンジャスピナー6,300／5,500・ムニキスゼロ6,500／6,200・ブラックボルト20,000／15,000・熱風16,000／12,000・ロケット団19,000／14,500・テラスタル14,000／11,500・超電ブレイカー24,000／16,000・楽園ドラゴーナ14,500／10,000は据え置き、151は掲載なし。30thは規定数集まり次第終了。営業14:30〜20:30。"
+    },
+    {
+      "id": "notice-1207-1448-bancho-op",
+      "date": "12/07 14:48",
+      "shop": "買取番長",
+      "storeId": "bancho",
+      "game": "onepiece",
+      "title": "買取番長 12/07：PRB-01 THE BESTが17,500→17,600円、OP-18は7,100円で据え置き",
+      "body": "テープ付きBOX：PRB-01 THE BEST 17,600円（+100）、OP-18 神の支配 7,100円（カートン85,200）、OP-17 世界最強の戦士 7,600（超強化買取も同額）、EB-05 7,600、OP-16 決戦の刻 7,500、EB-01 メモリアルコレクション 18,000、EB-02 Anime 25th 20,000、EB-03 Heroines Edition 10,500、EB-04 EGGHEAD CRISIS 12,500、PRB-02 9,000、OP-01 ロマンスドーン 30,000、OP-05 新時代の主役 35,000は据え置き。テープカット品・再テープ品は買取不可です。"
+    },
+    {
+      "id": "notice-1207-1448-amtaf",
+      "date": "12/07 14:48",
+      "shop": "アムタフ名古屋大須",
+      "storeId": "amtaf",
+      "game": "pokeca",
+      "title": "アムタフ名古屋大須は本日定休、次回12/9(水)15:00開店。PSA10保証は4,500円に",
+      "body": "月曜・火曜は定休日のため、本日の名古屋大須店のBOX買取表はありません（12/06 12時オープン表の価格のまま）。次回営業は12/9(水)、システムメンテナンスのため15:00〜19:30の開店です。12/06にPSA保証がPSA10 4,000→4,500円の緊急募集になっていたので保証額を更新しました（PSA9は2,000円）。なお本日14:12のアムタフ公式（@AMTAF_SHOP）の「12/7 買取表更新」は大阪・日本橋店のシングル表なので、名古屋大須店の価格としては反映していません。"
+    },
     {
       "id": "notice-1207-1233-shinsoku",
       "storeId": "shinsoku",
