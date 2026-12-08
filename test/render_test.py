@@ -105,6 +105,16 @@ homura_boxes = [b for b in pk_boxes if any(o['storeId'] == 'homura' and o['type'
 homura_cards = [c for c in pk_cards if any(o['storeId'] == 'homura' and o['type'] == 'buy' for o in c['offers'])]
 lucario = next(c for c in data['cards'] if c['id'] == 'mega-lucario-mur')
 koduckya_price = max([o['price'] for o in lucario['offers'] if o['storeId'] == 'koduckya' and o['type'] == 'buy']) 
+def offer_price(box_id, store_id, cond='sealed'):
+    b = next(x for x in data['boxes'] if x['id'] == box_id)
+    return max(o['price'] for o in b['offers']
+               if o['storeId'] == store_id and (o.get('cond') or 'sealed') == cond)
+BR_30TH = offer_price('30th', 'bluerocket')
+BR_STORM = offer_price('stormemerald', 'bluerocket')
+BR_EB04 = offer_price('eb04', 'bluerocket')
+BR_EB01 = offer_price('eb01', 'bluerocket')
+SK_MUNIKIS = offer_price('munikis', 'shinsoku')
+
 op18 = next(b for b in data['boxes'] if b['id'] == 'op18')
 op18_sp = buy_spread(op18, 'sealed')
 bancho_op18 = max(o['price'] for o in op18['offers'] if o['storeId'] == 'bancho' and o['type'] == 'buy')
@@ -351,9 +361,9 @@ scenarios += [
     ("scope aichi box count", "state.tab='search'; state.mode='box'; state.band='all'; state.scope='aichi'; state.query=''; render();",
      [f'{aichi_box_n}件・BOXの発売新しい順']),
     ("new store bluerocket", "state.tab='home'; state.scope='all'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
-     ['Blue Rocket（ブルロケ）秋葉原昭和通り店', '30th CELEBRATION', '¥17,700', 'ストームエメラルダ', '¥6,800']),
+     ['Blue Rocket（ブルロケ）秋葉原昭和通り店', '30th CELEBRATION', f'¥{comma(BR_30TH)}', 'ストームエメラルダ', f'¥{comma(BR_STORM)}']),
     ("new store bluerocket open", "state.game='onepiece'; state.page={type:'store',id:'bluerocket'}; state.storeKind='box'; state.band='all'; state.query=''; render();",
-     ['EGGHEAD CRISIS', '¥12,500', 'メモリアルコレクション', '¥18,500']),
+     ['EGGHEAD CRISIS', f'¥{comma(BR_EB04)}', 'メモリアルコレクション', f'¥{comma(BR_EB01)}']),
     ("new store homura akiba psa", "state.game='pokeca'; state.scope='all'; state.page={type:'store',id:'homura_akiba'}; state.storeKind='psa'; state.psaBand='all'; state.query=''; render();",
      ['買取ホムラ 秋葉原店', 'PSA10 6件', 'ブラッキーVMAX', '¥29,000']),
     ("new store torecalounge box", "state.game='pokeca'; state.scope='all'; state.page={type:'store',id:'torecalounge'}; state.storeKind='box'; state.band='all'; render();",
@@ -361,7 +371,7 @@ scenarios += [
     ("scope national best label", "state.scope='all'; state.page=null; state.detail={kind:'box',id:'terastal'}; state.detailCond='sealed'; state.detailArea='all'; render();",
      ['テラスタルフェスex', '全国 最高買取']),
     ("shinsoku 16:20 update", "state.scope='all'; state.detail={kind:'box',id:'munikis'}; state.detailArea='郵送'; state.detailCond='sealed'; render();",
-     ['シンソク', '¥6,500']),
+     ['シンソク', f'¥{comma(SK_MUNIKIS)}']),
 ]
 
 # 「📍 愛知」では全国の店・急上昇TOP10を出さない（ネガティブ確認）
