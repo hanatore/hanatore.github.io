@@ -2,10 +2,11 @@
   "meta": {
     "app": "ハナトレ！名古屋",
     "version": "0.9.8",
-    "updatedAt": "2026-12-11T11:21:31+09:00",
+    "updatedAt": "2026-12-11T11:52:07+09:00",
     "disclaimer": "個人用プロトタイプです。掲載価格は2026-11-27〜12-11に店舗X・各店公式サイト・集計サイト・お宝創庫グループPOSで確認した実データのみを収録しています（未確認店舗は空欄）。秋葉原の追加4店は各店の公式サイト/公式Xの買取表（12/06時点）から収録し、ホムラは全店共通価格です。PSA10は鑑定品の買取価格で、ケース割れ・インクド・日焼け・旧ラベルなどで減額・返却になることがあります。売る前に必ず各店の最新買取表と店頭査定を確認してください。",
     "marketNote": "メルカリ相場は売り切れ価格の目安、スニダン相場は成約価格の目安です。メルカリの手取りは販売手数料10%を引いた概算（送料・梱包材は別）。",
     "sources": [
+      "買取EXPO 公式 買取価格一覧 2026-12-11 11:49 JST（最終更新2026-12-11 11:49・全1,045商品＝ポケカ287・ワンピ90・PSA 543。ブラウザで買取価格一覧を表示してレンダリング後の実DOMを読み、「シュリンクあり／なし」「未開封BOX」「PSA10」の価格表示から掲載30BOX・ワンピBOX12種・PSA10の型番一致25枚を1件ずつ照合。商品ごとの買取可否は価格の代わりの「買取締切」表示で判別。メガシンフォニア7,000/6,000・メガブレイブ7,000/6,700・ハドウシーカー6,600/6,200（締切解除）・OP-17 8,600。11:50時点は大須店・天白店・郵送とも受付停止中（大須店13:00開店）／https://kaitori-expo.com/expo-build/cms/buyback/）",
       "ブルロケ（Blue Rocket）秋葉原昭和通り店 公式商品一覧 2026-12-11 11:20 JST（https://bluerocket-tcg.com/products?page=1..10 をcurlで実HTML取得・9ページ177商品、10ページ目は0件。掲載34SKUを買取金額（税込）で全件照合し、変動5件＝メガドリームex無10,000→10,100・メガブレイブ無7,000→7,200・ロケット団の栄光無15,500→16,500・テラスタルフェスex無14,000→14,100・熱風のアリーナ無15,200→15,000 と新規4件＝151有38,000・ロケット団の栄光有18,100・ホワイトフレア有18,000・ブラックボルト有19,300 は/products/{id} の買取価格（税込）表示でも一致確認／https://bluerocket-tcg.com/products）",
       "ブルロケ（Blue Rocket）秋葉原昭和通り店 公式商品一覧 2026-12-11 11:12 JST（https://bluerocket-tcg.com/products?page=1..10 をcurlで実HTML取得・9ページ176商品、10ページ目は0件。掲載34SKUを買取金額（税込）で全件照合し、変動6件＝ストームエメラルダ無6,000→6,300・アビスアイ無6,300→6,500・メガドリームex無9,800→10,000・メガブレイブ有7,500→7,700／無6,900→7,000・メガシンフォニア有7,200→7,300 は/products/{id} の買取価格（税込）表示でも一致確認／https://bluerocket-tcg.com/products）",
       "シンソク 公式 郵送買取価格一覧 2026-12-11 11:10 JST（/api/items でポケカBOX192件・ワンピBOX25件・HEROINES PRECIOUS1件を全件取得し、PSA10は790件から型番＋PSA10タグが一意に一致した19枚を照合。変動はワンピBOX3件＝OP-18 神の支配6,500→6,600・PRB-01 17,700→17,800・EB-01 17,800→17,300。実ページの¥表示（/yuso-kaitori/onepiece で OP18 神の支配 ¥6,600・PRB01 ¥17,800・EB01 ¥17,300、ポケカBOXは /yuso-kaitori でBOXMAP 30種が一致）と確認／https://shinsoku-tcg.com/yuso-kaitori）",
@@ -307,6 +308,15 @@
       "シンソク 郵送買取価格一覧 16:20検知分（16:30再確認：30th CELEBRATION 17,300・ムニキスゼロ6,400・MEGAドリームex 10,300／https://shinsoku-tcg.com/yuso-kaitori）"
     ],
     "notices": [
+      {
+        "id": "notice-1211-1149-expo",
+        "date": "12/11 11:49",
+        "shop": "買取EXPO",
+        "storeId": "expo",
+        "game": "pokeca",
+        "title": "EXPO 11:49更新 ハドウシーカーの買取締切が解除（有6,600＝3位・無6,200＝1位タイ）／メガシンフォニア有6,300→7,000・メガブレイブ有6,700→7,000で4位、ホワイトフレア無17,000は1位タイ、OP-17 8,600で単独1位",
+        "body": "11:49のWeb組10分監視で買取EXPOの変更を検知し、公式の買取価格一覧（最終更新2026-12-11 11:49 JST・全1,045商品／ポケカ287・ワンピ90・PSA 543）をブラウザで表示した実DOMで取り直しました。掲載30BOX（シュリンク有無）・ワンピBOX12種・PSA10の型番一致25枚を1件ずつ照合しています（ページ上部の「最終確認」は時計表示なので、更新時刻は「最終更新」側の11:49を使いました）。11:50時点の受付状況は大須店・天白店・郵送とも「受付停止中」で、大須店は13:00開店です。【ポケカBOX】値上がり16件・値下がり4件。メガシンフォニアが有6,300→7,000円（5位→4位、1位買取ひよこ7,600円・2位タイはシンソクとブルロケ7,300円）・無5,800→6,000円（2位のまま、1位ブルロケ6,200円）、メガブレイブが有6,700→7,000円（5位→4位、1位買取ひよこ7,800円・2位ブルロケ7,700円・3位シンソク7,600円）・無6,300→6,700円（2位のまま、1位ブルロケ7,200円）、メガドリームexが有10,800→10,900円（3位→2位タイ、ブルロケ10,900と同額・1位買取ひよこ11,100円）・無9,200→10,000円（2位のまま、1位ブルロケ10,100円）、インフェルノXが有12,800→13,000円（11位→9位、1位買取ひよこ15,900円）・無11,000→12,000円（2位→1位タイ、らいおん12,000と同額）、アビスアイ有6,800→7,000円（3位のまま、1位はシンソク・ブルロケ7,200円）、ブラックボルト無18,000→18,300円（1位のまま、2位らいおん・ラントゥ18,000円）、ホワイトフレア無16,500→17,000円（4位→1位タイ、らいおん・ホムラ名古屋17,000円）、ロケット団の栄光無16,500→17,000円（3位→2位、1位らいおん18,800円）、超電ブレイカー有22,000→22,500円（13位のまま）・無21,500→22,000円（5位→3位、2位ホムラ秋葉原22,500円）です。値下がりはストームエメラルダ有6,800→6,300円（5位→12位、1位買取ひよこ7,500円）、アビスアイ無5,800→5,700円（3位のまま）、熱風のアリーナ有15,500→15,300円（15位のまま）・無15,100→15,000円（3位のまま、2位ホムラ秋葉原15,200円）の4件です。30th CELEBRATION 18,500/16,700・ニンジャスピナー6,500/5,800・ムニキスゼロ6,000/5,700・テラスタルフェスex 14,500/14,200・楽園ドラゴーナ14,300/14,000・151 37,000/36,000は据え置きです。【買取締切の解除】12/10 18:30更新で買取締切になり比較から外していた3件が受付を再開しました。ハドウシーカーは有6,600円（18店中3位、1位買取番長6,800円・2位ホムラ秋葉原6,700円）・無6,200円（9店中1位タイ、ラントゥ・買取ひよこ6,200円と同額）、ストームエメラルダ無5,700円（11店中6位、1位ブルロケ6,300円）です。【ワンピBOX】OP-17 世界最強の戦士が8,400→8,600円（2位→単独1位、2位買取サムライ8,500円・3位買取ひよこ8,400円）、OP-16 決戦の刻が7,100→7,200円（6位→4位、1位買取ひよこ8,000円）と値上がり。OP-18 神の支配7,000・EB-05 8,200・EB-04 12,600・EB-03 10,900・PRB-02 8,700・EB-02 20,100・PRB-01 17,600・EB-01 18,500・OP-05 33,000・OP-01 27,800は据え置きです。【PSA10】型番一致25枚のうち15枚が変動。ギラティナVSTAR261/172 34,000→35,000円、ミミッキュV233/184 19,300→20,000円、ミュウツーVSTAR221/172 21,000→21,400円（3位→2位）、リザードンVSTAR212/172 20,500→20,700円、ピカチュウ173/165 10,000→10,400円（2位→1位）、ヒトカゲ168/165 9,900→10,300円（2位→1位）、ルカリオVSTAR226/172 7,400→7,800円、ニャースex114/080 8,900→9,100円、ミュウex208/165 17,800→17,900円、リーリエのピッピex126/100 27,000→27,100円、ピカチュウex136/106 33,000→33,100円、ゲッコウガex090/066 38,000→38,200円。値下がりはカメックスex202/165 24,700→24,600円、ピカチュウex234/193 33,000→32,800円（1位のまま）、ピカチュウVMAX223/184 35,700→35,100円の3枚です。リザードン187/184 8,800・グレイシアVSTAR217/172 10,100・フシギバナex200/165 21,500・ブラッキーVMAX245/184 21,500・ピカチュウex236/187 17,800・ピカチュウVMAX279/184 33,900・シロナのガブリアスex087/063 43,700・ヒビキのホウオウex086/063 31,500は据え置きで、型番未記録の10枚も据え置きです。12/10 18:30に買取締切で外していたメガゲンガーex230/193（5,300円／3店中3位、おたちゅう・トレカクラブ5,500円）とメガフシギバナex087/063（8,500円／5店中2位、1位ホムラ秋葉原10,000円）も比較に戻しました。順位はハナトレに取得済みの他店価格との比較（BOXはシュリンク有無の同一条件内）です。"
+      },
       {
         "id": "notice-1211-1120-bluerocket",
         "date": "12/11 11:20",
@@ -1474,8 +1484,8 @@
         "pokeca",
         "onepiece"
       ],
-      "lastChecked": "2026-12-10",
-      "note": "大須店は現金or振込、天白店は振込のみ。12/06の公式サイト買取価格一覧にPSA10を543点掲載（19:54更新）。PSAの買取は郵送のみで、PSA8/9/10の保証買取は大須店・天白店への持ち込みも可。 12/10 04:13更新の買取価格一覧（PSA10 543点）に合わせて掲載30BOX・PSA10 25枚を取り直し。ハドウシーカー有6,300→6,800（買取ひよこ・買取番長と同額の1位タイ）、30th 有16,800→18,200・無16,000→16,500、メガドリームex有10,000→10,600、OP-01 25,000→27,800の値上げに対し、ムニキスゼロ有6,800→6,000・ブラックボルト有20,500→19,000・ホワイトフレア有19,500→17,500・ロケット団の栄光有18,200→17,500・超電ブレイカー23,000→22,000・151有38,000→37,000などの値下がり。PSA10は型番一致の25枚が変動（ミュウex208/165 16,800→17,800・リザードンVSTAR212/172 19,800→20,700・ゲッコウガex090/066 39,500→38,000など）。型番未記録の10枚は据え置き。 12/10 18:30更新の買取価格一覧（最終更新18:30 JST・全1,048商品）に合わせて掲載30BOX・ワンピBOX12種・PSA10 25枚を再照合。ポケカBOX10件値上がり＝30th CELEBRATION有18,200→18,500（2位タイ）・無16,500→16,700、ストームエメラルダ有6,600→6,800、アビスアイ有6,700→6,800（3位）、ニンジャスピナー有6,300→6,500、メガドリームex有10,600→10,800（2位タイ）・無9,000→9,200、メガブレイブ無6,200→6,300、テラスタルフェスex有14,400→14,500・無14,100→14,200。ワンピBOXはEB-05 7,500→8,200（2位）・OP-17 7,700→8,400（2位タイ）・OP-16 7,000→7,100・PRB-02 8,600→8,700・EB-03 10,800→10,900・EB-02 20,000→20,100の6件値上がりと、EB-04 13,000→12,600の値下がり。ハドウシーカー（有6,800・無6,000）とストームエメラルダ無5,800、PSA10のメガゲンガーex230/193 4,900・メガフシギバナex087/063 7,800は買取締切になったため比較から外した（再開したら次回反映で戻す）。PSA10は型番一致25枚のうち18枚が変動（グレイシアVSTAR217/172 9,900→10,100で1位、ルカリオVSTAR226/172 7,000→7,400、ミミッキュV233/184 18,300→19,300など）。型番未記録の10枚は据え置き。",
+      "lastChecked": "2026-12-11",
+      "note": "大須店は現金or振込、天白店は振込のみ。12/06の公式サイト買取価格一覧にPSA10を543点掲載（19:54更新）。PSAの買取は郵送のみで、PSA8/9/10の保証買取は大須店・天白店への持ち込みも可。 12/10 04:13更新の買取価格一覧（PSA10 543点）に合わせて掲載30BOX・PSA10 25枚を取り直し。ハドウシーカー有6,300→6,800（買取ひよこ・買取番長と同額の1位タイ）、30th 有16,800→18,200・無16,000→16,500、メガドリームex有10,000→10,600、OP-01 25,000→27,800の値上げに対し、ムニキスゼロ有6,800→6,000・ブラックボルト有20,500→19,000・ホワイトフレア有19,500→17,500・ロケット団の栄光有18,200→17,500・超電ブレイカー23,000→22,000・151有38,000→37,000などの値下がり。PSA10は型番一致の25枚が変動（ミュウex208/165 16,800→17,800・リザードンVSTAR212/172 19,800→20,700・ゲッコウガex090/066 39,500→38,000など）。型番未記録の10枚は据え置き。 12/10 18:30更新の買取価格一覧（最終更新18:30 JST・全1,048商品）に合わせて掲載30BOX・ワンピBOX12種・PSA10 25枚を再照合。ポケカBOX10件値上がり＝30th CELEBRATION有18,200→18,500（2位タイ）・無16,500→16,700、ストームエメラルダ有6,600→6,800、アビスアイ有6,700→6,800（3位）、ニンジャスピナー有6,300→6,500、メガドリームex有10,600→10,800（2位タイ）・無9,000→9,200、メガブレイブ無6,200→6,300、テラスタルフェスex有14,400→14,500・無14,100→14,200。ワンピBOXはEB-05 7,500→8,200（2位）・OP-17 7,700→8,400（2位タイ）・OP-16 7,000→7,100・PRB-02 8,600→8,700・EB-03 10,800→10,900・EB-02 20,000→20,100の6件値上がりと、EB-04 13,000→12,600の値下がり。ハドウシーカー（有6,800・無6,000）とストームエメラルダ無5,800、PSA10のメガゲンガーex230/193 4,900・メガフシギバナex087/063 7,800は買取締切になったため比較から外した（再開したら次回反映で戻す）。PSA10は型番一致25枚のうち18枚が変動（グレイシアVSTAR217/172 9,900→10,100で1位、ルカリオVSTAR226/172 7,000→7,400、ミミッキュV233/184 18,300→19,300など）。型番未記録の10枚は据え置き。 12/11 11:49更新の買取価格一覧（最終更新2026-12-11 11:49 JST・全1,045商品＝ポケカ287・ワンピ90・PSA 543）に合わせて掲載30BOX・ワンピBOX12種・PSA10 25枚を再照合。ポケカBOXは値上がり16件＝アビスアイ有6,800→7,000（3位）、MEGAドリームex有10,800→10,900（2位タイ）・無9,200→10,000、インフェルノX有12,800→13,000・無11,000→12,000（1位タイ）、メガブレイブ有6,700→7,000（4位）・無6,300→6,700、メガシンフォニア有6,300→7,000（4位）・無5,800→6,000、ブラックボルト無18,000→18,300（1位のまま）、ホワイトフレア無16,500→17,000（1位タイ）、ロケット団の栄光無16,500→17,000（2位）、超電ブレイカー有22,000→22,500・無21,500→22,000（3位）、値下がり4件＝ストームエメラルダ有6,800→6,300・アビスアイ無5,800→5,700・熱風のアリーナ有15,500→15,300／無15,100→15,000。ワンピBOXはOP-17 世界最強の戦士8,400→8,600（単独1位）・OP-16 決戦の刻7,100→7,200（6位→4位）。12/10 18:30に買取締切で比較から外していたハドウシーカー（有6,600＝3位・無6,200＝1位タイ）・ストームエメラルダ無5,700と、PSA10のメガゲンガーex230/193 5,300・メガフシギバナex087/063 8,500は受付が戻ったため比較に復帰。PSA10は型番一致25枚のうち15枚が変動（ギラティナVSTAR261/172 34,000→35,000、ミミッキュV233/184 19,300→20,000、ミュウツーVSTAR221/172 21,000→21,400、ピカチュウ173/165 10,000→10,400で1位、ヒトカゲ168/165 9,900→10,300で1位、ピカチュウVMAX223/184 35,700→35,100、ピカチュウex234/193 33,000→32,800など）。型番未記録の10枚は据え置き。11:50時点の「現在の買取受付状況」は大須店・天白店・郵送とも受付停止中（大須店は13:00開店）。",
       "sourceType": "actual",
       "methods": [
         "店頭買取",
@@ -6572,6 +6582,26 @@
       },
       "offers": [
         {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "opened",
+          "price": 6200,
+          "asOf": "2026-12-11",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6600,
+          "asOf": "2026-12-11",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
+        },
+        {
           "storeId": "amtaf",
           "type": "buy",
           "cond": "sealed",
@@ -6843,20 +6873,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 18500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
           "price": 16700,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -7198,12 +7228,22 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "cond": "sealed",
-          "price": 6800,
-          "asOf": "2026-12-10",
+          "cond": "opened",
+          "price": 5700,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
+        },
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "sealed",
+          "price": 6300,
+          "asOf": "2026-12-11",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -7516,21 +7556,21 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6800,
-          "asOf": "2026-12-10",
+          "price": 7000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 5800,
-          "asOf": "2026-12-10",
+          "price": 5700,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -7834,10 +7874,10 @@
           "type": "buy",
           "cond": "opened",
           "price": 5800,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -8014,10 +8054,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "fullahead",
@@ -8101,10 +8141,10 @@
           "type": "buy",
           "cond": "opened",
           "price": 5700,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -8291,10 +8331,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 6000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "fullahead",
@@ -8417,21 +8457,21 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 10800,
-          "asOf": "2026-12-10",
+          "price": 10900,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 9200,
-          "asOf": "2026-12-10",
+          "price": 10000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -8734,11 +8774,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 11000,
-          "asOf": "2026-12-10",
+          "price": 12000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -8884,11 +8924,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 12800,
-          "asOf": "2026-12-10",
+          "price": 13000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "samurai",
@@ -8991,21 +9031,21 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6700,
-          "asOf": "2026-12-10",
+          "price": 7000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 6300,
-          "asOf": "2026-12-10",
+          "price": 6700,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -9298,21 +9338,21 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 6300,
-          "asOf": "2026-12-10",
+          "price": 7000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 5800,
-          "asOf": "2026-12-10",
+          "price": 6000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -9605,11 +9645,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 18000,
-          "asOf": "2026-12-10",
+          "price": 18300,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -9766,10 +9806,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 19000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -9892,11 +9932,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 16500,
-          "asOf": "2026-12-10",
+          "price": 17000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10063,10 +10103,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 17500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10189,11 +10229,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 16500,
-          "asOf": "2026-12-10",
+          "price": 17000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10340,10 +10380,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 17500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10466,11 +10506,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 15100,
-          "asOf": "2026-12-10",
+          "price": 15000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10646,11 +10686,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 15500,
-          "asOf": "2026-12-10",
+          "price": 15300,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10784,10 +10824,10 @@
           "type": "buy",
           "cond": "opened",
           "price": 14200,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -10954,10 +10994,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 14500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -11090,21 +11130,21 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 22000,
-          "asOf": "2026-12-10",
+          "price": 22500,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
-          "price": 21500,
-          "asOf": "2026-12-10",
+          "price": 22000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -11398,20 +11438,20 @@
           "type": "buy",
           "cond": "sealed",
           "price": 14300,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "expo",
           "type": "buy",
           "cond": "opened",
           "price": 14000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -11705,10 +11745,10 @@
           "type": "buy",
           "cond": "opened",
           "price": 36000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -11875,10 +11915,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 37000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "hiyoko",
@@ -11992,10 +12032,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 7000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -12247,10 +12287,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 8200,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "nextgen",
@@ -12340,11 +12380,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 8400,
-          "asOf": "2026-12-10",
+          "price": 8600,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -12476,11 +12516,11 @@
           "storeId": "expo",
           "type": "buy",
           "cond": "sealed",
-          "price": 7100,
-          "asOf": "2026-12-10",
+          "price": 7200,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -12633,10 +12673,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 12600,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -12790,10 +12830,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 10900,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -12957,10 +12997,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 8700,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -13134,10 +13174,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 20100,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -13301,10 +13341,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 17600,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -13468,10 +13508,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 18500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "amtaf",
@@ -13735,10 +13775,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 33000,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "homura_akiba",
@@ -13832,10 +13872,10 @@
           "type": "buy",
           "cond": "sealed",
           "price": 27800,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧（2026-12-10 18:30 JST更新・大須店13:00-19:00）"
+          "note": "買取EXPO公式 買取価格一覧（2026-12-11 11:49 JST更新・大須店13:00-19:00）"
         },
         {
           "storeId": "samurai",
@@ -17263,11 +17303,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 10000,
-          "asOf": "2026-12-10",
+          "price": 10400,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "magi_nagoya",
@@ -17312,11 +17352,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 9900,
-          "asOf": "2026-12-10",
+          "price": 10300,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17384,10 +17424,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 8800,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17433,6 +17473,16 @@
       "grade": "PSA10",
       "image": "./assets/psa/m2a-mega-gengar-ma-230.png",
       "offers": [
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "psa10",
+          "price": 5300,
+          "asOf": "2026-12-11",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
+        },
         {
           "storeId": "otachu",
           "type": "buy",
@@ -17486,10 +17536,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 10100,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -17534,11 +17584,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 7400,
-          "asOf": "2026-12-10",
+          "price": 7800,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17574,11 +17624,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 8900,
-          "asOf": "2026-12-10",
+          "price": 9100,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17593,6 +17643,16 @@
       "grade": "PSA10",
       "image": "./assets/psa/m1l-mega-venusaur-087.png",
       "offers": [
+        {
+          "storeId": "expo",
+          "type": "buy",
+          "cond": "psa10",
+          "price": 8500,
+          "asOf": "2026-12-11",
+          "source": "actual",
+          "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
+        },
         {
           "storeId": "otachu",
           "type": "buy",
@@ -17663,11 +17723,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 24700,
-          "asOf": "2026-12-10",
+          "price": 24600,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -17713,10 +17773,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 21500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -17770,11 +17830,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 17800,
-          "asOf": "2026-12-10",
+          "price": 17900,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -17850,11 +17910,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 20500,
-          "asOf": "2026-12-10",
+          "price": 20700,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -17908,11 +17968,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 21000,
-          "asOf": "2026-12-10",
+          "price": 21400,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -17966,11 +18026,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 19300,
-          "asOf": "2026-12-10",
+          "price": 20000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18025,10 +18085,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 21500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18074,10 +18134,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 17800,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         }
       ],
       "note": "おたちゅう。PSA10表とトレカクラブ価格表で型番・レアリティ・カード名を照合"
@@ -18113,11 +18173,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 27000,
-          "asOf": "2026-12-10",
+          "price": 27100,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18211,11 +18271,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 33000,
-          "asOf": "2026-12-10",
+          "price": 32800,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18260,11 +18320,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 33000,
-          "asOf": "2026-12-10",
+          "price": 33100,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18310,10 +18370,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 33900,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18416,11 +18476,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 38000,
-          "asOf": "2026-12-10",
+          "price": 38200,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18465,11 +18525,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 34000,
-          "asOf": "2026-12-10",
+          "price": 35000,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18515,10 +18575,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 43700,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18563,11 +18623,11 @@
         {
           "storeId": "expo",
           "type": "buy",
-          "price": 35700,
-          "asOf": "2026-12-10",
+          "price": 35100,
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18613,10 +18673,10 @@
           "storeId": "expo",
           "type": "buy",
           "price": 31500,
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "source": "actual",
           "sourceUrl": "https://kaitori-expo.com/expo-build/cms/buyback/",
-          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-10 18:30 JST更新・型番一致）"
+          "note": "買取EXPO公式 買取価格一覧 PSA10（2026-12-11 11:49 JST更新・型番一致）"
         },
         {
           "storeId": "koduckya",
@@ -18632,6 +18692,15 @@
     }
   ],
   "notices": [
+    {
+      "id": "notice-1211-1149-expo",
+      "date": "12/11 11:49",
+      "shop": "買取EXPO",
+      "storeId": "expo",
+      "game": "pokeca",
+      "title": "EXPO 11:49更新 ハドウシーカーの買取締切が解除（有6,600＝3位・無6,200＝1位タイ）／メガシンフォニア有6,300→7,000・メガブレイブ有6,700→7,000で4位、ホワイトフレア無17,000は1位タイ、OP-17 8,600で単独1位",
+      "body": "11:49のWeb組10分監視で買取EXPOの変更を検知し、公式の買取価格一覧（最終更新2026-12-11 11:49 JST・全1,045商品／ポケカ287・ワンピ90・PSA 543）をブラウザで表示した実DOMで取り直しました。掲載30BOX（シュリンク有無）・ワンピBOX12種・PSA10の型番一致25枚を1件ずつ照合しています（ページ上部の「最終確認」は時計表示なので、更新時刻は「最終更新」側の11:49を使いました）。11:50時点の受付状況は大須店・天白店・郵送とも「受付停止中」で、大須店は13:00開店です。【ポケカBOX】値上がり16件・値下がり4件。メガシンフォニアが有6,300→7,000円（5位→4位、1位買取ひよこ7,600円・2位タイはシンソクとブルロケ7,300円）・無5,800→6,000円（2位のまま、1位ブルロケ6,200円）、メガブレイブが有6,700→7,000円（5位→4位、1位買取ひよこ7,800円・2位ブルロケ7,700円・3位シンソク7,600円）・無6,300→6,700円（2位のまま、1位ブルロケ7,200円）、メガドリームexが有10,800→10,900円（3位→2位タイ、ブルロケ10,900と同額・1位買取ひよこ11,100円）・無9,200→10,000円（2位のまま、1位ブルロケ10,100円）、インフェルノXが有12,800→13,000円（11位→9位、1位買取ひよこ15,900円）・無11,000→12,000円（2位→1位タイ、らいおん12,000と同額）、アビスアイ有6,800→7,000円（3位のまま、1位はシンソク・ブルロケ7,200円）、ブラックボルト無18,000→18,300円（1位のまま、2位らいおん・ラントゥ18,000円）、ホワイトフレア無16,500→17,000円（4位→1位タイ、らいおん・ホムラ名古屋17,000円）、ロケット団の栄光無16,500→17,000円（3位→2位、1位らいおん18,800円）、超電ブレイカー有22,000→22,500円（13位のまま）・無21,500→22,000円（5位→3位、2位ホムラ秋葉原22,500円）です。値下がりはストームエメラルダ有6,800→6,300円（5位→12位、1位買取ひよこ7,500円）、アビスアイ無5,800→5,700円（3位のまま）、熱風のアリーナ有15,500→15,300円（15位のまま）・無15,100→15,000円（3位のまま、2位ホムラ秋葉原15,200円）の4件です。30th CELEBRATION 18,500/16,700・ニンジャスピナー6,500/5,800・ムニキスゼロ6,000/5,700・テラスタルフェスex 14,500/14,200・楽園ドラゴーナ14,300/14,000・151 37,000/36,000は据え置きです。【買取締切の解除】12/10 18:30更新で買取締切になり比較から外していた3件が受付を再開しました。ハドウシーカーは有6,600円（18店中3位、1位買取番長6,800円・2位ホムラ秋葉原6,700円）・無6,200円（9店中1位タイ、ラントゥ・買取ひよこ6,200円と同額）、ストームエメラルダ無5,700円（11店中6位、1位ブルロケ6,300円）です。【ワンピBOX】OP-17 世界最強の戦士が8,400→8,600円（2位→単独1位、2位買取サムライ8,500円・3位買取ひよこ8,400円）、OP-16 決戦の刻が7,100→7,200円（6位→4位、1位買取ひよこ8,000円）と値上がり。OP-18 神の支配7,000・EB-05 8,200・EB-04 12,600・EB-03 10,900・PRB-02 8,700・EB-02 20,100・PRB-01 17,600・EB-01 18,500・OP-05 33,000・OP-01 27,800は据え置きです。【PSA10】型番一致25枚のうち15枚が変動。ギラティナVSTAR261/172 34,000→35,000円、ミミッキュV233/184 19,300→20,000円、ミュウツーVSTAR221/172 21,000→21,400円（3位→2位）、リザードンVSTAR212/172 20,500→20,700円、ピカチュウ173/165 10,000→10,400円（2位→1位）、ヒトカゲ168/165 9,900→10,300円（2位→1位）、ルカリオVSTAR226/172 7,400→7,800円、ニャースex114/080 8,900→9,100円、ミュウex208/165 17,800→17,900円、リーリエのピッピex126/100 27,000→27,100円、ピカチュウex136/106 33,000→33,100円、ゲッコウガex090/066 38,000→38,200円。値下がりはカメックスex202/165 24,700→24,600円、ピカチュウex234/193 33,000→32,800円（1位のまま）、ピカチュウVMAX223/184 35,700→35,100円の3枚です。リザードン187/184 8,800・グレイシアVSTAR217/172 10,100・フシギバナex200/165 21,500・ブラッキーVMAX245/184 21,500・ピカチュウex236/187 17,800・ピカチュウVMAX279/184 33,900・シロナのガブリアスex087/063 43,700・ヒビキのホウオウex086/063 31,500は据え置きで、型番未記録の10枚も据え置きです。12/10 18:30に買取締切で外していたメガゲンガーex230/193（5,300円／3店中3位、おたちゅう・トレカクラブ5,500円）とメガフシギバナex087/063（8,500円／5店中2位、1位ホムラ秋葉原10,000円）も比較に戻しました。順位はハナトレに取得済みの他店価格との比較（BOXはシュリンク有無の同一条件内）です。"
+    },
     {
       "id": "notice-1211-1120-bluerocket",
       "date": "12/11 11:20",
