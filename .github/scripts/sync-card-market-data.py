@@ -50,12 +50,14 @@ MAX_GROWTH_RATIO = 2.5      # 250%超に膨らんだら異常
 # 個人情報・秘密情報の混入ガード（この3本は実データなので、実用上誤検出しない形にする）
 EMAIL_RE = re.compile(r"(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
 EMAIL_ALLOWED_DOMAINS = {"example.com", "example.org", "example.net", "test.com"}
+# ※このファイルは公開リポジトリに置くため、個人名そのものはここに書かず、
+#   正規表現をUnicodeエスケープ（\uXXXX）・文字クラスで持つ。
 PII_PATTERNS = [
     ("CARD MARKETの本人キー #k=", re.compile(r"#k=|#k%3D", re.IGNORECASE)),
-    ("氏名(南口)", re.compile(r"南口")),
-    ("氏名(弘樹)", re.compile(r"弘樹")),
+    ("氏名(姓)", re.compile("\\u5357\\u53e3")),
+    ("氏名(名)", re.compile("\\u5f18\\u6a39")),
     ("GitHubユーザー名", re.compile(r"hirokiminamiguchi|minamiguchi", re.IGNORECASE)),
-    ("Xハンドル", re.compile(r"nankouhongshu", re.IGNORECASE)),
+    ("Xハンドル", re.compile(r"nan[k]ouhong[s]hu", re.IGNORECASE)),
     ("個人リポジトリ名", re.compile(r"toreca-navi-nagoya", re.IGNORECASE)),
     ("携帯電話番号", re.compile(r"(?<![0-9A-Za-z_])0[5789]0[-\s]?\d{4}[-\s]?\d{4}(?![0-9A-Za-z_])")),
     ("国際電話番号(+81)", re.compile(r"(?<![0-9A-Za-z_+])(?:＋|\+)\s?81[-\s]?\d{1,4}[-\s]?\d{2,4}[-\s]?\d{3,4}(?![0-9A-Za-z_])")),
