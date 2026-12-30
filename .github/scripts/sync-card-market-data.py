@@ -7,6 +7,9 @@ card-market/ にある巡回データ3本を、認証なしで raw.githubusercon
 
 - 追加トークン・Secrets 不要（GitHub Actions 組み込みの GITHUB_TOKEN を使用）
 - 同期対象は DATA_FILES の3本だけ。lock.js などには一切触らない
+- 同期後、prices-latest.js の新しい観測日（observed）を価格履歴シード
+  card-market/price-history-seed.js へ増分マージする（グラフ専用・現在価格の集計には不参与）
+  → グラフが「最終12/24」で止まらず、毎日の巡回で自動的に最新日まで伸びる
 - 変更がなければ commit/push しない（Pages ビルドを無駄に起動しない）
 - 検証に落ちたら 1 バイトも書き換えずに exit 1
 - push 後に GitHub Pages ビルドが自動で起動しなかった場合は Pages API で正規にビルドを要求する
@@ -23,6 +26,9 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from price_history import merge_history  # noqa: E402  (価格履歴シードの増分マージ)
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "hanatore/hanatore.github.io")
 TOKEN = os.environ.get("SYNC_GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
@@ -46,6 +52,12 @@ DATA_FILES = {
 # 縮小・膨張の異常判定（直前の公開版と比べる）
 MIN_SHRINK_RATIO = 0.5      # 50%未満に縮んだら異常
 MAX_GROWTH_RATIO = 2.5      # 250%超に膨らんだら異常
+
+# 価格履歴シード（グラフ専用）。prices-latest.js の新規観測日をここへ増分マージする
+HISTORY_FILE = "price-history-seed.js"
+HISTORY_PREFIX = "window.CM_PRICE_HISTORY="
+HISTORY_MIN_SHRINK_RATIO = 0.95  # 履歴は減らない前提（わずかな変動のみ許容）
+HISTORY_MAX_GROWTH_RATIO = 3.0   # 1回の同期で3倍を超えたら異常
 
 # 個人情報・秘密情報の混入ガード（この3本は実データなので、実用上誤検出しない形にする）
 EMAIL_RE = re.compile(r"(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
@@ -220,6 +232,60 @@ def validate(name: str, data: bytes, current: bytes) -> dict:
     return meta
 
 
+def validate_history(data: bytes, current: bytes) -> dict:
+    """価格履歴シードの検証。異常なら ValidationError。"""
+    size = len(data)
+    if size < 1024:
+        raise ValidationError(f"{HISTORY_FILE}: サイズが異常に小さい ({size} bytes)")
+    if current:
+        ratio = size / len(current)
+        if ratio < HISTORY_MIN_SHRINK_RATIO:
+            raise ValidationError(f"{HISTORY_FILE}: 履歴が縮んだ ({len(current)} -> {size} bytes, {ratio:.0%})")
+        if ratio > HISTORY_MAX_GROWTH_RATIO:
+            raise ValidationError(f"{HISTORY_FILE}: 極端な膨張 ({len(current)} -> {size} bytes, {ratio:.0%})")
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError as err:
+        raise ValidationError(f"{HISTORY_FILE}: UTF-8として読めない ({err})") from err
+    if not text.startswith(HISTORY_PREFIX):
+        raise ValidationError(f"{HISTORY_FILE}: 先頭が {HISTORY_PREFIX} でない")
+    body = text[len(HISTORY_PREFIX):].strip()
+    if body.endswith(";"):
+        body = body[:-1].strip()
+    try:
+        parsed = json.loads(body)
+    except json.JSONDecodeError as err:
+        raise ValidationError(f"{HISTORY_FILE}: JSON構文エラー ({err})") from err
+    dates = parsed.get("dates")
+    rows = parsed.get("rows")
+    if not isinstance(dates, list) or not dates or dates != sorted(dates):
+        raise ValidationError(f"{HISTORY_FILE}: dates が空、または昇順でない")
+    if not isinstance(rows, list) or len(rows) < 100:
+        raise ValidationError(f"{HISTORY_FILE}: rows が空、または少なすぎる")
+    if any(not isinstance(r, list) or len(r) < 5 for r in rows[:200]):
+        raise ValidationError(f"{HISTORY_FILE}: rows の要素形式が不正")
+    pii = scan_pii(text)
+    if pii:
+        raise ValidationError(f"{HISTORY_FILE}: 個人情報・秘密情報らしき文字列を検出: " + " / ".join(pii))
+    return {"size": size, "dates": len(dates), "rows": len(rows), "latest": dates[-1]}
+
+
+def merge_and_validate_history(seed_bytes: bytes, pl_bytes: bytes) -> tuple[bytes, dict] | None:
+    """既存シードに prices-latest の新規観測日をマージ。変化がなければ None。"""
+    new_text, stats = merge_history(seed_bytes.decode("utf-8"), pl_bytes.decode("utf-8"))
+    if new_text is None:
+        return None
+    new_bytes = new_text.encode("utf-8")
+    meta = validate_history(new_bytes, seed_bytes)
+    meta.update({
+        "rows_added": stats["new_rows_added"],
+        "anchors_moved": stats.get("anchors_moved", 0),
+        "new_dates": stats["new_dates"],
+        "rows_total": stats["new_rows_total"],
+    })
+    return new_bytes, meta
+
+
 def git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     p = subprocess.run(["git", *args], text=True, capture_output=True)
     if check and p.returncode != 0:
@@ -329,6 +395,23 @@ def main() -> int:
         changed[name] = remote
         log(f"[changed] {name}: {len(current)} -> {len(remote)} bytes {meta}")
 
+    # --- 価格履歴シードの増分マージ（prices-latest.js の新規観測日を追記） ---
+    seed_path = DST_DIR / HISTORY_FILE
+    pl_path = DST_DIR / "prices-latest.js"
+    pl_bytes = changed.get("prices-latest.js")
+    if pl_bytes is None and pl_path.exists():
+        pl_bytes = pl_path.read_bytes()
+    if seed_path.exists() and pl_bytes is not None:
+        seed_bytes = seed_path.read_bytes()
+        merged = merge_and_validate_history(seed_bytes, pl_bytes)
+        if merged is None:
+            log(f"[same] {HISTORY_FILE} (新規観測日なし)")
+        else:
+            new_seed, hmeta = merged
+            changed[HISTORY_FILE] = new_seed
+            metas[HISTORY_FILE] = hmeta
+            log(f"[changed] {HISTORY_FILE}: {len(seed_bytes)} -> {len(new_seed)} bytes {hmeta}")
+
     summary = [f"## CARD MARKET 巡回データ自動同期（{now.strftime('%Y-%m-%d %H:%M JST')}）", ""]
     if same:
         summary.append("- 変更なし: " + ", ".join(same))
@@ -356,6 +439,9 @@ def main() -> int:
     for n in ("reservation-feed.js", "sale-latest.js"):
         if n in metas:
             parts.append(f"{n.split('-')[0]} {str(metas[n].get('latest', ''))[:16].replace('T', ' ')}")
+    if HISTORY_FILE in metas:
+        hm = metas[HISTORY_FILE]
+        parts.append(f"history +{hm.get('rows_added', 0)} rows {','.join(hm.get('new_dates', []))} latest {hm.get('latest', '')}")
     message = (
         f"CARD MARKET: 公開版巡回データを自動同期 ({', '.join(changed.keys())}; "
         f"{now.strftime('%Y-%m-%d %H:%M JST')}"
