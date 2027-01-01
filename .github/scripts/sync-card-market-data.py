@@ -11,7 +11,9 @@ card-market/ にある巡回データ3本を、認証なしで raw.githubusercon
   card-market/price-history-seed.js へ増分マージする（グラフ専用・現在価格の集計には不参与）
   → グラフが「最終12/24」で止まらず、毎日の巡回で自動的に最新日まで伸びる
 - 変更がなければ commit/push しない（Pages ビルドを無駄に起動しない）
-- 検証に落ちたら 1 バイトも書き換えずに exit 1
+- 1ファイルだけ検証失敗しても、他の正常なファイル（prices-latest.js / reservation-feed.js /
+  price-history-seed.js）は同期を続行する。失敗したファイルはスキップしてログ・summaryに明記し、
+  同期後に exit 1（部分成功＝要確認）で異常も見逃さない
 - push 後に GitHub Pages ビルドが自動で起動しなかった場合は Pages API で正規にビルドを要求する
 """
 from __future__ import annotations
@@ -381,16 +383,22 @@ def main() -> int:
     changed: dict[str, bytes] = {}
     metas: dict[str, dict] = {}
     same: list[str] = []
+    failed: dict[str, str] = {}  # 取得・検証に失敗してスキップしたファイル（他のファイルの同期は続ける）
     for name, spec in DATA_FILES.items():
         url = f"{SRC_BASE}/{name}"
-        remote = http_get(url)
         local_path = DST_DIR / name
         current = local_path.read_bytes() if local_path.exists() else b""
-        if remote == current:
-            same.append(name)
-            log(f"[same] {name} ({len(remote)} bytes)")
+        try:
+            remote = http_get(url)
+            if remote == current:
+                same.append(name)
+                log(f"[same] {name} ({len(remote)} bytes)")
+                continue
+            meta = validate(name, remote, current)
+        except ValidationError as err:
+            failed[name] = str(err)
+            log(f"[skipped] {name}: {err}")
             continue
-        meta = validate(name, remote, current)
         metas[name] = meta
         changed[name] = remote
         log(f"[changed] {name}: {len(current)} -> {len(remote)} bytes {meta}")
@@ -403,19 +411,34 @@ def main() -> int:
         pl_bytes = pl_path.read_bytes()
     if seed_path.exists() and pl_bytes is not None:
         seed_bytes = seed_path.read_bytes()
-        merged = merge_and_validate_history(seed_bytes, pl_bytes)
-        if merged is None:
-            log(f"[same] {HISTORY_FILE} (新規観測日なし)")
+        try:
+            merged = merge_and_validate_history(seed_bytes, pl_bytes)
+        except ValidationError as err:
+            failed[HISTORY_FILE] = str(err)
+            log(f"[skipped] {HISTORY_FILE}: {err}")
+            merged = None
         else:
-            new_seed, hmeta = merged
-            changed[HISTORY_FILE] = new_seed
-            metas[HISTORY_FILE] = hmeta
-            log(f"[changed] {HISTORY_FILE}: {len(seed_bytes)} -> {len(new_seed)} bytes {hmeta}")
+            if merged is None:
+                log(f"[same] {HISTORY_FILE} (新規観測日なし)")
+            else:
+                new_seed, hmeta = merged
+                changed[HISTORY_FILE] = new_seed
+                metas[HISTORY_FILE] = hmeta
+                log(f"[changed] {HISTORY_FILE}: {len(seed_bytes)} -> {len(new_seed)} bytes {hmeta}")
 
     summary = [f"## CARD MARKET 巡回データ自動同期（{now.strftime('%Y-%m-%d %H:%M JST')}）", ""]
     if same:
         summary.append("- 変更なし: " + ", ".join(same))
+    if failed:
+        summary.append("- **検証失敗のためスキップ（要確認）**: " + " / ".join(
+            f"{n}: {reason}" for n, reason in failed.items()
+        ))
     if not changed:
+        if failed:
+            log("同期できる正常ファイルなし（失敗: " + ", ".join(failed) + "）。commit/push しません。")
+            summary.append("- 結果: 全ファイル失敗（commit/push なし）")
+            write_summary("\n".join(summary))
+            return 1
         log("変更なし。commit/push しません。")
         summary.append("- 結果: 変更なし（commit/push なし）")
         write_summary("\n".join(summary))
@@ -428,7 +451,7 @@ def main() -> int:
         log("dry_run のため commit/push しません。")
         summary.append("- dry_run のため commit/push なし")
         write_summary("\n".join(summary))
-        return 0
+        return 1 if failed else 0
 
     git("config", "user.name", "github-actions[bot]")
     git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
@@ -455,6 +478,12 @@ def main() -> int:
 
     ensure_pages_build(sha)
     summary.append(f"- 所要: {time.time() - started:.0f} 秒")
+    if failed:
+        log("PARTIAL SYNC: 一部ファイルを検証失敗でスキップしました（他の正常ファイルは同期済み）: "
+            + " / ".join(f"{n}: {reason}" for n, reason in failed.items()))
+        summary.append("- 結果: 一部失敗（上記スキップあり）／正常ファイルは公開版へ反映済み")
+        write_summary("\n".join(summary))
+        return 1
     write_summary("\n".join(summary))
     log("sync done")
     return 0
